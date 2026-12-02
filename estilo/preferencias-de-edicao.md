@@ -1,6 +1,6 @@
 # Preferências de edição do autor
 
-Gerado por `python3 scripts/diff_edicoes.py preferencias` em 2026-11-24, a partir de 17 posts (`estilo/corpus/edicoes/`). Não editar à mão: a colheita (`/forja-de-voz colher`) regera este arquivo a cada post publicado.
+Gerado por `python3 scripts/diff_edicoes.py preferencias` em 2026-12-02, a partir de 18 posts (`estilo/corpus/edicoes/`). Não editar à mão: a colheita (`/forja-de-voz colher`) regera este arquivo a cada post publicado.
 
 É **dado medido, não regra**: o que o autor mudou entre o `post.md` aprovado e o texto que
 publicou. Regra só nasce daqui pela forja (`estilo/estilo-autoral.md`). Use para escrever
@@ -13,17 +13,17 @@ origem por etapa em `pesquisa/epico-revisao-editorial/dados/b1-atribuicao.json`.
 |---|---|---|---|---|---|
 | Divide parágrafo | 173 | 16 | 103 | 70 | 4 |
 | Acrescenta negrito | 129 | 15 | 56 | 73 | 13 |
-| Troca palavra ou trecho | 107 | 17 | 52 | 55 | 53 |
+| Troca palavra ou trecho | 116 | 18 | 61 | 55 | 53 |
 | Tira aspas simples | 93 | 7 | 19 | 74 | 0 |
-| Corta trecho | 63 | 15 | 28 | 35 | 34 |
+| Corta trecho | 66 | 16 | 31 | 35 | 34 |
 | Acrescenta itálico | 60 | 12 | 22 | 38 | 1 |
 | Tira ou troca travessão | 37 | 8 | 10 | 27 | 0 |
 | Muda outra pontuação | 28 | 10 | 11 | 17 | 0 |
 | Reescreve subtítulo (H2) | 26 | 12 | 10 | 16 | 7 |
+| Acrescenta trecho | 25 | 9 | 14 | 11 | 0 |
 | Corta dado ou trecho de conteúdo que o pipeline trouxe | 23 | 10 | 7 | 16 | 10 |
-| Acrescenta trecho | 23 | 8 | 12 | 11 | 0 |
+| Junta parágrafos | 8 | 2 | 3 | 5 | 3 |
 | Reescreve subtítulo do post | 8 | 8 | 2 | 6 | 0 |
-| Junta parágrafos | 5 | 1 | 0 | 5 | 1 |
 | Reescreve título | 4 | 4 | 2 | 2 | 0 |
 | Tira itálico | 3 | 3 | 1 | 2 | 1 |
 
@@ -64,20 +64,21 @@ origem por etapa em `pesquisa/epico-revisao-editorial/dados/b1-atribuicao.json`.
 - `2026-09-28-o-certificado-nao-muda-o-devedor`: «50» → «chão», em «…. Quando o preço vai a [[…]] Em julho de 2026, os…»
 - `2026-08-10-o-mundo-invertido-dos-investimentos`: «Bem-vindo ao mundo invertido» → «∅», em «… [[…]] Imagine a cena: você compra…»
 
-### Corta dado ou trecho de conteúdo que o pipeline trouxe
-- `2026-08-25-dividir-para-nao-correr-risco`: «1º de» → «∅», em «…autorizadas pelo Banco Central. Desde [[…]] julho de 2025 (Resolução BCB…»
-- `2026-10-15-renda-fixa-condicoes-variaveis`: «(art. 163, § 8º)» → «∅», em «…aos créditos que o plano abrange [[…]] . Em 2023, os agentes…»
-
 ### Acrescenta trecho
 - `2026-08-17-o-mundo-invertido-das-carreiras-em-financas`: «∅» → «como exemplo», em «…do preço de outro ativo) [[…]] para a dissertação. Eu sabia…»
 - `2026-09-11-partes-dificeis-de-uma-carreira-em-financas`: «∅» → «um bom», em «…slide. Nenhum desses hábitos rende [[…]] post de LinkedIn. Todos eles…»
 
-### Reescreve subtítulo do post
-- `2026-09-28-o-certificado-nao-muda-o-devedor`: «CRI, CRA e o que a securitização realmente separa» → «Debênture disfarçada ou título do agro?»
-- `2026-09-18-o-agro-e-pop-o-agro-e-produto-financeiro`: «O risco do financiamento ao agronegócio fica com o banco — não com quem compra a LCA.» → «Transformando produção agrícola em produto financeiro.»
+### Corta dado ou trecho de conteúdo que o pipeline trouxe
+- `2026-08-25-dividir-para-nao-correr-risco`: «1º de» → «∅», em «…autorizadas pelo Banco Central. Desde [[…]] julho de 2025 (Resolução BCB…»
+- `2026-10-15-renda-fixa-condicoes-variaveis`: «(art. 163, § 8º)» → «∅», em «…aos créditos que o plano abrange [[…]] . Em 2023, os agentes…»
 
 ### Junta parágrafos
 - `2026-08-10-o-mundo-invertido-dos-investimentos`: «variável de verdade, com exposição ao risco bem» ¶ «maior que qualquer coisa de renda fixa.»
+- `2026-12-02-explicito-e-melhor-que-implicito`: «que discutimos acima entram nas oportunidades e ameaças.» ¶ «Para as hard skills, construí o Syntaxis»
+
+### Reescreve subtítulo do post
+- `2026-09-28-o-certificado-nao-muda-o-devedor`: «CRI, CRA e o que a securitização realmente separa» → «Debênture disfarçada ou título do agro?»
+- `2026-09-18-o-agro-e-pop-o-agro-e-produto-financeiro`: «O risco do financiamento ao agronegócio fica com o banco — não com quem compra a LCA.» → «Transformando produção agrícola em produto financeiro.»
 
 ### Reescreve título
 - `2026-08-17-o-mundo-invertido-das-carreiras-em-financas`: «O Mundo Invertido das Carreiras» → «O Mundo Invertido das Carreiras em Finanças»

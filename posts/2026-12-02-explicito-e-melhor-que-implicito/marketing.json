@@ -1,0 +1,181 @@
+{
+  "post": "2026-12-02-explicito-e-melhor-que-implicito",
+  "diagnostico": {
+    "linha_editorial": "Spoiler",
+    "voz": "ensaística",
+    "segmento": "#GENZ-FEAR",
+    "eixo": "FEAR",
+    "estagio": "topo gratuito",
+    "cluster": "carreira",
+    "justificativas": [
+      {
+        "escolha": "Linha Spoiler: o próprio texto se nomeia, e o assunto é carreira, não produto técnico.",
+        "trecho": "No Spoiler desta semana, vamos conversar sobre a importância de se ter um plano de desenvolvimento para a carreira."
+      },
+      {
+        "escolha": "Voz ensaística: abre antecipando o que o leitor vive agora, em primeira pessoa, e usa a ponte da formação em matemática.",
+        "trecho": "Sem perda de generalidade, como diria a matemática."
+      },
+      {
+        "escolha": "#GENZ-FEAR: o leitor-alvo é o estagiário ou analista que será cobrado na avaliação, numa função ameaçada pela automação. O bloco do platô hierárquico (coordenador e analista sênior) fala também com #Millennials-FEAR, o segmento secundário do briefing.",
+        "trecho": "cuja função **ainda** não foi automatizada por IA"
+      },
+      {
+        "escolha": "Eixo FEAR: o argumento parte do custo da inação, a cobrança por uma skill que ninguém combinou, e só depois entrega a saída (diagnóstico e 5 passos).",
+        "trecho": "esse período pode ser o momento de ser cobrado por não ter desenvolvido uma *skill*"
+      },
+      {
+        "escolha": "Topo gratuito: post de newsletter aberta, cuja única oferta é o Skill Check, captura gratuita do topo.",
+        "trecho": "um aplicativo para profissionais do mercado financeiro: são 15 questões por nível de senioridade"
+      },
+      {
+        "escolha": "Cluster carreira: o tema é desenvolvimento profissional no mercado financeiro, o mesmo do pilar coqueiros-e-cacaueiros e do Spoiler de 13/11.",
+        "trecho": "Em uma carreira em finanças, é crucial compreender como as empresas fazem os rateios de custos"
+      }
+    ]
+  },
+  "alinhamento": [
+    {
+      "id": "A1",
+      "criterio": "segmento-e-estagio",
+      "veredito": "passa",
+      "evidencia": "Topo gratuito com #GENZ-FEAR, segmento prioritário do estágio (FUNIL §5). A equipe do exercício começa no estagiário, e o medo (cobrança na avaliação, função ainda não automatizada) vem com saída. O platô e o coordenador servem ao #Millennials-FEAR sem trocar o leitor principal.",
+      "trecho": "Ela é formada por um ou dois estagiários, um analista (júnior, pleno ou sênior)"
+    },
+    {
+      "id": "A2",
+      "criterio": "eixo-puro",
+      "veredito": "passa",
+      "evidencia": "Os blocos de custo (as três situações, o platô, o chefe ameaçado, o PDI de fachada) ficam antes de 'Ação e realismo'. Dali em diante o texto é saída: diagnóstico e método, sem promessa de retorno misturada ao medo no mesmo bloco.",
+      "trecho": "Diante disso, o que fazer?"
+    },
+    {
+      "id": "A3",
+      "criterio": "dado-com-fonte",
+      "veredito": "passa",
+      "evidencia": "Todo número nomeia a origem no corpo (Sólides, Gallup com link, Yang, Niven e Johnson, Maner e Mead, Ishaq et al., Doran, Locke e Latham, Mento et al., Epton et al.) e passou pelas etapas 5a e 7. O '27 de cada 100' é conta declarada no texto, como piso.",
+      "trecho": "pelo menos 27 de cada 100 empresas têm o plano sem o processo de feedback"
+    },
+    {
+      "id": "A4",
+      "criterio": "objecao-mestra",
+      "veredito": "passa",
+      "evidencia": "A objeção de #GENZ-FEAR ('não tenho experiência para aproveitar isso ainda') é respondida de forma implícita: o plano não depende de cargo nem de convite da empresa, e o Skill Check se ajusta à senioridade de quem responde.",
+      "trecho": "Quando ele não existe, nada impede que você escreva a sua parte do contrato."
+    },
+    {
+      "id": "A5",
+      "criterio": "anti-padroes",
+      "veredito": "passa",
+      "evidencia": "O medo tem saída no mesmo texto (a frase de ação logo depois do estudo de Ishaq et al. e, adiante, as perguntas e os 5 passos). Não há promessa de enriquecimento nem número sem fonte. O coloquialismo ('parsa') é da voz do autor e mira o júnior; não infantiliza o leitor sênior do platô.",
+      "trecho": "Não dependa do seu gestor quanto ao futuro da sua carreira. Tome sua carreira nas próprias mãos."
+    },
+    {
+      "id": "A6",
+      "criterio": "gancho-na-abertura",
+      "veredito": "passa",
+      "evidencia": "O gancho é a temporada de avaliações que o leitor vive agora, seguido do princípio do Zen of Python, que dá o título e volta no fecho.",
+      "trecho": "Estamos chegando ao final do ano."
+    },
+    {
+      "id": "A7",
+      "criterio": "promessa-guia",
+      "veredito": "passa",
+      "evidencia": "Coerente com as skills técnicas e o fluxo de trabalho com IA, sem prometer promoção nem salário: o texto admite o platô e diz que atribuições novas fazem o cargo crescer mesmo sem promoção. O CTA principal já existe duas vezes (Skill Check no passo 1 e no fecho), com descrição dentro do resumo do catálogo; o parecer não duplica.",
+      "trecho": "Aprender Python e o uso de agentes de IA para criar automações de rotinas e processos."
+    },
+    {
+      "id": "A8",
+      "criterio": "conformidade",
+      "veredito": "passa",
+      "evidencia": "Não há ativo, emissor ou produto de investimento no texto. Sólides e Gallup aparecem como fonte de pesquisa, e corretora e banco de investimentos, como exemplo genérico de carreira."
+    },
+    {
+      "id": "A9",
+      "criterio": "preco",
+      "veredito": "não se aplica",
+      "evidencia": "O post não cita preço da Syntaxis nem menciona curso."
+    },
+    {
+      "id": "A10",
+      "criterio": "pergunta-no-fecho",
+      "veredito": "não passa",
+      "evidencia": "O último parágrafo do corpo abre com uma pergunta de sim ou não e termina no convite ao Skill Check, em ponto final.",
+      "trecho": "use o relatório como ponto de partida do seu PDI",
+      "o_que_mudaria": "Acrescentar, depois desse parágrafo, a pergunta de resposta ao e-mail proposta em C3, que retoma o gancho da abertura. O convite ao Skill Check fica como está."
+    }
+  ],
+  "ctas": [
+    {
+      "id": "C1",
+      "papel": "secundario",
+      "tipo": "compartilhar",
+      "formato": "botao_nativo",
+      "ancora": "Sem depender do seu chefe.",
+      "destino_id": "substack:compartilhar",
+      "motivo": "Fim da abertura, antes do primeiro intertítulo, onde o autor costuma pôr o botão. A temporada de avaliação é agora: quem lê lembra do colega que está no meio da dele."
+    },
+    {
+      "id": "C2",
+      "papel": "secundario",
+      "tipo": "comentar",
+      "formato": "botao_nativo",
+      "ancora": "Me conte um pouco sobre sua experiência aqui nos comentários.",
+      "destino_id": "substack:comentar",
+      "motivo": "O autor já pede o comentário sobre o PDI deste ano; o botão logo depois transforma o pedido em clique, sem palavra nova. A pergunta é sobre o plano, não sobre o chefe, então expõe pouco o leitor em público."
+    },
+    {
+      "id": "C3",
+      "papel": "secundario",
+      "tipo": "responder_email",
+      "formato": "texto",
+      "ancora": "use o relatório como ponto de partida do seu PDI",
+      "texto_sugerido": "E, se alguma expectativa sobre o seu trabalho só ficou explícita na hora da avaliação, responda a este e-mail e me conte: que expectativa era essa?",
+      "destino_id": "substack:responder-email",
+      "motivo": "Pergunta final da esteira v2: o post não termina em pergunta. Ela fecha o anel com a cobrança da abertura e com o título, e pede a experiência do leitor, não um sim ou não. Vai por e-mail, e não por comentário, porque a resposta fala da avaliação e do chefe, o que o leitor pode não querer expor em público. Não repete a pergunta do comentário (C2), que é sobre o PDI."
+    }
+  ],
+  "referencias": [
+    {
+      "id": "R1",
+      "ancora": "com seus pontos fortes e deficiências",
+      "texto_link": "seus pontos fortes e deficiências",
+      "destino_id": "post:2026-10-12-coqueiros-e-cacaueiros",
+      "pergunta_do_leitor": "E como eu sei quais são os meus pontos fortes, e quais deficiências vale a pena cultivar de propósito?"
+    }
+  ],
+  "backlinks_sugeridos": [
+    {
+      "id": "B1",
+      "origem_id": "post:2026-10-12-coqueiros-e-cacaueiros",
+      "ancora_na_origem": "Vira avaliação de desempenho, meta batida, mérito.",
+      "texto_link": "avaliação de desempenho",
+      "motivo": "Volta de R1, a partir do pilar do cluster carreira. Ali a avaliação devolve mais da mesma tarefa; o leitor pergunta como fazer o próximo ciclo apontar para o que ele quer, e este post responde com o PDI escrito por ele."
+    },
+    {
+      "id": "B2",
+      "origem_id": "post:2026-11-13-should-i-stay",
+      "ancora_na_origem": "dizer ao chefe o que você quer aprender",
+      "texto_link": "dizer ao chefe o que você quer aprender",
+      "motivo": "Volta do link que este post já faz para o Spoiler de 13/11. A voz de Hirschman, na prática, é o plano levado ao líder (passo 5 deste post)."
+    },
+    {
+      "id": "B3",
+      "origem_id": "post:2026-10-27-samurais-e-duelos",
+      "ancora_na_origem": "o chefe que trava, a área que encolheu",
+      "texto_link": "o chefe que trava, a área que encolheu",
+      "motivo": "Mesmo cluster. As duas pedras citadas ali são a primeira e a segunda situação deste post; o leitor de samurais pergunta o que fazer quando a pedra é o chefe ou a área, e aqui está o diagnóstico e para onde o plano aponta."
+    }
+  ],
+  "riscos": [
+    {
+      "id": "X1",
+      "descricao": "Recortada numa Note ou peça de distribuição sem o 'parte dos líderes' e sem o 'na maioria dos casos' de Maner e Mead, a frase sobre chefes que não desenvolvem a equipe para proteger o cargo vira generalização contra gestores, o ponto que a etapa 5a já corrigiu no post. Na distribuição, levar a ressalva junto ou não levar a frase.",
+      "trecho": "Para parte dos líderes, não desenvolver as pessoas vira um meio (um tanto quanto revelador) de proteger o próprio cargo."
+    },
+    {
+      "id": "X2",
+      "descricao": "O Spoiler de 13/11 (should-i-stay) está fora de clusters.yaml (cluster nulo no catálogo), e este post também entra sem cluster até ser incluído. Ao publicar, vale pôr os dois em carreira e regerar o catálogo, para que o próximo parecer os encontre como membros do cluster."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+ "audience": "everyone",
+ "audience_before_archived": null,
+ "canonical_url": "https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito",
+ "default_comment_sort": null,
+ "editor_v2": false,
+ "exempt_from_archive_paywall": false,
+ "free_unlock_required": false,
+ "id": 227505803,
+ "podcast_art_url": null,
+ "podcast_duration": null,
+ "podcast_preview_upload_id": null,
+ "podcast_upload_id": null,
+ "podcast_url": null,
+ "post_date": "2026-12-02T13:01:49.456Z",
+ "updated_at": "2026-12-02T13:01:50.117Z",
+ "publication_id": 2968718,
+ "search_engine_description": null,
+ "search_engine_title": null,
+ "section_id": 442556,
+ "should_send_free_preview": false,
+ "show_guest_bios": true,
+ "slug": "explicito-e-melhor-que-implicito",
+ "social_title": null,
+ "subtitle": "Uma conversa sobre o que fazer para evoluir sua carreira",
+ "teaser_post_eligible": true,
+ "title": "Explícito é melhor que implícito",
+ "type": "newsletter",
+ "video_upload_id": null,
+ "write_comment_permissions": "everyone",
+ "meter_type": "none",
+ "live_stream_id": null,
+ "is_published": true,
+ "restacks": 0,
+ "reactions": {
+  "❤": 0
+ },
+ "top_exclusions": [],
+ "pins": [],
+ "section_pins": [],
+ "has_shareable_clips": false,
+ "previous_post_slug": "should-i-stay-or-should-i-go",
+ "next_post_slug": null,
+ "cover_image": "https://substackcdn.com/image/fetch/$s_!ozLG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg",
+ "cover_image_is_square": false,
+ "cover_image_is_explicit": false,
+ "videoUpload": null,
+ "podcastFields": null,
+ "podcastUpload": null,
+ "podcastPreviewUpload": null,
+ "voiceover_upload_id": null,
+ "voiceoverUpload": null,
+ "has_voiceover": false,
+ "description": "Uma conversa sobre o que fazer para evoluir sua carreira",
+ "body_html": "<p>Estamos chegando ao final do ano. Você, assim como eu, deve estar passando pelas avaliações de desempenho.</p><p>É um momento importante. Que pode potencializar o que faremos no ciclo seguinte.</p><p>Infelizmente, para muitos, esse período pode ser o momento de ser cobrado por não ter desenvolvido uma <em>skill</em> (técnica ou comportamental), sem passar por um alinhamento prévio dessa expectativa.</p><p>O <s>(des)</s>alinhamento, implícito ou inexistente, pode criar um clima de frustração.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!ozLG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!ozLG!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!ozLG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg\" width=\"1456\" height=\"813\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:813,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:2336466,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/jpeg&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:&quot;https://syntaxis.substack.com/i/227505803?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg&quot;,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!ozLG!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 424w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 848w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!ozLG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a6b1e5-384a-4768-9c1b-c5f0c8089a3a_2752x1536.jpeg 1456w\" sizes=\"100vw\" fetchpriority=\"high\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p></p><p>A linguagem de programação Python possui um conjunto de princípios orientadores do design da linguagem, conhecido como <em>The Zen of Python</em>.</p><p>Ele lista 19 princípios. Um deles pode ser traduzido como:</p><p>Explícito é melhor que implícito (<em>Explicit is better than implicit</em>).</p><p>Vale para a linguagem de programação. Vale também para as expectativas sobre sua carreira.</p><p>No Spoiler desta semana, vamos conversar sobre a importância de se ter um plano de desenvolvimento para a carreira. Sem depender do seu chefe.</p><h2>O que é (deveria ser) um PDI?</h2><p>O momento de avaliação idealmente deveria ser um ponto em que pudéssemos refletir sobre as entregas que realizamos, bem como seu valor e impacto. Seria também o momento adequado para avaliarmos nosso desenvolvimento profissional frente às expectativas da empresa.</p><p>Como eu sei as expectativas da empresa ou de meu gestor?</p><p>Essas expectativas costumam ser construídas e compiladas em um documento: o PDI (Plano de Desenvolvimento Individual). Ele mapeia competências técnicas (<em>hard skills</em>) e comportamentais (<em>soft skills</em>) que um profissional precisa desenvolver para alcançar metas específicas de carreira em um prazo determinado.</p><ul><li><p>Aprender Python e o uso de agentes de IA para criar automações de rotinas e processos.</p></li><li><p>Melhorar a capacidade de comunicação com a equipe.</p></li><li><p>Desenvolver a capacidade de coordenar e entregar projetos relevantes.</p></li><li><p>Aprender os aspectos técnicos e funcionais de algum tema relevante para a equipe.</p></li></ul><p>São todos exemplos de competências que poderiam estar em um PDI.</p><p>Ele é individual. Cada pessoa possui sua trajetória de carreira, com seus pontos fortes e deficiências.</p><p>Precisa ser alinhado a seus objetivos de carreira. Você não será feliz, nem eficiente, seguindo um plano de desenvolvimento cheio de <em>skills</em> para trabalhar no <em>backoffice</em> de uma corretora, enquanto seu sonho é trabalhar como <em>advisor</em> em um banco de investimentos.</p><p>O prazo é outra característica crucial. Sem prazo, podemos protelar as tarefas relacionadas a essa evolução em prol de metas e entregas que possuam um prazo.</p><p>Mas e você, teve um PDI que te guiou ao longo deste ano? Ele estava alinhado aos seus objetivos?</p><p>Já possui um guia para o próximo ano?</p><p>Me conte um pouco sobre sua experiência aqui nos comentários.</p><h2>Ter ou não ter não pode ser uma questão</h2><p>Com a devida vênia pelo infame trocadilho com a fala de Hamlet, ter ou não ter um plano para o desenvolvimento da sua carreira não pode ser uma questão.</p><p>E a ausência de um pode falar muito sobre a situação.</p><p>Existem ao menos três situações em que a ausência de um PDI pode ser um sinal de alerta.</p><p>A primeira situação envolve empresas, ou equipes, em que não existe a necessidade contínua de desenvolvimento dos funcionários.</p><p>Pode parecer estranho. Pode inclusive ser a sua situação.</p><p>Mas em muitas equipes que cuidam de processos e rotinas de baixa complexidade e baixa demanda intelectual, é comum que o plano de desenvolvimento dos funcionários seja tratado “ao ritmo da música”.</p><p>Costuma ser o caso em que temos o problema de alocação gerado por termos criado alguém competente demais para o cargo sem que exista a vaga do próximo nível.</p><p>Nesse cenário, pode ser inclusive que o líder (gestor ou coordenador) tenha medo de desenvolver os liderados e ser substituído por algum deles.</p><p>A segunda situação é a da área que a empresa não pretende expandir.</p><p>Vamos a um exercício de reflexão.</p><p>Imagine uma pequena equipe de <em>backoffice</em>, cuja função <strong>ainda</strong> não foi automatizada por IA. Ela é formada por um ou dois estagiários, um analista (júnior, pleno ou sênior) e um <em>team leader</em> ou coordenador. A equipe toca o dia a dia sem grandes emoções.</p><p>Para simplificar o argumento, vou supor que não existe um cargo entre o sênior e o coordenador. Sem perda de generalidade, como diria a matemática.</p><p>Todos são funcionários de primeira qualidade e com grande potencial, inclusive o coordenador. Mas a empresa não tem ambição nem vontade de expandir aquela área numa janela de curto a médio prazo.</p><p>Em uma carreira em finanças, é crucial compreender como as empresas fazem os rateios de custos e quais áreas “mais contribuem” para o lucro. Isso faz muita diferença nas perspectivas de crescimento.</p><p>No rateio, uma equipe de <em>backoffice</em> costuma aparecer como centro de custo. A receita que justifica novas vagas está em outra parte do organograma.</p><p>Não ter um PDI, nesse caso, pode ser um sinal de que a empresa, ou pelo menos a sua área, não possui uma cultura de desenvolver pessoas. Na verdade, em muitos casos, não “faz sentido” (não se ofenda).</p><p>Em alguns trabalhos acadêmicos sobre o tema (a revisão de Yang, Niven e Johnson, de 2019, reúne 40 anos de pesquisa), isso tem nome claro: <strong>platô hierárquico</strong>, o ponto em que uma nova promoção se torna pouco provável.</p><p>Boa parte dos estudos dessa revisão associa o platô a menor satisfação e maior intenção de pedir as contas. No desempenho, os achados são mistos.</p><p>A pessoa passa a sentir que a empresa não a apoia.</p><p>Agora, pense no coordenador.</p><p>Ele também não possui grandes perspectivas de crescimento na equipe. Quais seriam os motivadores para que ele monte um extraordinário plano de desenvolvimento para o analista sênior?</p><p>E, sem cargo entre os dois, desenvolver o sênior é preparar o substituto natural do coordenador. Para parte dos líderes, não desenvolver as pessoas vira um meio (um tanto quanto revelador) de proteger o próprio cargo.</p><p>Em cinco experimentos publicados em 2010, Jon Maner e Nicole Mead colocaram pessoas no papel de líder de um grupo. Na maioria dos casos, os líderes agiram em favor do grupo. Mas, quando a <strong>hierarquia era instável</strong>, os líderes com alta motivação por dominância retiveram informação valiosa, excluíram um membro muito habilidoso e impediram que alguém competente influenciasse a tarefa.</p><p>Curiosamente, o comportamento sumia quando o grupo competia com um rival externo.</p><p>Existem ainda dados (de Ishaq, Zakariya e Bouckenooghe, num estudo de 2026 com 233 pares de chefe e subordinado) que corroboram a tese de que <strong>chefes que se sentem ameaçados</strong> na hierarquia <strong>escondem conhecimento</strong> e, com isso, <strong>restringem o acesso dos liderados a recursos de desenvolvimento</strong>. <strong>No estudo, os subordinados mais movidos por realização reagiram tomando a carreira nas próprias mãos.</strong></p><p>Não dependa do seu gestor quanto ao futuro da sua carreira. Tome sua carreira nas próprias mãos.</p><p>Outras vezes, a pouca perspectiva de crescimento faz com que o interesse do coordenador esfrie. Ou ele simplesmente não se importa com o tema.</p><p>A terceira situação acontece mesmo quando a empresa vai bem. Você ainda pode estar sem um PDI. Ou com um que existe só no papel.</p><p>O PDI está presente na maioria das empresas brasileiras pesquisadas. Segundo pesquisa da Sólides com 401 profissionais de RH e DP, 71% das empresas já têm PDI, contra 65% em 2025. No mesmo período, a fatia com processo estruturado de feedback caiu de 54% para 44%.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!pfiN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!pfiN!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 424w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 848w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!pfiN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png\" width=\"1456\" height=\"874\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/a333ba47-4801-4776-9191-263fcef4007c_2000x1200.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:874,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:208264,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/png&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:&quot;https://syntaxis.substack.com/i/227505803?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png&quot;,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!pfiN!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 424w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 848w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!pfiN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa333ba47-4801-4776-9191-263fcef4007c_2000x1200.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p></p><p>A conta é simples.</p><p>Se 71% têm PDI e só 44% têm feedback estruturado, pelo menos 27 de cada 100 empresas têm o plano sem o processo de feedback que deveria acompanhá-lo.</p><p>Um plano sem acompanhamento vira uma planilha a mais no fim do ano.</p><p>E o incentivo ao desenvolvimento também anda raro.</p><p>Nas pesquisas de engajamento que o <a href=\"https://www.gallup.com/workplace/656192/enabling-professional-growth-development.aspx\">Gallup</a> faz nos Estados Unidos, só 31% dos funcionários concordam totalmente que existe alguém no trabalho que incentiva o seu desenvolvimento. Em janeiro de 2020, eram 36%.</p><p>Há ainda o PDI genérico, copiado do ano anterior, que não conversa com o seu objetivo de carreira. <strong>Ele existe no sistema, mas não serve para você.</strong></p><p>E há a armadilha da rotina.</p><p>Quando a semana é tomada por demanda gerada por erro dos outros, o desenvolvimento vai para o fim da fila. Lembra do prazo? Sem ele, as tarefas da sua evolução perdem para as entregas que têm data marcada.</p><h2>Ação e realismo</h2><p>Diante disso, o que fazer?</p><p><strong>Identifique o cenário.</strong> Analise sua empresa, o papel da sua equipe e as perspectivas de crescimento. Compreenda se elas estão alinhadas aos seus objetivos.</p><p><strong>Seja realista.</strong> Não adianta muito se iludir achando que, porque você fez um <em>dashboard</em> com o uso de IA, domina algo que não faria sem ela. Vai com calma, “parsa”.</p><p>Antes de seguir, responder de forma honesta às perguntas abaixo pode ajudar a montar a <em>big picture</em> pra você:</p><ul><li><p>A minha área é vista como uma área que gera receita ou aparece apenas no custo?</p></li><li><p>Existe perspectiva de uma vaga acima da minha para os próximos 12 a 24 meses? </p></li><li><p>O meu líder demonstra estar motivado a me desenvolver? </p></li><li><p>Quando foi a última conversa sobre a minha carreira fora da avaliação de fim de ano?</p></li><li><p>O “eu” do futuro cabe nesta equipe?</p></li></ul><p>As respostas dizem para onde o seu PDI deve apontar.</p><p>Se a sua área aparece como custo, não há vaga acima da sua nos próximos dois anos e o seu líder não tem incentivo para te desenvolver, você está na primeira ou na segunda situação. Ali, cumprir um plano que mira o próximo degrau da mesma equipe só fabrica mais alguém competente demais para o cargo.</p><p>Nesse caso, o plano aponta para onde a vaga existe: outra área da mesma empresa ou outra empresa. (Se a dúvida já é entre ficar e sair, escrevi sobre isso no <a href=\"https://syntaxis.substack.com/p/should-i-stay-or-should-i-go\">último Spoiler</a>.)</p><p>Enquanto isso, vale pedir atribuições novas onde você está. Elas fazem o cargo crescer mesmo sem promoção.</p><p>Se a empresa vai bem, a vaga existe e o problema é o plano (genérico, sem conversa ou engolido pela rotina), você está na terceira situação. Aí os passos abaixo servem como estão.</p><p>Se as respostas incomodaram, lembra do “sem depender do seu chefe” lá do começo?</p><p>É aqui que ele vira plano.</p><h2>Como construir o seu PDI em 5 passos</h2><p>Quando existe (e funciona), o PDI acaba sendo uma espécie de contrato entre você e seu líder sobre o caminho de evolução que você deve percorrer. Quando ele não existe, nada impede que você escreva a sua parte do contrato.</p><p>Os quatro primeiros passos são os pilares básicos de qualquer PDI. O quinto transforma o seu rascunho em compromisso.</p><ol><li><p><strong>Reconheça onde você está.</strong> Compreenda seus pontos fortes e lacunas a partir do seu objetivo de carreira. Revise avaliações e PDIs anteriores para garantir coerência. Aqui ferramentas como a análise SWOT pessoal ajudam a organizar: forças e fraquezas falam de você; oportunidades e ameaças falam da empresa e do mercado. As três situações que discutimos acima entram nas oportunidades e ameaças.</p><p>Para as <em>hard skills</em>, construí o <a href=\"https://skill.syntaxis.com.br/\">Syntaxis Skill Check</a>, um aplicativo para profissionais do mercado financeiro: são 15 questões por nível de senioridade e um relatório com seus pontos fortes e lacunas.</p></li><li><p><strong>Defina para onde quer ir.</strong> Use a metodologia <strong>SMART</strong> (sigla em inglês para cinco critérios de uma meta bem escrita). Uma curiosidade: na versão original, publicada por George Doran em 1981, o A não era de “atingível”. Era de <em>assignable</em>, ou seja, quem vai fazer. Num PDI escrito por você, essa resposta já está dada.</p><p>Na prática, “aprender Python” deve virar algo como “automatizar a conciliação diária da carteira com Python até 30 de junho, reduzindo o tempo de execução da tarefa”. Metas específicas e desafiadoras levam a desempenho maior do que o velho “faça o seu melhor” (Locke e Latham, num artigo de 2002).</p></li><li><p><strong>Desenhe o mapa.</strong> O plano de ação mostra como saímos da nossa condição atual e caminhamos de forma consciente e consistente para o nosso “eu” do futuro. Para cada objetivo, anote as ações (um curso, um projeto, uma mentoria), o tempo que elas exigem e <strong>quem pode ajudar</strong>.</p></li><li><p><strong>Verifique o caminho.</strong> Definir prazos e indicadores ajuda a manter um acompanhamento claro e objetivo da evolução. Metas específicas acompanhadas de feedback funcionam melhor do que as mesmas metas sem feedback (Mento, Steel e Karren, numa metanálise de 1987). Se o seu líder não dá esse retorno, marque as revisões na sua agenda.</p></li><li><p><strong>Leve para o seu líder.</strong> Mesmo que ele não tenha pedido, apresente o plano. Uma metanálise de Epton, Currie e Armitage, de 2017, indica que metas assumidas publicamente funcionam melhor. E é nessa conversa que a parte da empresa no contrato fica explícita: o que ela espera de você e até quando.</p><p>Se você está na primeira ou na segunda situação, escolha antes quem recebe o plano. O líder que se sente ameaçado pode ler o seu PDI como o plano do próprio substituto. A primeira conversa pode ser com um mentor, com o RH ou com quem lidera a área para onde você quer ir.</p></li></ol><h2>Explícito é melhor que implícito</h2><p>Volto ao <em>Zen of Python</em>.</p><p><strong>Um PDI é uma forma de tornar explícito o que costuma ficar implícito: o que se espera de você e até quando.</strong></p><p>Se a sua empresa não oferece um, escreva o seu.</p><p>Assim, na próxima avaliação, a cobrança por uma <em>skill</em> não vai ser surpresa. Nem para você, nem para o seu chefe.</p><p>Quer começar pelo primeiro passo? Faça o <a href=\"https://skill.syntaxis.com.br/\">Skill Check</a> e use o relatório como ponto de partida do seu PDI.</p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://skill.syntaxis.com.br/&quot;,&quot;text&quot;:&quot;Fazer Teste Gratúito de Skills&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://skill.syntaxis.com.br/\"><span>Fazer Teste Gratúito de Skills</span></a></p><p>E, se alguma expectativa sobre o seu trabalho só ficou explícita na hora da avaliação, responda a este e-mail e me conte: que expectativa era essa?</p><div><hr></div><p><em>Os textos publicados na Syntaxis expressam exclusivamente minhas opiniões pessoais, formadas a partir da minha experiência profissional, e não representam a posição de meu empregador atual ou de empregadores anteriores. O conteúdo tem finalidade educacional e informativa: não constitui recomendação de investimento, análise de valores mobiliários ou consultoria financeira.</em></p><p></p>",
+ "has_dynamic_content": false,
+ "truncated_body_text": "Estamos chegando ao final do ano. Você, assim como eu, deve estar passando pelas avaliações de desempenho.",
+ "wordcount": 2305,
+ "post_preview_limit": null,
+ "postTags": [
+  {
+   "id": "22694084-ac95-486f-b35e-d13c272a79fb",
+   "publication_id": 2968718,
+   "name": "Finanças Quantitativas",
+   "slug": "financas-quantitativas",
+   "hidden": false
+  },
+  {
+   "id": "320719fe-45be-4f43-a47d-130bedd2b860",
+   "publication_id": 2968718,
+   "name": "Quant",
+   "slug": "quant",
+   "hidden": false
+  },
+  {
+   "id": "5d3acdc8-31a3-4380-8ff0-c213ed95a7fd",
+   "publication_id": 2968718,
+   "name": "Consultoria Financeira",
+   "slug": "consultoria-financeira",
+   "hidden": false
+  },
+  {
+   "id": "80540162-738e-4f31-b39b-7277a25def66",
+   "publication_id": 2968718,
+   "name": "Carreira",
+   "slug": "carreira",
+   "hidden": false
+  },
+  {
+   "id": "96792b4e-e8ea-46e7-9105-6cca15296ab9",
+   "publication_id": 2968718,
+   "name": "PDI",
+   "slug": "pdi",
+   "hidden": false
+  }
+ ],
+ "postCountryBlocks": [],
+ "disable_drop_cap": false,
+ "cover_image_crop": null,
+ "headlineTest": null,
+ "coverImagePalette": {
+  "Vibrant": {
+   "rgb": [
+    56,
+    132,
+    92
+   ],
+   "population": 149
+  },
+  "DarkVibrant": {
+   "rgb": [
+    36,
+    76,
+    52
+   ],
+   "population": 53
+  },
+  "LightVibrant": {
+   "rgb": [
+    203,
+    165,
+    125
+   ],
+   "population": 61
+  },
+  "Muted": {
+   "rgb": [
+    107,
+    154,
+    120
+   ],
+   "population": 61
+  },
+  "DarkMuted": {
+   "rgb": [
+    36,
+    68,
+    52
+   ],
+   "population": 2354
+  },
+  "LightMuted": {
+   "rgb": [
+    136,
+    175,
+    137
+   ],
+   "population": 119
+  }
+ },
+ "publishedBylines": [
+  {
+   "id": 136725718,
+   "name": "Silvano Junior",
+   "handle": "saapjr",
+   "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4d24c48d-d4f2-406d-ab80-902631955776_640x640.jpeg",
+   "bio": "Capixaba Matemático (MsC) Cientista de Dados e Analista Quantitativo",
+   "profile_set_up_at": "2023-03-28T04:01:23.570Z",
+   "reader_installed_at": "2023-03-28T04:05:16.777Z",
+   "publicationUsers": [
+    {
+     "id": 3019355,
+     "user_id": 136725718,
+     "publication_id": 2968718,
+     "role": "admin",
+     "public": true,
+     "is_primary": true,
+     "publication": {
+      "id": 2968718,
+      "name": "Syntaxis",
+      "subdomain": "syntaxis",
+      "custom_domain": null,
+      "custom_domain_optional": false,
+      "hero_text": "A Syntaxis te ajuda a desenvolver as skills que hoje separam quem estagia de quem é efetivado, e quem é efetivado de quem vira referência.",
+      "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/f1431d70-c6a3-4eb3-9219-23ab9997436b_320x320.png",
+      "author_id": 136725718,
+      "primary_user_id": 136725718,
+      "theme_var_background_pop": "#FF6719",
+      "created_at": "2024-09-03T01:29:04.169Z",
+      "email_from_name": "SYNTAXIS",
+      "copyright": "Silvano Junior",
+      "founding_plan_name": "Membro Fundador",
+      "community_enabled": true,
+      "invite_only": false,
+      "payments_state": "enabled",
+      "language": "pt-br",
+      "explicit": false,
+      "homepage_type": "newspaper",
+      "is_personal_mode": false,
+      "logo_url_wide": null
+     }
+    }
+   ],
+   "is_guest": false,
+   "bestseller_tier": null,
+   "status": {
+    "bestsellerTier": null,
+    "subscriberTier": null,
+    "leaderboard": null,
+    "vip": false,
+    "badge": null,
+    "subscriber": null
+   }
+  }
+ ],
+ "reaction": null,
+ "reaction_count": 0,
+ "comment_count": 0,
+ "child_comment_count": 0,
+ "tts_on_demand": false,
+ "vg_wort_pixel_url": null,
+ "is_geoblocked": false,
+ "sponsorshipEditionBanner": null,
+ "is_editor_preview": false,
+ "hasCashtag": false,
+ "unlockedWithIP": false,
+ "unlockedWithCampaign": false,
+ "themeVariables": {
+  "color_theme_bg_pop": "#1B6A45",
+  "background_pop": "#1B6A45",
+  "color_theme_bg_web": "#F7F7F5",
+  "cover_bg_color": "#F7F7F5",
+  "cover_bg_color_secondary": "#e8e8e6",
+  "background_pop_darken": "#165638",
+  "print_on_pop": "#ffffff",
+  "color_theme_bg_pop_darken": "#165638",
+  "color_theme_print_on_pop": "#ffffff",
+  "color_theme_bg_pop_20": "rgba(27, 106, 69, 0.2)",
+  "color_theme_bg_pop_30": "rgba(27, 106, 69, 0.3)",
+  "print_pop": "#1b6a45",
+  "color_theme_accent": "#1b6a45",
+  "cover_print_primary": "#363737",
+  "cover_print_secondary": "#757575",
+  "cover_print_tertiary": "#b6b6b6",
+  "cover_border_color": "#1b6a45",
+  "font_family_body_preset": "'SF Pro Display', -apple-system, system-ui, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+  "font_weight_body_preset": 400,
+  "font_preset_body": "sans",
+  "home_hero": "feature-media",
+  "home_posts": "grid",
+  "home_show_top_posts": true,
+  "web_bg_color": "#F7F7F5",
+  "background_contrast_1": "#e8e8e6",
+  "background_contrast_2": "#d6d6d4",
+  "background_contrast_3": "#b1b1b0",
+  "background_contrast_4": "#8e8e8d",
+  "background_contrast_5": "#4e4e4d",
+  "color_theme_bg_contrast_1": "#e8e8e6",
+  "color_theme_bg_contrast_2": "#d6d6d4",
+  "color_theme_bg_contrast_3": "#b1b1b0",
+  "color_theme_bg_contrast_4": "#8e8e8d",
+  "color_theme_bg_contrast_5": "#4e4e4d",
+  "color_theme_bg_elevated": "#f7f7f5",
+  "color_theme_bg_elevated_secondary": "#e8e8e6",
+  "color_theme_bg_elevated_tertiary": "#d6d6d4",
+  "color_theme_detail": "#dededd",
+  "background_contrast_pop": "rgba(27, 106, 69, 0.4)",
+  "color_theme_bg_contrast_pop": "rgba(27, 106, 69, 0.4)",
+  "theme_bg_is_dark": "0",
+  "print_on_web_bg_color": "#363737",
+  "print_secondary_on_web_bg_color": "#838483",
+  "background_pop_rgb": "27, 106, 69",
+  "color_theme_bg_pop_rgb": "27, 106, 69",
+  "color_theme_accent_rgb": "27, 106, 69"
+ },
+ "oneOffUnlockOffer": {
+  "eligible": false
+ }
+}
