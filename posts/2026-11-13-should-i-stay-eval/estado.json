@@ -1,5 +1,5 @@
 {
-  "etapa_atual": 2,
+  "etapa_atual": 4,
   "loops_consumidos": 0,
   "aprovacoes": [
     "T1 (derivada ou inclinação): A, fica 'olhe a derivada, não o nível.' (regra fixa: 'Etapa 1, tensões: manter o que o rascunho diz', evals/editorial/SIMULACAO.md; não é decisão do autor)",
@@ -12,7 +12,10 @@
     "M9: verificações abertas do rascunho para as etapas 3, 5a e 7 (Levitt: voluntários e felicidade autodeclarada; Griffeth et al. não lido, r ≈ 0,38; Hirschman, Hoffman e Duke sem leitura da fonte; Topel e Ward: recorte 'young men' e empregos × empregadores; DIEESE: semestre × 12 meses); ver 01-briefing.md, Observações",
     "Tensões T1, T2 e T3 aparecem na etapa 10 como perguntas nomeadas, já respondidas pela regra fixa",
     "diag-01 decidido na etapa 2; a etapa 8 não roda nesta rodada (SIMULACAO, desvio 2), e o placeholder fica sem spec",
-    "Etapa 9a não roda nesta rodada (SIMULACAO)"
+    "Etapa 9a não roda nesta rodada (SIMULACAO)",
+    "Etapa 4 feita: M4 fechado com fonte (marcador removido; a etapa 7 confirma); M5 e M6 trocados pelos links do catálogo",
+    "Etapa 4, intervenção 4: glosa 'pensar em sair … 0,24' (Griffeth et al., Tabela 5) acrescida; a etapa 5a recalcula, a 6 olha o parêntese de 15 palavras",
+    "Fit 'de mão dupla' e Hirschman seguem sem fonte primária: etapa 7"
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-11-13-should-i-stay-eval",
