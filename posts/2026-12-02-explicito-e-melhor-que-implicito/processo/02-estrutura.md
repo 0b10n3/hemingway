@@ -71,3 +71,28 @@ distância fica com a prosa, depois da etapa 5a.
 - **Relato pessoal novo:** nenhum. O pipeline não inventa memória.
 - **Lista de referências no fim do post:** não entra. O Spoiler cita a fonte no corpo, e a forma
   dessa citação é a tensão T1 do briefing.
+
+---
+
+## Revisão pós-etapa 5 (2026-12-02): retorno por severidade alta
+
+A crítica (item 1, alta) apontou que as três situações levam todas aos mesmos 5 passos e deixam sem
+resposta o caso central: não há vaga acima e a área não cresce. A 5a teve um bloqueante ("Tipicamente",
+Maner e Mead e Ishaq et al.). Decisões do autor:
+
+| Item | Decisão do autor | Efeito na estrutura |
+|---|---|---|
+| Crítica 1: o diagnóstico não muda a receita | **As duas, pelo diagnóstico** | Em "Ação e realismo", as cinco perguntas passam a decidir o destino do PDI. Nas situações 1 e 2 (área de custo, sem vaga acima, líder sem incentivo), o plano mira onde a vaga existe (outra área da mesma empresa ou outra empresa) e, enquanto isso, atribuições novas no cargo atual. Na situação 3 (empresa vai bem, PDI de fachada), os 5 passos valem como estão. O link para o Spoiler anterior (`should-i-stay`) entra no ramo de quem já pensa em sair (regra 11; crítica 12). |
+| Crítica 2: o passo 5 leva o plano ao líder ameaçado | **Arrastado pelo item 1** | O passo 5 ganha a ressalva da situação 2: escolher antes quem recebe o plano (mentor, RH ou quem lidera a área de destino). Sai "No pior caso, a conversa mostra em qual das três situações você está.", porque o diagnóstico agora acontece antes, em "Ação e realismo". |
+| Crítica 3: a expectativa é de quem? | **Arrastado pelo item 1** | O passo 5 nomeia a parte da empresa no contrato: é na conversa com o líder que ela fica explícita (o que a empresa espera e até quando). O fecho ("Nem para você, nem para o seu chefe") fica como está, porque passa a se apoiar nesse passo. |
+| 5a, bloqueante, e crítica 6: "Tipicamente" | **Risco em parte dos líderes** | Ver a resposta registrada em `_revisoes/2026-12-02_…_quant.md`. |
+| Crítica 4, 5 e 7 | **Ficam como estão** | Voltam como sugestão na etapa 6, se couber. |
+| Redação dos trechos novos | **O pipeline redige** | Etapa 4 (principal + `voz-syntaxis`), só nos três trechos. O autor revisa no gate. |
+
+**Tese revisada (substitui a do briefing para as etapas seguintes):** o desenvolvimento da sua
+carreira não pode ficar implícito nem depender do chefe. A falta de um PDI, ou um PDI de fachada,
+diz em que situação você está, e a situação decide para onde o plano aponta: para onde a vaga
+existe, quando ela não existe na sua equipe, ou para o próprio cargo, quando o problema é o plano.
+Em qualquer caso, você escreve o seu.
+
+O `graf-01` não muda.

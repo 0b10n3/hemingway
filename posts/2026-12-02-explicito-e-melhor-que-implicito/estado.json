@@ -1,17 +1,21 @@
 {
-  "etapa_atual": "5a",
-  "loops_consumidos": 0,
+  "etapa_atual": 2,
+  "loops_consumidos": 1,
   "aprovacoes": [
-    "Linha editorial: Spoiler (declarada pelo autor em 2026-12-02, antes do pipeline; rascunho sem front-matter)"
+    "Linha editorial: Spoiler (declarada pelo autor em 2026-12-02, antes do pipeline; rascunho sem front-matter)",
+    "Crítica 1 (alta): 'As duas, pelo diagnóstico': situações 1 e 2 miram outra área ou empresa e atribuições novas; situação 3 segue os 5 passos (autor, 2026-12-02)",
+    "Críticas 2 e 3: entram arrastadas pelo item 1 (passo 5: quem recebe o plano; a parte da empresa no contrato) (autor)",
+    "Críticas 4, 5 e 7: ficam como estão; voltam como sugestão na etapa 6, se couber (autor)",
+    "5a, bloqueante 'Tipicamente': risco em parte dos líderes quando se sentem ameaçados (autor); resposta registrada no laudo",
+    "Trechos novos: o pipeline redige na etapa 4 (autor)"
   ],
   "pendencias": [
-    "Tensão T1 (gate): fontes sem nome no corpo — nomear (regra 13) ou manter a forma do autor",
-    "Etapa 5: severidade alta (item 1, diagnóstico × receita) → retorno à etapa 2, aguardando o autor",
-    "Etapa 5a: bloqueante 'Tipicamente'/'corroboram' (Maner e Mead, Ishaq) aguardando o autor"
+    "Tensão T1 (gate): fontes sem nome no corpo — nomear (regra 13) ou manter a forma do autor"
   ],
   "commit_inicial": "0fd91b0",
   "slug": "2026-12-02-explicito-e-melhor-que-implicito",
   "linha_editorial": "Spoiler",
   "titulo": "Explícito é melhor que implícito",
-  "subtitulo": "Uma conversa sobre o que fazer para evoluir sua carreira"
+  "subtitulo": "Uma conversa sobre o que fazer para evoluir sua carreira",
+  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a)"
 }

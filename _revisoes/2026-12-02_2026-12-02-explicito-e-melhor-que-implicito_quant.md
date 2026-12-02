@@ -53,3 +53,13 @@ Laudo do agente `revisor-quant`. O próprio agente gravou este arquivo, a pedido
 _Nota para a etapa 7. Citado de memória pelo revisor, a conferir: composição das empresas brasileiras por porte e presença de área de RH; crescimento de risco, compliance e PLD, controles internos e dados em instituições financeiras brasileiras; regulação do assessor de investimentos pela CVM._
 
 _As contas são cálculo determinístico do revisor sobre os números da 03-pesquisa, não dado._
+
+## Resposta do autor ao bloqueante
+
+**Bloqueante: "Tipicamente" e "corroboram a tese" (l. 106-112). Resposta do autor em 2026-12-02:** é um
+**risco presente em parte dos líderes quando se sentem ameaçados**, não o comportamento típico do
+coordenador sem perspectiva. O draft v2 troca "Tipicamente, quando a perspectiva de crescimento é
+baixa, não desenvolver as pessoas é até um meio…" por duas frases. A primeira liga a ameaça ao posto:
+sem cargo entre os dois, o sênior desenvolvido é o substituto natural do coordenador. A segunda
+restringe a conduta a "parte dos líderes". Com isso, a "tese" que os dados corroboram passa a ser
+a da ameaça à posição.
