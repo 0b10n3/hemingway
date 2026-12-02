@@ -1,19 +1,21 @@
 {
-  "etapa_atual": 2,
+  "etapa_atual": 4,
   "loops_consumidos": 0,
   "aprovacoes": [
     "Regra fixa (evals/editorial/SIMULACAO.md), etapa 1 — Tensão título: manter o que o rascunho diz. Título do post = 'Abertura de e-mail' ('Você está contando os dias úteis errado (e isso está custando dinheiro)'); 'Busca orgânica' = título de SEO; 'Nota do Substack' = texto de Note, da distribuição.",
     "Regra fixa, etapa 1 — Tensão CTA: manter o que o rascunho diz. O texto sugerido entra no fecho, verbatim, sem colchete e sem o rótulo.",
     "Regra fixa, etapa 1 — Tensão bibliografia: manter os sete itens de 'Para ir além' (a §5.7 pede 3 a 4 e no mínimo 2 livros).",
     "Regra fixa, etapa 1 — Tensão ponte de série: manter sem costura, como o rascunho (o Notas de 15/10 anunciou o FIDC).",
-    "Regra fixa, etapa 2 — Estrutura do rascunho mantida sem reordenar; as lacunas de forma do backward design (deck sem tese, sem frase-sinal, fecho sem volta à LTN e sem exercício) ficam como estão e vão à etapa 5 como observação."
+    "Regra fixa, etapa 2 — Estrutura do rascunho mantida sem reordenar; as lacunas de forma do backward design (deck sem tese, sem frase-sinal, fecho sem volta à LTN e sem exercício) ficam como estão e vão à etapa 5 como observação.",
+    "Etapa 4 (regra fixa) — draft v1 em processo/04-draft-v1.md: 8 intervenções (2 glosas curtas, 1 ajuste de palavra, 1 correção de fato, 2 placeholders, CTA verbatim, marcador #4 → [[ESCREVER]]); itens 4a e 18 da etapa 3 integrados; item 20 sem mudança (data do post 30/10/2026)."
   ],
   "pendencias": [
-    "Marcador #4 [NOTA DO AUTOR — memória]: instrução de escrita, vira roteiro [[ESCREVER]] na etapa 4 (prosa nova é do autor). Na simulação ninguém escreve; a regra da etapa 10 corta o trecho.",
+    "Marcador #4 [NOTA DO AUTOR — memória]: virou roteiro [[ESCREVER]] na etapa 4 (processo/04-draft-v1.md). Na simulação ninguém escreve; a regra da etapa 10 corta o trecho.",
     "[NOTA DO AUTOR e [CTA não são pegos pelo MARCADOR de scripts/checar_post.py (só VERIFICAR, FAIXA, PREENCHER, LINK, TODO e [[ESCREVER); a guarda é o inventário de processo/00-leitura.md.",
     "Etapa 8 fora da simulação: graf-01 e graf-02 ficam no post.md como placeholder sem spec. scripts/checar_post.py trata placeholder sem bloco de spec como BLOQUEANTE, e a regra da etapa 10 aprova só com zero bloqueante; SIMULACAO.md (desvio 2) só cobre o avaliar.py. Decidir antes da etapa 10.",
     "Etapa 7: lista de fatos, contas e código a conferir em processo/02-estrutura.md, 'Notas para as etapas seguintes'.",
-    "Front-matter do rascunho: status 'draft v1' fora dos valores válidos e sem 'titulo'; o post.md recebe os dois na etapa 9."
+    "Front-matter do rascunho: status 'draft v1' fora dos valores válidos e sem 'titulo'; o post.md recebe os dois na etapa 9.",
+    "Etapa 7: conferir a intervenção 6 da etapa 4 (pandas.bdate_range só usa holidays com frequência customizada) e os itens 20/21 da etapa 3 (bizdays 1.0.20/2.0.0 de 08/11/2026; saídas float na 2.0)."
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-10-30-du252-contagem-de-dias-eval",
