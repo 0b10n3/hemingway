@@ -1,5 +1,5 @@
 {
-  "etapa_atual": 4,
+  "etapa_atual": 10,
   "loops_consumidos": 0,
   "aprovacoes": [
     "T1 — Título (regra fixa, SIMULACAO.md: manter o que o rascunho diz): 'Capitalização Contínua vs. Composta', subtítulo 'O Limite Matemático Que Explica as Duas.', como declarados no topo da Ficha do rascunho; não 'Quantas Cordas Cabem num Ano?' nem os títulos da pauta (etapa 1)",
@@ -7,15 +7,17 @@
     "T3 — Profundidade (regra fixa): a demonstração do teto de 3 pelo binômio e o exemplo de Black-Scholes ficam no corpo, como estão (etapa 1)",
     "T4 — Linha pessoal sobre o e na graduação (regra fixa): não entra; a etapa 4 não abre [[ESCREVER]] para ela (etapa 1)",
     "T5 — 'Rende todo dia' (regra fixa): fica genérico, sem nomear instituição (etapa 1)",
-    "Etapa 4 — draft v1: seis intervenções (topo, fórmulas, placeholders graf-02 e graf-01, itens 14 e 20 da pesquisa), sem prosa nova; M14 sem [[ESCREVER]] (T4)"
+    "Etapa 4 — draft v1: seis intervenções (topo, fórmulas, placeholders graf-02 e graf-01, itens 14 e 20 da pesquisa), sem prosa nova; M14 sem [[ESCREVER]] (T4)",
+    "Etapa 5 (regra fixa): nenhum item da crítica aceito; o rascunho fica como está",
+    "Etapa 6 (regra fixa): aceitas as 6 norma e as 25 linha com ★ (31 itens); fora as linha sem ★ 4, 11, 16, 17, 34",
+    "Etapa 7 (regra fixa): aceito o único ERRO, item 28 (número): '13,103% + 13,103% = 26,21%' (mesma troca do item 22 da etapa 6)",
+    "Etapa 9: post.md consolidado sem prosa nova; checar_post com 2 bloqueantes (graf-01, graf-02 sem spec: etapa 8 fora, não contam) e 1 aviso (exclamação: falso positivo, fatorial '3!')",
+    "Etapa 10 (regra fixa): zero bloqueante que conte; nenhum marcador; nenhum corte; aprovado"
   ],
   "pendencias": [
-    "[VERIFICAR: ano da edição] do Maor (M7): etapa 3 levantou (Record, 2003, 1ª ed. brasileira; 5ª ed. 2008); etapa 4 integrou '(Record, 2003)' (item 20, entra no texto); etapa 7 confirma; se não confirmar, a etapa 10 corta o trecho (regra fixa)",
-    "Etapa 7: conferir em fonte primária a fórmula e a citação do Manual de Apreçamento de Opções da B3 (v26), a 'conversão exponencial 252' e a capitalização só em dias úteis (B3), o DI1 em taxa efetiva base 252, o truncamento da LTN (14ª e 6ª casas), a Lei nº 12.703/2012, Bernoulli 1683 e a carta de Euler de 1731 (MacTutor), a paráfrase de Hull (fonte consultada: 10ª ed.; bibliografia: 11ª) e os nomes das funções de planilha em português",
-    "Continuidade: o rascunho diz que o FIDC foi prometido duas vezes e 'adiado lá em uma frase'; o post.md de 2026-11-02 não menciona o FIDC; conferir contra o texto publicado (etapa 7)",
     "Visuais (etapa 8, fora desta rodada): graf-02 coincide com 1 + t no primeiro subperíodo ('abaixo da seguinte' vale como 'nunca acima'); graf-01 precisa de exceção escrita ao rangemode='tozero' ou de eixo com a distância até o teto",
     "M16: frase sugerida para a nota do Substack ('O contínuo é o composto que nunca para de cortar o ano.') fica para /distribuir, fora deste pipeline",
-    "Etapa 7: conferir o recorte da volatilidade aplicado na etapa 4 ('Para os ativos sem liquidez, o manual a calcula a partir de retornos logarítmicos'; manual v26, seção 1.2; 03-pesquisa item 14)"
+    "Para o autor (sem correção): frase-tópico do item 3 das conveniências vs. prova só para ilíquidos (06, A); graf-02 sem frase de anúncio (06, B); Hull confirmado só por busca (07, item 32)"
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-11-09-frequencia-de-capitalizacao-eval",
@@ -23,5 +25,6 @@
   "titulo": "Capitalização Contínua vs. Composta",
   "subtitulo": "O Limite Matemático Que Explica as Duas.",
   "rascunho": "evals/editorial/2026-11-09-frequencia-de-capitalizacao/rascunho.md",
-  "nota": "Rodada de avaliação (Fase E, retrospectiva), sem autor: decisões pela regra fixa de evals/editorial/SIMULACAO.md; sem branch e sem commit por etapa (git fora desta rodada)"
+  "nota": "Rodada de avaliação (Fase E, retrospectiva), sem autor: decisões pela regra fixa de evals/editorial/SIMULACAO.md; sem branch e sem commit por etapa (git fora desta rodada)",
+  "status": "aprovado"
 }
