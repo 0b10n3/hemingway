@@ -5,7 +5,7 @@ slug: 2026-12-02-explicito-e-melhor-que-implicito
 data: 2026-12-02
 linha_editorial: Spoiler
 tags: [Spoiler, Carreira, Mercado Financeiro, Desenvolvimento Profissional]
-status: em-revisao
+status: aprovado
 resumo: "O desenvolvimento da sua carreira não pode ficar implícito nem depender do chefe: a falta de um PDI, ou um PDI de fachada, diz em que situação você está e para onde o plano deve apontar, e em qualquer caso você escreve o seu."
 ---
 
@@ -126,7 +126,7 @@ E o incentivo ao desenvolvimento também anda raro.
 
 Nas pesquisas de engajamento que o [Gallup](https://www.gallup.com/workplace/656192/enabling-professional-growth-development.aspx) faz nos Estados Unidos, só 31% dos funcionários concordam totalmente que existe alguém no trabalho que incentiva o seu desenvolvimento. Em janeiro de 2020, eram 36%.
 
-Há ainda o PDI genérico, copiado do ano anterior, que não conversa com o seu objetivo de carreira. **Ele existe no sistema, mas não serve para você**.
+Há ainda o PDI genérico, copiado do ano anterior, que não conversa com o seu objetivo de carreira. **Ele existe no sistema, mas não serve para você.**
 
 E há a armadilha da rotina.
 
@@ -191,6 +191,8 @@ Se a sua empresa não oferece um, escreva o seu.
 Assim, na próxima avaliação, a cobrança por uma *skill* não vai ser surpresa. Nem para você, nem para o seu chefe.
 
 Quer começar pelo primeiro passo? Faça o [Skill Check](https://skill.syntaxis.com.br/) e use o relatório como ponto de partida do seu PDI.
+
+E, se alguma expectativa sobre o seu trabalho só ficou explícita na hora da avaliação, responda a este e-mail e me conte: que expectativa era essa?
 
 * * *
 

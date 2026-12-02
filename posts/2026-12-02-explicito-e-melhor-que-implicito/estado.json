@@ -1,6 +1,6 @@
 {
-  "etapa_atual": "9a",
-  "loops_consumidos": 1,
+  "etapa_atual": 10,
+  "loops_consumidos": 2,
   "aprovacoes": [
     "Linha editorial: Spoiler (declarada pelo autor em 2026-12-02, antes do pipeline; rascunho sem front-matter)",
     "Crítica 1 (alta): 'As duas, pelo diagnóstico': situações 1 e 2 miram outra área ou empresa e atribuições novas; situação 3 segue os 5 passos (autor, 2026-12-02)",
@@ -11,13 +11,38 @@
     "Etapa 6: aplicar as 16 norma e as 28 linha com ★; as 9 sem ★ ficam fora (autor, 2026-12-02)",
     "Etapa 6, item 11: H2 sem a vírgula, 'Ter ou não ter não pode ser uma questão' (autor)",
     "Tensão T1 (fontes sem nome): bloco aceito inteiro, T1.1 a T1.8, ciente do aviso T1.5 × T1.6 (autor)",
-    "Etapa 7: aplicar C1, C2, C3, C4, C5 e C7; C6 fora, 'Sem perda de generalidade' fica (autor)"
+    "Etapa 7: aplicar C1, C2, C3, C4, C5 e C7; C6 fora, 'Sem perda de generalidade' fica (autor)",
+    "Gate — marketing: aceito C3 (pergunta por e-mail no fecho); recusados C1, C2, R1, B1–B3 (autor). Uma rodada de aplicação: 1 loop",
+    "Gate — tag 'Desenvolvimento Profissional' fica (autor)",
+    "Gate — ponto final dentro do negrito em 'Ele existe no sistema, mas não serve para você.' (padronização tipográfica)",
+    "Gate humano (etapa 10): APROVADO pelo autor em 2026-12-02. Publicação e merge são ações do autor."
   ],
-  "pendencias": [],
+  "pendencias": [
+    "Pontos vistos e mantidos pelo autor: críticas 8 (rival externo), 10 (M do SMART sem número; meta de aprendizagem), 13 e 14; 06-revisao, problema B (passos para quem está nas situações 1 e 2)",
+    "Aviso T1.5 × T1.6: Epton et al. (passo 5) não acharam efeito de meta com feedback, que Mento et al. (passo 4) afirmam",
+    "Risco X1: na distribuição, a frase sobre líderes que protegem o cargo só vai com 'parte dos líderes', ou não vai",
+    "Risco X2: pôr este post e o de 13/11 (should-i-stay) no cluster carreira em marketing/clusters.yaml e regerar o catálogo",
+    "Substack, à mão: subir figuras/graf-01.png no placeholder, com o alt-text",
+    "Draft _arquivo/drafts/2026-12-02_PDI.md fora do git: o autor commita em main, escopo arquivo"
+  ],
   "commit_inicial": "0fd91b0",
   "slug": "2026-12-02-explicito-e-melhor-que-implicito",
   "linha_editorial": "Spoiler",
   "titulo": "Explícito é melhor que implícito",
   "subtitulo": "Uma conversa sobre o que fazer para evoluir sua carreira",
-  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a)"
+  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a)",
+  "status": "aprovado",
+  "marketing": {
+    "aceitos": [
+      "C3"
+    ],
+    "recusados": [
+      "C1",
+      "C2",
+      "R1",
+      "B1",
+      "B2",
+      "B3"
+    ]
+  }
 }
