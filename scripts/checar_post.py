@@ -4,7 +4,7 @@
   python3 scripts/checar_post.py <slug | caminho/post.md | caminho/publicado.md>
 
 BLOQUEANTE (o gate da etapa 10 não aprova; a colheita aponta no site):
-  - marcador do processo no texto: [VERIFICAR, [FAIXA, [PREENCHER, [LINK, [TODO;
+  - marcador do processo no texto: [VERIFICAR, [FAIXA, [PREENCHER, [LINK, [TODO, [[ESCREVER;
   - jargão do pipeline no texto ("na etapa de pesquisa", "post-substack"...);
   - placeholder órfão entre post.md e graficos.md/diagramas.md/infograficos.md (só post.md);
   - frontmatter mínimo ausente (só post.md).
@@ -33,7 +33,7 @@ import diff_edicoes as D  # noqa: E402
 RAIZ = D.RAIZ
 METAS = json.loads((RAIZ / "estilo" / "voz.fingerprint.json").read_text())["metas_publicado"]
 PALAVRA = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
-MARCADOR = re.compile(r"(?<!\[)\[(VERIFICAR|FAIXA|PREENCHER|LINK|TODO)\b[^\]\n]{0,120}")
+MARCADOR = re.compile(r"(?<!\[)\[(VERIFICAR|FAIXA|PREENCHER|LINK|TODO)\b[^\]\n]{0,120}|\[\[ESCREVER\b[^\]\n]{0,120}")
 JARGAO = re.compile(r"\bna etapa (?:de |da |\d)|\betapa de (?:pesquisa|verifica\w*|revis\w*|consolida\w*)|"
                     r"\bpost-substack\b|\bprocesso/0\d|\bgate humano\b", re.I)
 ROTULO_H2 = re.compile(r"^(fechamento|abertura|gancho|movimento \d+|conclus[ãa]o)\b\s*[:—–-]?", re.I)

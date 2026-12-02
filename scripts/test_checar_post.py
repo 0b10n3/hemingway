@@ -36,6 +36,10 @@ class Bloqueantes(unittest.TestCase):
         bloq, _ = checar(CURTO + "\n\nUm dado [VERIFICAR: fonte]. Um link [LINK: post] e [PREENCHER: memória].")
         self.assertEqual(len(bloq), 3)
 
+    def test_roteiro_para_o_autor_bloqueia(self):
+        bloq, _ = checar(CURTO + "\n\n[[ESCREVER: ponte para a situação 3, ~40 palavras]]")
+        self.assertEqual(len(bloq), 1)
+
     def test_marcador_de_botao_do_site_nao_conta(self):
         self.assertEqual(checar(CURTO + "\n\n[[CTA: Compartilhar → https://x]]", nome="publicado.md")[0], [])
 

@@ -63,6 +63,8 @@ não vale perder).
 
 **Se a etapa 5 devolver severidade alta** (tese frágil, seção que não prova o que promete),
 volte à etapa 2 antes de seguir, e avise o autor — não maqueie problema estrutural na etapa 6.
+Se a decisão do autor pede trecho novo, o draft seguinte leva o roteiro, não a redação (ver "Prosa
+nova é do autor").
 
 **Etapa 5a — gate de bloqueantes.** Se `linha_editorial: Spoiler`, dispare `revisor-quant`
 depois da etapa 5. O pipeline **não avança para a etapa 6** enquanto houver item marcado
@@ -123,6 +125,30 @@ A etapa 0 lê esse front-matter junto com o corpo do arquivo. Se `linha_editoria
 ausente ou não for um dos dois valores válidos, **o pipeline para e pergunta ao autor** —
 nunca infere pelo assunto do texto (ver Etapa 1 abaixo, é exatamente o erro que aconteceu com
 `2026-09-01-quando-os-modelos-se-rebelam`).
+
+## Prosa nova é do autor
+
+O pipeline revisa a prosa do autor; não escreve no lugar dele. Quando o post precisa de um trecho
+novo de argumento (parágrafo, transição, ponte ou frase que acrescenta ideia), o padrão é um roteiro
+no lugar do trecho:
+
+```
+[[ESCREVER: onde entra · o que o trecho precisa resolver · fatos com fonte · ~N palavras]]
+```
+
+O autor escreve no próprio `04-draft-vN.md` (ou manda o texto na conversa) e o pipeline segue
+dali. O pipeline só redige se o autor pedir, trecho a trecho; registre o pedido em `estado.json`.
+Seguem sem roteiro, como sempre: ajuste de palavra, glosa curta, nome e ano de fonte, `norma` e
+`linha` aceitas. Um `[[ESCREVER` esquecido é bloqueante no `scripts/checar_post.py`.
+
+Vale para as três entradas de prosa nova: o retorno pós-etapa 5, a redação pedida na consolidação
+(etapa 9) e os itens do parecer que pedem redação no gate (etapa 10).
+
+Por quê: decisão do autor em 2026-12-02 (`posts/2026-12-02-explicito-e-melhor-que-implicito`). No
+primeiro post escrito por ele de ponta a ponta, a revisão (norma, linha, fontes, correções técnicas)
+preservou a voz, e os três trechos redigidos pelo pipeline no retorno da etapa 5 foram o que
+destoou numa avaliação externa (fora deste repo). Converge com o dado da casa: o texto escrito nas
+etapas 9 e 10 é o que o autor mais edita no site (ver "Etapa 9").
 
 ## Etapa 1 — linha editorial é campo lido, não decidido
 
@@ -193,8 +219,9 @@ pelo orquestrador; o gate pode reverter". O texto escrito nas etapas 9 e 10 é o
 edita no site (sobrevive 89% e 80%, contra 92–96% do resto; ver
 `pesquisa/epico-revisao-editorial/01-diagnostico.md`, D2).
 
-A consolidação não escreve prosa nova. Se uma correção pede redação (uma glosa, uma transição),
-ela volta à etapa 4 (principal + `voz-syntaxis`), só no trecho. A única peça que ela acrescenta
+A consolidação não escreve prosa nova. Se uma correção pede uma glosa curta, ela volta à etapa 4
+(principal + `voz-syntaxis`), só no trecho. Se pede transição ou outro trecho de argumento, vira
+roteiro `[[ESCREVER: …]]` para o autor (ver "Prosa nova é do autor"). A única peça que ela acrescenta
 é o aviso legal, copiado de `docs/AVISO_LEGAL.md` para o fim do `post.md`, depois de `* * *`.
 
 Depois da passada do agente, rode `python3 scripts/checar_post.py <slug>`. Bloqueante de
@@ -228,8 +255,10 @@ Use `AskUserQuestion` com três saídas: **aprovar**, **ajustar**, **abortar**.
   aceitos exatamente na âncora e não mexe em mais nada. Mostre `git diff posts/<slug>/post.md`.
 - O script imprime a **lista de inserção manual** (botões nativos com o número do parágrafo) e
   os backlinks aceitos, que viram tarefas do autor no Substack. Itens `A`/`X` aceitos pedem
-  redação: aplique na etapa 4 (principal + `voz-syntaxis`), só no trecho citado, e rode
-  `scripts/checar_post.py` antes de mostrar o resultado. Vale para toda redação nova feita no gate.
+  redação: o padrão é o roteiro `[[ESCREVER: …]]` no trecho citado, para o autor escrever; o
+  pipeline redige (etapa 4, principal + `voz-syntaxis`) só se o autor pedir (ver "Prosa nova é do
+  autor"). Rode `scripts/checar_post.py` antes de mostrar o resultado. Vale para toda redação nova
+  feita no gate.
 - Cada rodada que aplica itens do parecer consome **um loop** (conta para
   `MAX_LOOPS_REVISAO`), mesmo sendo reentrada depois da etapa 4. Registre em `estado.json` os
   IDs aceitos e recusados.
@@ -286,6 +315,7 @@ critério de gatilho do infográfico se aplicar (padrão: não existe). Ver skil
 ## Regras que valem para toda etapa
 
 - `_arquivo/` nunca é editado (ver `CLAUDE.md`).
+- Trecho novo de argumento é roteiro para o autor, não redação do pipeline (ver "Prosa nova é do autor").
 - Número, fonte, fórmula ou citação sem verificação vira `[VERIFICAR: ...]` — nunca invente.
 - Cada subagente devolve só um laudo (arquivo em `processo/`) — o transcript sujo dele não
   entra no contexto principal.
