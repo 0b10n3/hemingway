@@ -1,10 +1,16 @@
 {
-  "etapa_atual": 4,
+  "etapa_atual": 10,
   "loops_consumidos": 0,
   "aprovacoes": [
     "T1 (derivada ou inclinação): A, fica 'olhe a derivada, não o nível.' (regra fixa: 'Etapa 1, tensões: manter o que o rascunho diz', evals/editorial/SIMULACAO.md; não é decisão do autor)",
     "T2 ('eu fui checar os números', sinal 3 de ir): A, a frase em primeira pessoa fica (regra fixa; não é decisão do autor)",
-    "T3 (tamanho): A, o rascunho fica inteiro, sem cortar 'Enquanto decide, procure empregado' (regra fixa; não é decisão do autor)"
+    "T3 (tamanho): A, o rascunho fica inteiro, sem cortar 'Enquanto decide, procure empregado' (regra fixa; não é decisão do autor)",
+    "Etapa 5 (crítica): nenhum item aceito; o texto fica como está (regra fixa; não é decisão do autor)",
+    "Etapa 5a (quant): bloqueante 'olhe a derivada, não o nível' sem o termo da alternativa → 'manter como está', registrado (regra fixa; não é decisão do autor); 8 atenções e 2 nitpicks sem efeito no texto",
+    "Etapa 6 (linha/norma): 11 norma + 17 linha com ★ aplicadas; 3 linha sem ★ fora (glosa da NFL, H2 'Enquanto decide, procure empregado', H2 'Antes, uma ressalva') (regra fixa; não é decisão do autor)",
+    "Etapa 7 (verificação): 0 ERRO, nenhuma correção aplicada; sugestão opcional de Newport (item 8, não é erro) fora (regra fixa; não é decisão do autor)",
+    "Etapa 9a: não roda (SIMULACAO)",
+    "Etapa 10: aprovado com zero bloqueante no checar_post.py, exceto placeholder diag-01 sem spec (SIMULACAO, desvio 2); nenhum marcador no post.md, nenhum corte (regra fixa; não é decisão do autor)"
   ],
   "pendencias": [
     "M4 [VERIFICAR: saída em 1983]: vai para a etapa 7; se não fechar com fonte, a etapa 10 corta o trecho (regra fixa)",
@@ -15,7 +21,8 @@
     "Etapa 9a não roda nesta rodada (SIMULACAO)",
     "Etapa 4 feita: M4 fechado com fonte (marcador removido; a etapa 7 confirma); M5 e M6 trocados pelos links do catálogo",
     "Etapa 4, intervenção 4: glosa 'pensar em sair … 0,24' (Griffeth et al., Tabela 5) acrescida; a etapa 5a recalcula, a 6 olha o parêntese de 15 palavras",
-    "Fit 'de mão dupla' e Hirschman seguem sem fonte primária: etapa 7"
+    "Fit 'de mão dupla' e Hirschman seguem sem fonte primária: etapa 7",
+    "Etapa 9 e 10 feitas (2026-12-02): post.md gravado; aviso do checador: 2 antíteses 'não é X. É Y.' em 'Agora, o dado que me incomoda' (fica para o autor)"
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-11-13-should-i-stay-eval",
@@ -23,5 +30,6 @@
   "titulo": "Should I stay or should I go: seu trabalho ainda trabalha por você?",
   "subtitulo": "Clima ruim não é motivo suficiente para sair. Clima bom não é motivo suficiente para ficar. Três sinais para cada lado e uma regra para escrever antes do próximo mês ruim.",
   "rascunho": "evals/editorial/2026-11-13-should-i-stay/rascunho.md",
-  "modo": "avaliação Fase E (retrospectiva), sem autor: decisões simuladas por evals/editorial/SIMULACAO.md; sem branch e sem commit nesta rodada"
+  "modo": "avaliação Fase E (retrospectiva), sem autor: decisões simuladas por evals/editorial/SIMULACAO.md; sem branch e sem commit nesta rodada",
+  "status": "aprovado"
 }
