@@ -12,6 +12,7 @@ Roteiro: `pesquisa/epico-revisao-editorial/03-avaliacao.md` §3.B. Rodada em 202
 - **Etapa 9a:** não roda; o parecer fica fora da medida de texto.
 - **Etapa 10:** aprovar só com zero bloqueante no `scripts/checar_post.py`; cada marcador (`[VERIFICAR`, `[PREENCHER`,
   `[LINK`, `[[ESCREVER` etc.) é resolvido cortando o trecho.
+  Exceção: placeholder `graf-/diag-/info-` sem spec não conta, porque a etapa 8 não roda (desvio 2).
 - Nenhuma pergunta ao autor: onde o pipeline perguntaria, vale a regra acima ou "manter o que o rascunho diz".
 
 ## Desvios em relação ao roteiro de 16/11
@@ -29,3 +30,8 @@ Roteiro: `pesquisa/epico-revisao-editorial/03-avaliacao.md` §3.B. Rodada em 202
 ## Vazamento
 
 Os 4 posts foram evidência na Fase D e na v2.1.0 do guia: a retrospectiva mede mecânica, não generalização.
+
+## Achados de processo (anotados durante a rodada, sem mexer no sistema)
+
+- O `scripts/checar_post.py` não pega `[NOTA DO AUTOR` nem `[CTA` (marcadores de rascunho). Se um deles vazar para o
+  `post.md`, o gate não bloqueia. Visto na preparação de du252 (etapa 0).
