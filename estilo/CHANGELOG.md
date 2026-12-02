@@ -1,5 +1,33 @@
 # Changelog — guia de voz Syntaxis
 
+## v2.1.0 — 2026-12-02
+
+Revisão periódica pelo modo `atualizar` da forja, depois do terceiro post colhido desde a v2.0.0.
+**Minor**: uma regra alterada, nenhuma revogada.
+
+**Corpus:** mais 3 posts publicados, com extração e edições colhidas: cara-eu-ganho-coroa-eu-nao-perco
+(18/11), a-peca-mais-simples (23/11) e explicito-e-melhor-que-implicito (02/12). São 34 posts e cerca de
+65.100 palavras publicadas.
+
+| v2.0.0 | v2.1.0 | Evidência |
+|---|---|---|
+| Regra 1: parágrafo de ~35 palavras (aviso acima de 40) | **~28 palavras** (aviso acima de 35; máximo de 90 mantido) | mediana de 28,4 no site nos 11 posts de 11/09 a 13/11; 27,9, 28,3 e 23,1 nos três novos; o 34,3 da v2.0.0 vinha puxado por agosto (69, 39, 42, 41); dividir parágrafo é a edição mais frequente do autor (178 vezes em 17 posts) |
+| §5, movimento 3 (palavra-chave repetida): 3 posts | 4 posts | "replicar", ~28 vezes, em cara-eu-ganho-coroa-eu-nao-perco |
+| §8 | + rótulo em negrito em item de lista (3 de 3 posts); + «X tem nome:» é do autor, não tique (5 posts, nos rascunhos); contagens atualizadas (citação em bloco 7, imagem antes do 1º parágrafo 6, figura anunciada por dois-pontos 7) | extrações de 2026-12-02 |
+
+**Sem mudança, com o porquê:**
+- Travessão: zero nos três posts novos, dentro da regra 3.
+- Negrito: 5,5 a 8,0 por mil, no topo da faixa observada (0 a ~8). A regra 4 é sem cota.
+- Antítese «não é X. É Y.»: os extratores a marcam em 18/11 e 23/11, e o autor a manteve no site
+  (p→s 0,996 e 1,000). Segue a regra 20, com teto.
+- Tabela em array LaTeX (18/11): um post só, anterior à decisão de tabela como figura (`go.Table`).
+
+**Junto com a mudança:** `voz.fingerprint.json` (`metas_publicado` e regra 1), o checklist da §9 e
+`.claude/agents/revisor-gramatical.md`. O `scripts/checar_post.py` lê as metas do fingerprint.
+
+**Aprovado por:** autor, em 2026-12-02: regra 1 (alvo 28, aviso 35) e contagem do movimento 3. As
+entradas da §8 entraram sem aprovação, como o protocolo permite.
+
 ## v2.0.0 — 2026-11-16
 
 Atualização pelo modo `atualizar` da forja, com o corpus publicado (épico de revisão editorial,

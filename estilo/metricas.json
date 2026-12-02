@@ -493,6 +493,55 @@
       },
       "genero": "substack-publicado-pipeline"
     },
+    "estilo/corpus/publicados/a-peca-mais-simples.md": {
+      "palavras": 3755,
+      "frases": {
+        "total": 192,
+        "mediana": 18.0,
+        "p10": 5.0,
+        "p90": 38.0,
+        "desvio_padrao": 12.89
+      },
+      "paragrafos": {
+        "total": 136,
+        "media_palavras": 27.6
+      },
+      "lexico": {
+        "type_token_ratio": 0.2517,
+        "hapax_legomena": 571,
+        "hapax_por_mil": 152.06
+      },
+      "pontuacao_por_mil_palavras": {
+        ".": 64.98,
+        ",": 90.01,
+        ";": 2.4,
+        ":": 14.38,
+        "—": 0.0,
+        "-": 7.99,
+        "(": 11.98,
+        ")": 11.98,
+        "\"": 0.0,
+        "!": 0.0,
+        "?": 1.33,
+        "…": 0.0
+      },
+      "conectivos_por_mil": 0.27,
+      "marcadores_contra_argumento_por_mil": 0.53,
+      "primeira_pessoa": {
+        "singular_por_mil": 1.6,
+        "plural_por_mil": 2.13
+      },
+      "perguntas_por_mil": 1.33,
+      "numeros_por_mil": 67.38,
+      "siglas_por_mil": 24.5,
+      "indicios_formula_por_mil": 5.59,
+      "voz_passiva_aproximada_por_mil": 2.4,
+      "bloco_medio_antes_de_subtitulo": {
+        "n_blocos": 17,
+        "media_palavras": 193.5
+      },
+      "genero": "substack-publicado-pipeline"
+    },
     "estilo/corpus/publicados/borboletas-caos-e-carreira.md": {
       "palavras": 2678,
       "frases": {
@@ -539,6 +588,55 @@
       "bloco_medio_antes_de_subtitulo": {
         "n_blocos": 9,
         "media_palavras": 266.2
+      },
+      "genero": "substack-publicado-pipeline"
+    },
+    "estilo/corpus/publicados/cara-eu-ganho-coroa-eu-nao-perco.md": {
+      "palavras": 3410,
+      "frases": {
+        "total": 174,
+        "mediana": 15.0,
+        "p10": 5.3,
+        "p90": 39.0,
+        "desvio_padrao": 15.04
+      },
+      "paragrafos": {
+        "total": 122,
+        "media_palavras": 28.0
+      },
+      "lexico": {
+        "type_token_ratio": 0.2578,
+        "hapax_legomena": 505,
+        "hapax_por_mil": 148.09
+      },
+      "pontuacao_por_mil_palavras": {
+        ".": 69.21,
+        ",": 82.99,
+        ";": 0.29,
+        ":": 16.72,
+        "—": 0.0,
+        "-": 18.18,
+        "(": 16.13,
+        ")": 16.13,
+        "\"": 0.0,
+        "!": 0.0,
+        "?": 2.64,
+        "…": 0.0
+      },
+      "conectivos_por_mil": 0.29,
+      "marcadores_contra_argumento_por_mil": 3.23,
+      "primeira_pessoa": {
+        "singular_por_mil": 2.05,
+        "plural_por_mil": 0.0
+      },
+      "perguntas_por_mil": 2.64,
+      "numeros_por_mil": 50.44,
+      "siglas_por_mil": 23.75,
+      "indicios_formula_por_mil": 8.5,
+      "voz_passiva_aproximada_por_mil": 1.76,
+      "bloco_medio_antes_de_subtitulo": {
+        "n_blocos": 14,
+        "media_palavras": 220.2
       },
       "genero": "substack-publicado-pipeline"
     },
@@ -884,6 +982,55 @@
         "media_palavras": 118.9
       },
       "genero": "substack-publicado-pre-pipeline"
+    },
+    "estilo/corpus/publicados/explicito-e-melhor-que-implicito.md": {
+      "palavras": 2277,
+      "frases": {
+        "total": 129,
+        "mediana": 14,
+        "p10": 6.0,
+        "p90": 32.2,
+        "desvio_padrao": 13.53
+      },
+      "paragrafos": {
+        "total": 84,
+        "media_palavras": 27.1
+      },
+      "lexico": {
+        "type_token_ratio": 0.3557,
+        "hapax_legomena": 523,
+        "hapax_por_mil": 229.69
+      },
+      "pontuacao_por_mil_palavras": {
+        ".": 65.0,
+        ",": 51.82,
+        ";": 0.44,
+        ":": 5.27,
+        "—": 0.0,
+        "-": 4.83,
+        "(": 8.78,
+        ")": 8.78,
+        "\"": 0.0,
+        "!": 0.0,
+        "?": 7.03,
+        "…": 0.0
+      },
+      "conectivos_por_mil": 0.88,
+      "marcadores_contra_argumento_por_mil": 2.2,
+      "primeira_pessoa": {
+        "singular_por_mil": 6.59,
+        "plural_por_mil": 2.64
+      },
+      "perguntas_por_mil": 7.03,
+      "numeros_por_mil": 14.49,
+      "siglas_por_mil": 11.86,
+      "indicios_formula_por_mil": 0.0,
+      "voz_passiva_aproximada_por_mil": 1.76,
+      "bloco_medio_antes_de_subtitulo": {
+        "n_blocos": 5,
+        "media_palavras": 419.4
+      },
+      "genero": "substack-publicado-pipeline"
     },
     "estilo/corpus/publicados/frequencia-de-capitalizacao.md": {
       "palavras": 3033,
@@ -1867,20 +2014,20 @@
     }
   },
   "agregado_geral": {
-    "textos": 32,
-    "palavras_total": 64505,
-    "frase_mediana_media_ponderada": 16.55,
-    "frase_desvio_padrao_media_ponderada": 15.27,
-    "paragrafo_media_palavras_media_ponderada": 29.98,
+    "textos": 35,
+    "palavras_total": 73947,
+    "frase_mediana_media_ponderada": 16.47,
+    "frase_desvio_padrao_media_ponderada": 15.09,
+    "paragrafo_media_palavras_media_ponderada": 29.68,
     "type_token_ratio_media": 0.32,
-    "conectivos_por_mil_media": 2.99,
-    "marcadores_contra_argumento_por_mil_media": 2.73,
-    "primeira_pessoa_singular_por_mil_media": 2.64,
-    "primeira_pessoa_plural_por_mil_media": 1.86,
-    "perguntas_por_mil_media": 3.04,
-    "numeros_por_mil_media": 53.22,
-    "siglas_por_mil_media": 13.05,
-    "voz_passiva_aproximada_por_mil_media": 2.87
+    "conectivos_por_mil_media": 2.67,
+    "marcadores_contra_argumento_por_mil_media": 2.62,
+    "primeira_pessoa_singular_por_mil_media": 2.68,
+    "primeira_pessoa_plural_por_mil_media": 1.81,
+    "perguntas_por_mil_media": 3.06,
+    "numeros_por_mil_media": 52.62,
+    "siglas_por_mil_media": 14.09,
+    "voz_passiva_aproximada_por_mil_media": 2.76
   },
   "agregado_por_genero": {
     "dissertacao": {
@@ -1916,20 +2063,20 @@
       "voz_passiva_aproximada_por_mil_media": 2.83
     },
     "substack-publicado-pipeline": {
-      "textos": 16,
-      "palavras_total": 38865,
-      "frase_mediana_media_ponderada": 16.56,
-      "frase_desvio_padrao_media_ponderada": 15.71,
-      "paragrafo_media_palavras_media_ponderada": 31.41,
-      "type_token_ratio_media": 0.33,
-      "conectivos_por_mil_media": 1.16,
-      "marcadores_contra_argumento_por_mil_media": 2.37,
-      "primeira_pessoa_singular_por_mil_media": 3.68,
-      "primeira_pessoa_plural_por_mil_media": 0.75,
-      "perguntas_por_mil_media": 2.75,
-      "numeros_por_mil_media": 35.33,
-      "siglas_por_mil_media": 17.29,
-      "voz_passiva_aproximada_por_mil_media": 2.5
+      "textos": 19,
+      "palavras_total": 48307,
+      "frase_mediana_media_ponderada": 16.44,
+      "frase_desvio_padrao_media_ponderada": 15.34,
+      "paragrafo_media_palavras_media_ponderada": 30.67,
+      "type_token_ratio_media": 0.32,
+      "conectivos_por_mil_media": 1.02,
+      "marcadores_contra_argumento_por_mil_media": 2.28,
+      "primeira_pessoa_singular_por_mil_media": 3.54,
+      "primeira_pessoa_plural_por_mil_media": 0.89,
+      "perguntas_por_mil_media": 2.84,
+      "numeros_por_mil_media": 37.9,
+      "siglas_por_mil_media": 18.05,
+      "voz_passiva_aproximada_por_mil_media": 2.4
     },
     "substack-publicado-pre-pipeline": {
       "textos": 15,

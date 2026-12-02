@@ -1,15 +1,15 @@
 {
-  "versao": "2.0.0",
-  "atualizado_em": "2026-11-16",
-  "commit_base": "a399245",
+  "versao": "2.1.0",
+  "atualizado_em": "2026-12-02",
+  "commit_base": "e4cf735",
   "confianca_global": "alta",
   "confianca_nota": "alta para forma; média para léxico e postura (ver estilo-autoral.md §10)",
   "corpus_ref": "estilo/corpus-manifest.json",
   "metas_publicado": {
-    "_fonte": "pesquisa/epico-revisao-editorial/dados/b3-estratos.json, estrato 'site' (16 posts da era pipeline)",
+    "_fonte": "pesquisa/epico-revisao-editorial/dados/b3-estratos.json, estrato 'site' (16 posts da era pipeline); alvo do parágrafo revisto na v2.1.0 (2026-12-02): mediana 28,4 no site de 11/09 a 13/11",
     "paragrafo_media_palavras": {
-      "alvo": 35,
-      "aviso_acima": 40,
+      "alvo": 28,
+      "aviso_acima": 35,
       "maximo_paragrafo": 90
     },
     "pct_paragrafo_1_frase": {
@@ -42,9 +42,9 @@
   "regras": [
     {
       "id": 1,
-      "traco": "parágrafo curto (~35 palavras, ~45% de uma frase); frase curta isolada como virada",
+      "traco": "parágrafo curto (~28 palavras, ~45% de uma frase); frase curta isolada como virada",
       "confianca": "alta",
-      "evidencia": "16/16 posts; 174 divisões feitas pelo autor",
+      "evidencia": "mediana 28,4 no site desde set/2026 (11 posts) e 23–28 nos 3 posts seguintes; 178 divisões feitas pelo autor em 17 posts",
       "checagem": "mecanica"
     },
     {

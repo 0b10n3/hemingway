@@ -51,7 +51,7 @@ Medidos nas edições do autor entre o `post.md` e o publicado
 `voz-syntaxis/references/antipadroes.md`.
 
 1. **Parágrafo acima de ~60 palavras:** proponha a quebra na virada, com a frase que conclui
-   sozinha. O autor divide parágrafos em todos os posts (média publicada: ~35 palavras).
+   sozinha. O autor divide parágrafos em todos os posts (média publicada desde set/2026: ~28 palavras).
 2. **Travessão:** acima de ~3 por mil palavras, em título ou subtítulo, ou como continuação de
    subtítulo ("— e por que…"), proponha vírgula, dois-pontos, parêntese ou ponto. O autor corta
    quase metade dos travessões do pipeline.
