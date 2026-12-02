@@ -1,11 +1,15 @@
 {
-  "etapa_atual": 0,
+  "etapa_atual": 1,
   "loops_consumidos": 0,
   "aprovacoes": [
     "Linha editorial: Spoiler (declarada pelo autor em 2026-12-02, antes do pipeline; rascunho sem front-matter)"
   ],
-  "pendencias": [],
+  "pendencias": [
+    "Tensão T1 (gate): fontes sem nome no corpo — nomear (regra 13) ou manter a forma do autor"
+  ],
   "commit_inicial": "0fd91b0",
   "slug": "2026-12-02-explicito-e-melhor-que-implicito",
-  "linha_editorial": "Spoiler"
+  "linha_editorial": "Spoiler",
+  "titulo": "Explícito é melhor que implícito",
+  "subtitulo": "Uma conversa sobre o que fazer para evoluir sua carreira"
 }
