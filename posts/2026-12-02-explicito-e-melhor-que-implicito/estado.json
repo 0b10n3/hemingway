@@ -15,14 +15,14 @@
     "Gate — marketing: aceito C3 (pergunta por e-mail no fecho); recusados C1, C2, R1, B1–B3 (autor). Uma rodada de aplicação: 1 loop",
     "Gate — tag 'Desenvolvimento Profissional' fica (autor)",
     "Gate — ponto final dentro do negrito em 'Ele existe no sistema, mas não serve para você.' (padronização tipográfica)",
-    "Gate humano (etapa 10): APROVADO pelo autor em 2026-12-02. Publicação e merge são ações do autor."
+    "Gate humano (etapa 10): APROVADO pelo autor em 2026-12-02. Publicação e merge são ações do autor.",
+    "Publicado em 2026-12-02 (https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito); colheita no mesmo dia: p→s = 0,986, 7,4 edições de estilo por mil palavras (base 16,8); edições concentradas na lista de perguntas (texto do autor); trechos do pipeline intactos; 3 junções de parágrafo dentro de itens da lista"
   ],
   "pendencias": [
     "Pontos vistos e mantidos pelo autor: críticas 8 (rival externo), 10 (M do SMART sem número; meta de aprendizagem), 13 e 14; 06-revisao, problema B (passos para quem está nas situações 1 e 2)",
     "Aviso T1.5 × T1.6: Epton et al. (passo 5) não acharam efeito de meta com feedback, que Mento et al. (passo 4) afirmam",
     "Risco X1: na distribuição, a frase sobre líderes que protegem o cargo só vai com 'parte dos líderes', ou não vai",
     "Risco X2: pôr este post e o de 13/11 (should-i-stay) no cluster carreira em marketing/clusters.yaml e regerar o catálogo",
-    "Substack, à mão: subir figuras/graf-01.png no placeholder, com o alt-text",
     "Draft _arquivo/drafts/2026-12-02_PDI.md fora do git: o autor commita em main, escopo arquivo"
   ],
   "commit_inicial": "0fd91b0",
