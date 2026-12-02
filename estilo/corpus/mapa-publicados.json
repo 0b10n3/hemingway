@@ -455,10 +455,24 @@
   "section_name": null,
   "epoca": "pipeline",
   "slug_repo": "2026-11-23-a-peca-mais-simples",
-  "fonte_mapa": "inferido (data + slug)",
+  "fonte_mapa": "url_publicada",
   "rascunho": "_arquivo/drafts/2026-11-23_A Peça Mais Simples_draft.md",
   "rascunho_tipo": "rascunho",
   "amostra_v1": null,
   "captura": "_arquivo/publicados/2026-11-24_a-peca-mais-simples.json"
+ },
+ {
+  "slug_site": "explicito-e-melhor-que-implicito",
+  "url": "https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito",
+  "post_date": "2026-12-02",
+  "titulo": "Explícito é melhor que implícito",
+  "section_name": null,
+  "epoca": "pipeline",
+  "slug_repo": "2026-12-02-explicito-e-melhor-que-implicito",
+  "fonte_mapa": "inferido (data + slug)",
+  "rascunho": "_arquivo/drafts/2026-12-02_PDI.md",
+  "rascunho_tipo": "rascunho",
+  "amostra_v1": null,
+  "captura": "_arquivo/publicados/2026-12-02_explicito-e-melhor-que-implicito.json"
  }
 ]

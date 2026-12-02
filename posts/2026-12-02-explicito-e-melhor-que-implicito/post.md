@@ -6,6 +6,7 @@ data: 2026-12-02
 linha_editorial: Spoiler
 tags: [Spoiler, Carreira, Mercado Financeiro, Desenvolvimento Profissional]
 status: aprovado
+url_publicada: https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito
 resumo: "O desenvolvimento da sua carreira não pode ficar implícito nem depender do chefe: a falta de um PDI, ou um PDI de fachada, diz em que situação você está e para onde o plano deve apontar, e em qualquer caso você escreve o seu."
 ---
 

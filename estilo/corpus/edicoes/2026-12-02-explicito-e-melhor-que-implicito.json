@@ -1,0 +1,448 @@
+{
+ "slug_repo": "2026-12-02-explicito-e-melhor-que-implicito",
+ "slug_site": "explicito-e-melhor-que-implicito",
+ "linha_editorial": "Spoiler",
+ "rascunho": "_arquivo/drafts/2026-12-02_PDI.md",
+ "rascunho_tipo": "rascunho",
+ "post_md_base": {
+  "commit": "atual",
+  "similaridade_base": 0.986,
+  "similaridade_versao_atual": 0.986
+ },
+ "palavras": {
+  "rascunho": 2230,
+  "post_md": 2293,
+  "publicado": 2303
+ },
+ "similaridade": {
+  "rascunho_post_md": 0.805,
+  "post_md_publicado": 0.986,
+  "rascunho_publicado": 0.792
+ },
+ "resumo_classe": {
+  "substituicao": 9,
+  "remocao": 3,
+  "fusao_paragrafo": 3,
+  "insercao": 2,
+  "imagem": 1,
+  "cta": 1,
+  "legenda": 1
+ },
+ "resumo_natureza": {
+  "estilo": 17,
+  "layout-substack": 2,
+  "marketing": 1
+ },
+ "sinais": {
+  "acrescimo_autoral": 10,
+  "reversao": 2
+ },
+ "operacoes": [
+  {
+   "classe": "imagem",
+   "natureza": "layout-substack",
+   "antes": "",
+   "depois": "⟦IMG⟧",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 4,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "criar um clima de frustração. [[…]] A linguagem de programação Python possui",
+   "pos_antes": [
+    88,
+    88
+   ],
+   "tipo": "insercao",
+   "id": 1
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "de",
+   "depois": "do",
+   "palavras_antes": 1,
+   "palavras_depois": 1,
+   "bloco_antes": 31,
+   "bloco_depois": 32,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "cargo sem que exista a vaga [[…]] próximo nível. Nesse cenário,",
+   "pos_antes": [
+    656,
+    657
+   ],
+   "id": 2
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "responda com honestidade",
+   "depois": "responder de forma honesta às perguntas abaixo pode ajudar a montar a big picture pra você",
+   "palavras_antes": 3,
+   "palavras_depois": 16,
+   "bloco_antes": 67,
+   "bloco_depois": 68,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "”. Antes de seguir, [[…]] : A minha área gera receita",
+   "pos_antes": [
+    1647,
+    1650
+   ],
+   "id": 3
+  },
+  {
+   "classe": "insercao",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "é vista como uma área que",
+   "palavras_antes": 0,
+   "palavras_depois": 6,
+   "bloco_antes": null,
+   "bloco_depois": 69,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "com honestidade: A minha área [[…]] gera receita ou aparece como custo",
+   "pos_antes": [
+    1654,
+    1654
+   ],
+   "id": 4
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "como",
+   "depois": "apenas no",
+   "palavras_antes": 1,
+   "palavras_depois": 2,
+   "bloco_antes": 68,
+   "bloco_depois": 69,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "minha área gera receita ou aparece [[…]] custo no rateio? Existe uma",
+   "pos_antes": [
+    1658,
+    1659
+   ],
+   "id": 5
+  },
+  {
+   "classe": "remocao",
+   "natureza": "estilo",
+   "antes": "no rateio",
+   "depois": "",
+   "palavras_antes": 2,
+   "palavras_depois": 0,
+   "bloco_antes": 68,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": "rascunho",
+   "contexto": "gera receita ou aparece como custo [[…]] ? Existe uma vaga acima da",
+   "pos_antes": [
+    1660,
+    1662
+   ],
+   "id": 6
+  },
+  {
+   "classe": "insercao",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "perspectiva de",
+   "palavras_antes": 0,
+   "palavras_depois": 2,
+   "bloco_antes": null,
+   "bloco_depois": 70,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "como custo no rateio? Existe [[…]] uma vaga acima da minha nos",
+   "pos_antes": [
+    1664,
+    1664
+   ],
+   "id": 7
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "nos",
+   "depois": "para os",
+   "palavras_antes": 1,
+   "palavras_depois": 2,
+   "bloco_antes": 69,
+   "bloco_depois": 70,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "Existe uma vaga acima da minha [[…]] próximos 12 a 24 meses?",
+   "pos_antes": [
+    1669,
+    1670
+   ],
+   "id": 8
+  },
+  {
+   "classe": "remocao",
+   "natureza": "estilo",
+   "antes": "Quem está nela pretende sair?",
+   "depois": "",
+   "palavras_antes": 5,
+   "palavras_depois": 0,
+   "bloco_antes": 69,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": "rascunho",
+   "contexto": "próximos 12 a 24 meses? [[…]] O meu líder tem incentivo para",
+   "pos_antes": [
+    1676,
+    1682
+   ],
+   "id": 9
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "tem incentivo para",
+   "depois": "demonstra estar motivado a",
+   "palavras_antes": 3,
+   "palavras_depois": 4,
+   "bloco_antes": 70,
+   "bloco_depois": 71,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "pretende sair? O meu líder [[…]] me desenvolver? E interesse?",
+   "pos_antes": [
+    1685,
+    1688
+   ],
+   "id": 10
+  },
+  {
+   "classe": "remocao",
+   "natureza": "estilo",
+   "antes": "? E interesse",
+   "depois": "",
+   "palavras_antes": 2,
+   "palavras_depois": 0,
+   "bloco_antes": 70,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": "rascunho",
+   "contexto": "líder tem incentivo para me desenvolver [[…]] ? Quando foi a última conversa",
+   "pos_antes": [
+    1690,
+    1693
+   ],
+   "id": 11
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "que",
+   "depois": "“",
+   "palavras_antes": 1,
+   "palavras_depois": 0,
+   "bloco_antes": 72,
+   "bloco_depois": 73,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": "rascunho",
+   "contexto": "de fim de ano? O [[…]] eu quero ser daqui a dois",
+   "pos_antes": [
+    1712,
+    1713
+   ],
+   "id": 12
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "quero ser daqui a dois anos",
+   "depois": "” do futuro",
+   "palavras_antes": 6,
+   "palavras_depois": 2,
+   "bloco_antes": 72,
+   "bloco_depois": 73,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "de ano? O que eu [[…]] cabe nesta área? As respostas",
+   "pos_antes": [
+    1714,
+    1720
+   ],
+   "id": 13
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "área",
+   "depois": "equipe",
+   "palavras_antes": 1,
+   "palavras_depois": 1,
+   "bloco_antes": 72,
+   "bloco_depois": 73,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "daqui a dois anos cabe nesta [[…]] ? As respostas dizem para onde",
+   "pos_antes": [
+    1722,
+    1723
+   ],
+   "id": 14
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "funcionaram",
+   "depois": "funcionam",
+   "palavras_antes": 1,
+   "palavras_depois": 1,
+   "bloco_antes": 89,
+   "bloco_depois": 88,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": ", indica que metas assumidas publicamente [[…]] melhor. E é nessa conversa",
+   "pos_antes": [
+    2388,
+    2389
+   ],
+   "id": 15
+  },
+  {
+   "classe": "cta",
+   "natureza": "marketing",
+   "antes": "",
+   "depois": "⟦CTA⟧",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 95,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "de partida do seu PDI. [[…]] E, se alguma expectativa sobre",
+   "pos_antes": [
+    2569,
+    2569
+   ],
+   "tipo": "insercao",
+   "id": 16
+  },
+  {
+   "classe": "fusao_paragrafo",
+   "natureza": "estilo",
+   "antes": "que discutimos acima entram nas oportunidades e ameaças.",
+   "depois": "Para as hard skills, construí o Syntaxis",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 83,
+   "bloco_depois": 84,
+   "sinais": [
+    "reversao"
+   ],
+   "restaurou_rascunho": true,
+   "origem_antes": null,
+   "contexto": "que discutimos acima entram nas oportunidades e ameaças. Para as hard skills, construí o Syntaxis",
+   "pos_antes": [
+    2063,
+    2065
+   ],
+   "id": 17
+  },
+  {
+   "classe": "fusao_paragrafo",
+   "natureza": "estilo",
+   "antes": "por você, essa resposta já está dada.",
+   "depois": "Na prática, “aprender Python” deve",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 85,
+   "bloco_depois": 85,
+   "sinais": [
+    "reversao"
+   ],
+   "restaurou_rascunho": true,
+   "origem_antes": null,
+   "contexto": "por você, essa resposta já está dada. Na prática, “aprender Python” deve",
+   "pos_antes": [
+    2169,
+    2171
+   ],
+   "id": 18
+  },
+  {
+   "classe": "fusao_paragrafo",
+   "natureza": "estilo",
+   "antes": "que ela espera de você e até quando.",
+   "depois": "Se você está na primeira ou na segunda",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 89,
+   "bloco_depois": 88,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "que ela espera de você e até quando. Se você está na primeira ou na segunda",
+   "pos_antes": [
+    2414,
+    2416
+   ],
+   "id": 19
+  },
+  {
+   "classe": "legenda",
+   "natureza": "layout-substack",
+   "antes": "Empresas com PDI sobem de 65% em 2025 para 71% em 2026; com processo estruturado de feedback, caem de 54% para 44%.",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 54,
+   "bloco_depois": 55,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "54% para 44%. [[…]] A conta é simples. Se",
+   "pos_antes": [
+    1385,
+    1386
+   ],
+   "id": 20
+  }
+ ]
+}
