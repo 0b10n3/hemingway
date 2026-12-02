@@ -6,6 +6,7 @@ data: 2026-11-18
 linha_editorial: Notas de um Professor
 tags: [Notas de um Professor, Renda Fixa, Arbitragem, Precificação]
 status: aprovado
+url_publicada: https://syntaxis.substack.com/p/cara-eu-ganho-coroa-eu-nao-perco
 resumo: "Arbitragem, Lei do Preço Único e carteira replicante: por que o preço de um título é o custo de montar o mesmo fluxo, como replicar uma NTN-F com LTNs e como separar arbitragem de aposta de correlação."
 ---
 

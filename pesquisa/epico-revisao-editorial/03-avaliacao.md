@@ -98,7 +98,8 @@ da captura em `_arquivo/publicados/`; bloqueantes de `scripts/checar_post.py <sl
   (0,847–0,994 e 1,8–62,1), então o sinal é a direção repetida, não um salto fora da faixa.
 - **Bloqueantes: sem regressão** (0 nos três, contra 10 marcadores na base). Fica.
 - **Alt-text: não se moveu** (0 de 10). O `checar_post.py` imprime a lista para colar, mas ela não
-  chega ao Substack. Pelo critério, é item a reverter ou a mudar de forma. Decisão do autor.
+  chega ao Substack. Pelo critério, é item a reverter ou a mudar de forma. **Decisão do autor
+  (2026-12-02): manter a lista**; ele passa a colar o alt-text ao subir a imagem.
 - **CTA aceitos: 2 de 4**, contra 0 de 5. Melhorou, com n pequeno.
 - **Ressalvas.** No post de 23/11, o autor editou o `post.md` no próprio gate, o que puxa p→s para
   cima. A sobrevivência das etapas 9 e 10 não foi
