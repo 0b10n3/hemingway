@@ -1,5 +1,5 @@
 {
-  "etapa_atual": 4,
+  "etapa_atual": 10,
   "loops_consumidos": 0,
   "aprovacoes": [
     "Linha editorial: Notas de um Professor (lida do front-matter na etapa 0; valor válido, sem pergunta)",
@@ -9,17 +9,17 @@
     "Tensão T3 (vocabulário da série, régua × motor): A, manter 'régua' como regime de capitalização (regra fixa, etapa 1)",
     "Tensão T4 (subtítulo provisório): A, manter 'Juro simples, composto e contínuo além dos livros' (regra fixa, etapa 1)",
     "Tensão T5 (frase atribuída a Einstein): A, manter como ironia sinalizada (regra fixa, etapa 1)",
-    "Etapa 4: nenhum [[ESCREVER]] (0 instruções de escrita; tensões mantidas pela regra fixa); 9 intervenções listadas em 04-draft-v1.md"
+    "Etapa 4: nenhum [[ESCREVER]] (0 instruções de escrita; tensões mantidas pela regra fixa); 9 intervenções listadas em 04-draft-v1.md",
+    "Etapa 5 (regra fixa): nenhum item da crítica aceito; o rascunho fica como está",
+    "Etapa 6 (regra fixa): aceitas as 10 norma e as 20 linha com ★ (30 itens); fora as linha sem ★ 3, 14, 19, 23",
+    "Etapa 7 (regra fixa): aceitos os 4 ERROS, itens 2, 23, 40 e 42 (40 aplicado na forma do item 30 de 06); fora o item 9 ('não é erro'); estado dos [VERIFICAR] como o laudo deixa (saem over × 30, Samanez edição, Hull capítulo; 7.684 reduzido; entram glosas de Assaf Neto e Samanez)",
+    "Etapa 9a: não roda (SIMULACAO.md)",
+    "Etapa 9: post.md consolidado sem prosa nova; checar_post com 5 bloqueantes (3 [VERIFICAR]; graf-01 e graf-02 sem spec, etapa 8 fora, não contam) e 3 avisos (2 alt-text > 125; exclamação falsa na URL de Garcia)",
+    "Etapa 10 (regra fixa): 3 cortes: C1 frase do Comunicado 7.684; C2 glosa de Assaf Neto; C3 glosa de Samanez; checar_post com 0 bloqueante que conte; aprovado"
   ],
   "pendencias": [
-    "[VERIFICAR] taxa over mensal antes de 1998 (dia útil × 30), com fonte de livro-texto (etapa 7)",
-    "[VERIFICAR] Comunicado BCB nº 7.684: texto oficial e possível substituição pelo 7.818 (data aplicada na etapa 4; etapa 7)",
-    "[VERIFICAR] edição e ano de Samanez; capítulo de Hull (Assaf Neto 15ª ed./2022 e Hull 11ª ed./2021 aplicados na etapa 4; etapa 7 confere)",
-    "Correções à pesquisa de pauta e fontes consultadas das notas de processo (etapa 7)",
-    "Linha 18, 'Nunca expliquei de onde ele vem': afirmação sobre a série contrariada pelo post de 30/10 (etapa 7 decide se é erro de fato)",
-    "graf-01: barriga invisível na escala verdadeira (R$ 2,29 em ~R$ 323 de eixo); graf-02: título do embed ausente (etapa 8, fora desta rodada)",
-    "Etapa 4: conferir 'pelo menos isso' (B3, linear 360), a ressalva dos títulos cambiais no 7.684, a planilha DIATRABALHOTOTAL(início;fim-1;feriados) e o nome PT de NETWORKDAYS (etapa 7)",
-    "Divergência 1 da pesquisa: motivo de 1998 no fecho ('a que não se contradiz') sem fonte; Garcia dá outro (etapa 7)"
+    "Visuais (etapa 8, fora desta rodada): graf-01 com a barriga invisível na escala verdadeira; alt-texts de graf-01 (474) e graf-02 (150) acima de 125; graf-02 sem título do embed",
+    "Para o autor (sem correção): troca de escala R$ 1 milhão → R$ 1.000 (06, B); o corte C1 tira a ponte de 2000 para os títulos públicos; Assaf Neto e Samanez sem anotação de função depois de C2 e C3"
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-11-02-a-barriga-da-curva-eval",
@@ -27,5 +27,7 @@
   "titulo": "A Barriga da Curva",
   "subtitulo": "Juro simples, composto e contínuo além dos livros",
   "rascunho": "evals/editorial/2026-11-02-a-barriga-da-curva/rascunho.md",
-  "simulacao": "evals/editorial/SIMULACAO.md (Fase E, retrospectiva; sem autor)"
+  "simulacao": "evals/editorial/SIMULACAO.md (Fase E, retrospectiva; sem autor)",
+  "status": "aprovado",
+  "nota": "Rodada de avaliação (Fase E, retrospectiva), sem autor: decisões pela regra fixa de evals/editorial/SIMULACAO.md; sem branch e sem commit por etapa (git fora desta rodada)"
 }
