@@ -82,9 +82,29 @@ Na sessão nova, para cada um dos 4 rascunhos (`_arquivo/drafts/` de 30/10, 02/1
 
 ## 4. Resultados — prospectiva
 
-| Post | Similaridade post.md→site | Edições de estilo por mil | Bloqueantes no aprovado | Alt-text no site | Botões aceitos colocados |
+| Post | Similaridade post.md→site | Edições de estilo por mil | Bloqueantes no aprovado | Alt-text no site | CTA aceitos colocados |
 |---|---|---|---|---|---|
-| — | — | — | — | — | — |
+| 2026-11-18 cara-eu-ganho (Notas) | 0,996 | 6,0 | 0 | 0 de 3 | 0 de 1 (botão de compartilhar) |
+| 2026-11-23 a-peca-mais-simples (Notas) | 1,000 | 0,7 | 0 | 0 de 5 | 1 de 2 (botões de compartilhar) |
+| 2026-12-02 explicito-e-melhor (Spoiler) | 0,986 | 7,4 | 0 | 0 de 2 | 1 de 1 (pergunta por e-mail, no texto) |
+| **Linha de base (16 posts)** | mediana 0,964 | mediana 16,8 | 10 marcadores | 0 de 48 | 0 de 5 |
+
+Colhido em 2026-12-02 (`python3 scripts/avaliar.py prospectivo`; alt-text e CTA lidos do `body_html`
+da captura em `_arquivo/publicados/`; bloqueantes de `scripts/checar_post.py <slug>`).
+
+**Leitura pelo critério da seção 6:**
+- **Métrica principal: melhorou nos 3 posts.** A similaridade ficou acima da mediana da base nos três,
+  e as edições de estilo ficaram abaixo de metade da mediana. Os três ficam dentro da faixa da base
+  (0,847–0,994 e 1,8–62,1), então o sinal é a direção repetida, não um salto fora da faixa.
+- **Bloqueantes: sem regressão** (0 nos três, contra 10 marcadores na base). Fica.
+- **Alt-text: não se moveu** (0 de 10). O `checar_post.py` imprime a lista para colar, mas ela não
+  chega ao Substack. Pelo critério, é item a reverter ou a mudar de forma. Decisão do autor.
+- **CTA aceitos: 2 de 4**, contra 0 de 5. Melhorou, com n pequeno.
+- **Ressalvas.** No post de 23/11, o autor editou o `post.md` no próprio gate, o que puxa p→s para
+  cima. A sobrevivência das etapas 9 e 10 não foi
+  medida por post (`diagnostico_edicoes.py atribuicao` agrega todos os posts). O teto da antítese
+  (regra 20) e o checklist enxuto da consolidação não foram isolados item a item. A retrospectiva (seção
+  5) segue pendente.
 
 ## 5. Resultados — retrospectiva
 
