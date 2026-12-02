@@ -1,0 +1,615 @@
+{
+ "slug_repo": "2026-11-18-cara-eu-ganho-coroa-eu-nao-perco",
+ "slug_site": "cara-eu-ganho-coroa-eu-nao-perco",
+ "linha_editorial": "Notas de um Professor",
+ "rascunho": "_arquivo/drafts/2026-11-18_Notas de um Professor — Cara, eu ganho. Coroa, eu não perco.md",
+ "rascunho_tipo": "rascunho",
+ "post_md_base": {
+  "commit": "atual",
+  "similaridade_base": 0.996,
+  "similaridade_versao_atual": 0.996
+ },
+ "palavras": {
+  "rascunho": 3737,
+  "post_md": 3321,
+  "publicado": 3322
+ },
+ "similaridade": {
+  "rascunho_post_md": 0.846,
+  "post_md_publicado": 0.996,
+  "rascunho_publicado": 0.842
+ },
+ "resumo_classe": {
+  "negrito_adicionado": 8,
+  "divisao_paragrafo": 5,
+  "substituicao": 4,
+  "tabela": 3,
+  "formula": 3,
+  "legenda": 2,
+  "imagem": 1,
+  "subtitulo_h2": 1,
+  "insercao": 1,
+  "remocao": 1
+ },
+ "resumo_natureza": {
+  "estilo": 20,
+  "layout-substack": 6,
+  "conteúdo/fato": 3
+ },
+ "sinais": {
+  "acrescimo_autoral": 6
+ },
+ "operacoes": [
+  {
+   "classe": "imagem",
+   "natureza": "layout-substack",
+   "antes": "",
+   "depois": "⟦IMG⟧",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 0,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": " [[…]] No fim do último texto,",
+   "pos_antes": [
+    0,
+    0
+   ],
+   "tipo": "insercao",
+   "id": 1
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "seria",
+   "depois": "é",
+   "palavras_antes": 1,
+   "palavras_depois": 1,
+   "bloco_antes": 12,
+   "bloco_depois": 16,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "a soma dos fluxos descontados, [[…]] uma convenção de cálculo: a",
+   "pos_antes": [
+    383,
+    384
+   ],
+   "id": 2
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "metades erram",
+   "depois": "costuman errar",
+   "palavras_antes": 2,
+   "palavras_depois": 2,
+   "bloco_antes": 14,
+   "bloco_depois": 18,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "eles vai fechar. As duas [[…]] pelo mesmo motivo: tratam o",
+   "pos_antes": [
+    426,
+    428
+   ],
+   "id": 3
+  },
+  {
+   "classe": "subtitulo_h2",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "ideia da",
+   "palavras_antes": 0,
+   "palavras_depois": 2,
+   "bloco_antes": null,
+   "bloco_depois": 31,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "mesmo preço hoje. $$\nCF_A(t) = CF_B(t)\\ \\text{para toda data}\\ t \\quad\\Longrightarrow\\quad P_A = P_B\n$$ A [[…]] prova cabe numa LTN A demonstração",
+   "pos_antes": [
+    680,
+    680
+   ],
+   "id": 4
+  },
+  {
+   "classe": "tabela",
+   "natureza": "layout-substack",
+   "antes": "⟦TABELA⟧",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 30,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "o devolve no fim): [[…]] R $ 4, 89 no",
+   "pos_antes": [
+    813,
+    814
+   ],
+   "tipo": "remocao",
+   "id": 5
+  },
+  {
+   "classe": "formula",
+   "natureza": "conteúdo/fato",
+   "antes": "",
+   "depois": "$$ \\begin{array}{l|r|r|r}\n\\textbf{Data} & \\textbf{Compra Principal (R\\$)} & \\textbf{Venda da LTN (R\\$)} & \\textbf{Líquido (R\\$)} \\\\\n\\hline\n\\text{Hoje} & -870{,}00 & +874{,}89 & +4{,}89 \\\\\n\\text{Em 252 dias úteis} & +1.000{,}00 & -1.000{,}00 & 0\n\\end{array} $$",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 35,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "o devolve no fim): [[…]] R $ 4, 89 no",
+   "pos_antes": [
+    813,
+    814
+   ],
+   "tipo": "insercao",
+   "id": 6
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "é a primeira página",
+   "depois": "temos as primeiras páginaa",
+   "palavras_antes": 4,
+   "palavras_depois": 4,
+   "bloco_antes": 40,
+   "bloco_depois": 45,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "é equilíbrio. Até aqui, [[…]] de qualquer livro de renda fixa",
+   "pos_antes": [
+    1086,
+    1090
+   ],
+   "obs": "possível erro de digitação no site: 'páginaa'",
+   "id": 7
+  },
+  {
+   "classe": "tabela",
+   "natureza": "layout-substack",
+   "antes": "⟦TABELA⟧",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 65,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "fluxo ÷ 1. 000: [[…]] ⟦IMG⟧ Pela Lei do Preço Único",
+   "pos_antes": [
+    1857,
+    1858
+   ],
+   "tipo": "remocao",
+   "id": 8
+  },
+  {
+   "classe": "formula",
+   "natureza": "conteúdo/fato",
+   "antes": "",
+   "depois": "$$ \\begin{array}{r|r|r|r|r}\n\\textbf{Vértice (du)} & \\textbf{Taxa spot (\\% a.a.)} & \\textbf{PU da LTN (R\\$)} & \\textbf{Qtd. de LTN} & \\textbf{Custo na réplica (R\\$)} \\\\\n\\hline\n126 & 14{,}00 & 936{,}585812 & 0{,}0488088482 & 45{,}713675 \\\\\n252 & 14{,}30 & 874{,}890639 & 0{,}0488088482 & 42{,}702404 \\\\\n378 & 14{,}55 & 815{,}656609 & 1{,}0488088482 & 855{,}467869 \\\\\n\\hline\n\\textbf{Total} & & & & \\mathbf{943{,}883948}\n\\end{array} $$",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 71,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "fluxo ÷ 1. 000: [[…]] ⟦IMG⟧ Pela Lei do Preço Único",
+   "pos_antes": [
+    1857,
+    1858
+   ],
+   "tipo": "insercao",
+   "id": 9
+  },
+  {
+   "classe": "tabela",
+   "natureza": "layout-substack",
+   "antes": "⟦TABELA⟧",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 73,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "104. 881 de 378. [[…]] O arredondamento dos lotes deixa a",
+   "pos_antes": [
+    2041,
+    2042
+   ],
+   "tipo": "remocao",
+   "id": 10
+  },
+  {
+   "classe": "formula",
+   "natureza": "conteúdo/fato",
+   "antes": "",
+   "depois": "$$ \\begin{array}{l|r}\n\\textbf{Ponta} & \\textbf{Hoje (R\\$)} \\\\\n\\hline\n\\text{Compra de 100.000 NTN-F a R\\$ 943,680875} & -94.368.087{,}53 \\\\\n\\text{Venda das LTNs da réplica} & +94.388.697{,}41 \\\\\n\\hline\n\\textbf{Líquido na montagem} & \\mathbf{+20.609{,}88}\n\\end{array} $$",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": null,
+   "bloco_depois": 79,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "104. 881 de 378. [[…]] O arredondamento dos lotes deixa a",
+   "pos_antes": [
+    2041,
+    2042
+   ],
+   "tipo": "insercao",
+   "id": 11
+  },
+  {
+   "classe": "substituicao",
+   "natureza": "estilo",
+   "antes": "E a ANBIMA faz",
+   "depois": "Em muitos lugares",
+   "palavras_antes": 4,
+   "palavras_depois": 3,
+   "bloco_antes": 80,
+   "bloco_depois": 86,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": "rascunho",
+   "contexto": "só pagam no fim). [[…]] a conta ao contrário, todo",
+   "pos_antes": [
+    2235,
+    2239
+   ],
+   "id": 12
+  },
+  {
+   "classe": "insercao",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "é feita",
+   "palavras_antes": 0,
+   "palavras_depois": 2,
+   "bloco_antes": null,
+   "bloco_depois": 86,
+   "sinais": [
+    "acrescimo_autoral"
+   ],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "E a ANBIMA faz a conta [[…]] ao contrário, todo dia.",
+   "pos_antes": [
+    2241,
+    2241
+   ],
+   "id": 13
+  },
+  {
+   "classe": "remocao",
+   "natureza": "estilo",
+   "antes": ", todo dia",
+   "depois": "",
+   "palavras_antes": 2,
+   "palavras_depois": 0,
+   "bloco_antes": 80,
+   "bloco_depois": null,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": "rascunho",
+   "contexto": "ANBIMA faz a conta ao contrário [[…]] . A estrutura a termo prefixada",
+   "pos_antes": [
+    2243,
+    2246
+   ],
+   "id": 14
+  },
+  {
+   "classe": "divisao_paragrafo",
+   "natureza": "estilo",
+   "antes": "obriga duas promessas idênticas a custarem o mesmo?",
+   "depois": "E o que mais se tira daí,",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 10,
+   "bloco_depois": 12,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "obriga duas promessas idênticas a custarem o mesmo? E o que mais se tira daí,",
+   "pos_antes": [
+    305,
+    307
+   ],
+   "id": 15
+  },
+  {
+   "classe": "divisao_paragrafo",
+   "natureza": "estilo",
+   "antes": "no preço Cada título tem a sua taxa.",
+   "depois": "A NTN-F é cotada pela TIR (taxa",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 12,
+   "bloco_depois": 15,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "no preço Cada título tem a sua taxa. A NTN-F é cotada pela TIR (taxa",
+   "pos_antes": [
+    330,
+    332
+   ],
+   "id": 16
+  },
+  {
+   "classe": "divisao_paragrafo",
+   "natureza": "estilo",
+   "antes": ", e o preço sai de cada taxa.",
+   "depois": "O valor presente, a soma dos fluxos",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 12,
+   "bloco_depois": 16,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": ", e o preço sai de cada taxa. O valor presente, a soma dos fluxos",
+   "pos_antes": [
+    372,
+    374
+   ],
+   "id": 17
+  },
+  {
+   "classe": "divisao_paragrafo",
+   "natureza": "estilo",
+   "antes": "hoje ou em pelo menos um cenário futuro.",
+   "depois": "Ela aparece de duas formas: Você recebe",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 18,
+   "bloco_depois": 23,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "hoje ou em pelo menos um cenário futuro. Ela aparece de duas formas: Você recebe",
+   "pos_antes": [
+    534,
+    536
+   ],
+   "id": 18
+  },
+  {
+   "classe": "divisao_paragrafo",
+   "natureza": "estilo",
+   "antes": "esperar, o que acham que vai acontecer.",
+   "depois": "Um modelo que parte daí exige saber o",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 43,
+   "bloco_depois": 49,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "esperar, o que acham que vai acontecer. Um modelo que parte daí exige saber o",
+   "pos_antes": [
+    1154,
+    1156
+   ],
+   "id": 19
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "replicar",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 1,
+   "bloco_depois": 2,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "importa hoje já estava ali: replicar. Comece por uma aposta.",
+   "pos_antes": [
+    59,
+    60
+   ],
+   "id": 20
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "Se der cara, você ganha. Se der coroa, você não perde nada. E não paga para entrar.",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 2,
+   "bloco_depois": 3,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": ". Uma moeda é lançada. Se der cara, você ganha. Se der coroa, você não perde nada. E não paga para entrar. Ninguém recusaria. É o ganha-ganha",
+   "pos_antes": [
+    71,
+    93
+   ],
+   "id": 21
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "taxa",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 12,
+   "bloco_depois": 14,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "preço Cada título tem a sua taxa. A NTN-F é cotada pela",
+   "pos_antes": [
+    329,
+    330
+   ],
+   "id": 22
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "uma convenção de cálculo",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 12,
+   "bloco_depois": 16,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "soma dos fluxos descontados, seria uma convenção de cálculo: a fórmula que o manual",
+   "pos_antes": [
+    384,
+    388
+   ],
+   "id": 23
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "Arbitragem é uma carteira que custa zero (ou menos que zero) hoje, nunca dá prejuízo no futuro e deixa lucro em algum ponto: no dinheiro recebido hoje ou em pelo menos um cenário futuro.",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 18,
+   "bloco_depois": 22,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "de Black-Scholes. A aposta ideal Arbitragem é uma carteira que custa zero (ou menos que zero) hoje, nunca dá prejuízo no futuro e deixa lucro em algum ponto: no dinheiro recebido hoje ou em pelo menos um cenário futuro. Ela aparece de duas formas:",
+   "pos_antes": [
+    496,
+    535
+   ],
+   "id": 24
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "Fica um mercado em que ninguém consegue explorar ninguém sem correr risco.",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 39,
+   "bloco_depois": 44,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": ". O ganho individual some. Fica um mercado em que ninguém consegue explorar ninguém sem correr risco. Esse é o ganha-ganha coletivo,",
+   "pos_antes": [
+    1056,
+    1069
+   ],
+   "id": 25
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "Em 1973, Fischer Black e Myron Scholes, e no mesmo ano Robert Merton",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 53,
+   "bloco_depois": 59,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "não é de renda fixa. Em 1973, Fischer Black e Myron Scholes, e no mesmo ano Robert Merton, mostraram que uma opção sobre",
+   "pos_antes": [
+    1455,
+    1470
+   ],
+   "id": 26
+  },
+  {
+   "classe": "negrito_adicionado",
+   "natureza": "estilo",
+   "antes": "",
+   "depois": "operação de valor relativo",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 85,
+   "bloco_depois": 91,
+   "sinais": [],
+   "restaurou_rascunho": false,
+   "origem_antes": null,
+   "contexto": "de correlação (também chamado de operação de valor relativo): uma aposta numa relação",
+   "pos_antes": [
+    2446,
+    2450
+   ],
+   "id": 27
+  },
+  {
+   "classe": "legenda",
+   "natureza": "layout-substack",
+   "antes": "a NTN-F paga R$ 48,81, R$ 48,81 e R$ 1.048,81; três lotes de LTN das mesmas datas pagam igual e custam R$ 943,88.",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 66,
+   "bloco_depois": 72,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "÷ 1. 000: ⟦TABELA⟧ [[…]] Pela Lei do Preço Único,",
+   "pos_antes": [
+    1858,
+    1859
+   ],
+   "id": 28
+  },
+  {
+   "classe": "legenda",
+   "natureza": "layout-substack",
+   "antes": "a mesa trava R$ 20.307,28 hoje; em cada data, a NTN-F paga as LTNs e a reserva cobre os R$ 115,18 que faltam.",
+   "depois": "",
+   "palavras_antes": 0,
+   "palavras_depois": 0,
+   "bloco_antes": 75,
+   "bloco_depois": 81,
+   "sinais": [],
+   "restaurou_rascunho": null,
+   "origem_antes": null,
+   "contexto": "0, 2031 por título. [[…]] Nas três datas, os cupons",
+   "pos_antes": [
+    2116,
+    2117
+   ],
+   "id": 29
+  }
+ ]
+}

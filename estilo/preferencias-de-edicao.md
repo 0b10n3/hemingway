@@ -1,6 +1,6 @@
 # Preferências de edição do autor
 
-Gerado por `python3 scripts/diff_edicoes.py preferencias` em 2026-12-02, a partir de 18 posts (`estilo/corpus/edicoes/`). Não editar à mão: a colheita (`/forja-de-voz colher`) regera este arquivo a cada post publicado.
+Gerado por `python3 scripts/diff_edicoes.py preferencias` em 2026-12-02, a partir de 19 posts (`estilo/corpus/edicoes/`). Não editar à mão: a colheita (`/forja-de-voz colher`) regera este arquivo a cada post publicado.
 
 É **dado medido, não regra**: o que o autor mudou entre o `post.md` aprovado e o texto que
 publicou. Regra só nasce daqui pela forja (`estilo/estilo-autoral.md`). Use para escrever
@@ -11,16 +11,16 @@ origem por etapa em `pesquisa/epico-revisao-editorial/dados/b1-atribuicao.json`.
 
 | O que o autor faz no site | Vezes | Posts | Spoiler | Notas | Desfaz texto do pipeline |
 |---|---|---|---|---|---|
-| Divide parágrafo | 173 | 16 | 103 | 70 | 4 |
-| Acrescenta negrito | 129 | 15 | 56 | 73 | 13 |
-| Troca palavra ou trecho | 116 | 18 | 61 | 55 | 53 |
+| Divide parágrafo | 178 | 17 | 103 | 75 | 4 |
+| Acrescenta negrito | 137 | 16 | 56 | 81 | 13 |
+| Troca palavra ou trecho | 120 | 19 | 61 | 59 | 53 |
 | Tira aspas simples | 93 | 7 | 19 | 74 | 0 |
-| Corta trecho | 66 | 16 | 31 | 35 | 34 |
+| Corta trecho | 67 | 17 | 31 | 36 | 34 |
 | Acrescenta itálico | 60 | 12 | 22 | 38 | 1 |
 | Tira ou troca travessão | 37 | 8 | 10 | 27 | 0 |
 | Muda outra pontuação | 28 | 10 | 11 | 17 | 0 |
-| Reescreve subtítulo (H2) | 26 | 12 | 10 | 16 | 7 |
-| Acrescenta trecho | 25 | 9 | 14 | 11 | 0 |
+| Reescreve subtítulo (H2) | 27 | 13 | 10 | 17 | 7 |
+| Acrescenta trecho | 26 | 10 | 14 | 12 | 0 |
 | Corta dado ou trecho de conteúdo que o pipeline trouxe | 23 | 10 | 7 | 16 | 10 |
 | Junta parágrafos | 8 | 2 | 3 | 5 | 3 |
 | Reescreve subtítulo do post | 8 | 8 | 2 | 6 | 0 |
