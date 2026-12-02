@@ -1,5 +1,5 @@
 {
-  "etapa_atual": 2,
+  "etapa_atual": 4,
   "loops_consumidos": 0,
   "aprovacoes": [
     "Linha editorial: Notas de um Professor (lida do front-matter na etapa 0; valor válido, sem pergunta)",
@@ -8,16 +8,18 @@
     "Tensão T2 (ponte de série; o du/252 já foi explicado no post de 30/10): A, manter abertura e fecho como estão (regra fixa, etapa 1)",
     "Tensão T3 (vocabulário da série, régua × motor): A, manter 'régua' como regime de capitalização (regra fixa, etapa 1)",
     "Tensão T4 (subtítulo provisório): A, manter 'Juro simples, composto e contínuo além dos livros' (regra fixa, etapa 1)",
-    "Tensão T5 (frase atribuída a Einstein): A, manter como ironia sinalizada (regra fixa, etapa 1)"
+    "Tensão T5 (frase atribuída a Einstein): A, manter como ironia sinalizada (regra fixa, etapa 1)",
+    "Etapa 4: nenhum [[ESCREVER]] (0 instruções de escrita; tensões mantidas pela regra fixa); 9 intervenções listadas em 04-draft-v1.md"
   ],
   "pendencias": [
     "[VERIFICAR] taxa over mensal antes de 1998 (dia útil × 30), com fonte de livro-texto (etapa 7)",
-    "[VERIFICAR] Comunicado BCB nº 7.684: data e alcance (etapa 7)",
-    "[VERIFICAR] convenção de inclusão de datas da ANBIMA e calendário de feriados (etapa 7)",
-    "[VERIFICAR] edição e ano de Assaf Neto e de Samanez; edição e capítulo de Hull (etapa 7)",
+    "[VERIFICAR] Comunicado BCB nº 7.684: texto oficial e possível substituição pelo 7.818 (data aplicada na etapa 4; etapa 7)",
+    "[VERIFICAR] edição e ano de Samanez; capítulo de Hull (Assaf Neto 15ª ed./2022 e Hull 11ª ed./2021 aplicados na etapa 4; etapa 7 confere)",
     "Correções à pesquisa de pauta e fontes consultadas das notas de processo (etapa 7)",
     "Linha 18, 'Nunca expliquei de onde ele vem': afirmação sobre a série contrariada pelo post de 30/10 (etapa 7 decide se é erro de fato)",
-    "graf-01: barriga invisível na escala verdadeira (R$ 2,29 em ~R$ 323 de eixo); graf-02: título do embed ausente (etapa 8, fora desta rodada)"
+    "graf-01: barriga invisível na escala verdadeira (R$ 2,29 em ~R$ 323 de eixo); graf-02: título do embed ausente (etapa 8, fora desta rodada)",
+    "Etapa 4: conferir 'pelo menos isso' (B3, linear 360), a ressalva dos títulos cambiais no 7.684, a planilha DIATRABALHOTOTAL(início;fim-1;feriados) e o nome PT de NETWORKDAYS (etapa 7)",
+    "Divergência 1 da pesquisa: motivo de 1998 no fecho ('a que não se contradiz') sem fonte; Garcia dá outro (etapa 7)"
   ],
   "commit_inicial": "b27e2c4",
   "slug": "2026-11-02-a-barriga-da-curva-eval",
