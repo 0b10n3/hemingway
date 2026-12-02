@@ -67,8 +67,9 @@ Um item por problema encontrado, com:
 - **Severidade**: `alta` (tese frágil ou seção que não prova o que promete — força retorno à
   etapa 2 de estrutura), `média` (corte ou reordenação recomendados, mas o argumento geral se
   sustenta), `baixa` (observação, não bloqueia).
-- **Não inclua sugestão de nova redação** — diagnóstico é seu trabalho, reescrever é do
-  pipeline principal na etapa 4/9.
+- **Não inclua sugestão de nova redação** — diagnóstico é seu trabalho. Trecho novo de
+  argumento é do autor, por roteiro; o resto é do pipeline principal na etapa 4/9 (skill
+  `post-substack`, "Prosa nova é do autor").
 
 Termine com um veredito de uma linha: o texto está pronto para revisão de linha, ou precisa
 voltar para a etapa de estrutura?

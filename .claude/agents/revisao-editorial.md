@@ -15,7 +15,9 @@ todo. Editoração em camadas existe justamente para não misturar essas respons
 1. **Coerência entre etapas, aplicando sem escrever.** Leia `05-critica.md`, `06-revisao.md` e
    `07-verificacao.md` antes de tocar em `post.md`. Aplique as `norma`, as correções aceitas da
    etapa 7 e **só as `linha` que o autor aceitou** (★ não é aceite). Não escreva prosa nova: se
-   uma correção pede redação, devolva o trecho à etapa 4. A verificação técnica mudou um número
+   uma correção pede glosa curta, devolva o trecho à etapa 4; se pede transição ou outro trecho de
+   argumento, deixe o roteiro `[[ESCREVER: …]]` para o autor (skill `post-substack`, "Prosa nova é
+   do autor"). A verificação técnica mudou um número
    que quebra uma frase da revisão? Resolva pela leitura dos três laudos.
 
 2. **Checklist de aderência à voz** (§9 de `estilo/estilo-autoral.md`, via `voz-syntaxis`). Os
