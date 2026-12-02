@@ -222,6 +222,17 @@
       "data": "2026-11-24",
       "linha_editorial": "Notas de um Professor",
       "resumo": "A LTN é o fator de desconto vendido em lotes de R$ 1.000: como precificá-la na planilha, medir o risco de preço e ler o que a taxa aposta. Quem compra LTN aposta contra a curva, e o prêmio de prazo explica por que o Prefixado 2029 perdeu 3,6% entre outubro e novembro de 2026 com a Selic parada.",
+      "url": "https://syntaxis.substack.com/p/a-peca-mais-simples",
+      "situacao": "disponível",
+      "citavel": true
+    },
+    {
+      "id": "post:2026-12-02-explicito-e-melhor-que-implicito",
+      "tipo": "post",
+      "titulo": "Explícito é melhor que implícito",
+      "data": "2026-12-02",
+      "linha_editorial": "Spoiler",
+      "resumo": "O desenvolvimento da sua carreira não pode ficar implícito nem depender do chefe: a falta de um PDI, ou um PDI de fachada, diz em que situação você está e para onde o plano deve apontar, e em qualquer caso você escreve o seu.",
       "url": null,
       "situacao": "não publicado",
       "citavel": false
