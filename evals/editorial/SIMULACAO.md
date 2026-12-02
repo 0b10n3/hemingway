@@ -35,3 +35,8 @@ Os 4 posts foram evidência na Fase D e na v2.1.0 do guia: a retrospectiva mede 
 
 - O `scripts/checar_post.py` não pega `[NOTA DO AUTOR` nem `[CTA` (marcadores de rascunho). Se um deles vazar para o
   `post.md`, o gate não bloqueia. Visto na preparação de du252 (etapa 0).
+- O `checar_post.py` dá aviso falso de exclamação quando há `!` dentro de uma URL (du252, etapa 6).
+- Vazamento residual: `estilo/preferencias-de-edicao.md` e `exemplos-pareados.md`, que a voz manda ler, trazem
+  edições e um H2 publicado dos posts avaliados (relatado nas etapas 4 e 6 de should-i-stay e frequência).
+- A pesquisa reaproveitou laudos da rodada original de posts anteriores da série (barriga ← 30/10; frequência ←
+  barriga), como o pipeline faria; e a de du252 achou fato posterior à data do post (bizdays, 08/11).
