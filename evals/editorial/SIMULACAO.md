@@ -40,3 +40,6 @@ Os 4 posts foram evidência na Fase D e na v2.1.0 do guia: a retrospectiva mede 
   edições e um H2 publicado dos posts avaliados (relatado nas etapas 4 e 6 de should-i-stay e frequência).
 - A pesquisa reaproveitou laudos da rodada original de posts anteriores da série (barriga ← 30/10; frequência ←
   barriga), como o pipeline faria; e a de du252 achou fato posterior à data do post (bizdays, 08/11).
+- Falso positivo de exclamação também no fatorial `3!` (frequência, etapa 9).
+- Agente interrompido pelo limite de uso deixa arquivo parcial: ao retomar, o agente confere e termina
+  (etapas 6/7 de três posts e a 9 de should-i-stay, em 2026-12-02).
