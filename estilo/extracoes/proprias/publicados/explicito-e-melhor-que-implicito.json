@@ -1,0 +1,779 @@
+{
+  "arquivo": "estilo/corpus/publicados/explicito-e-melhor-que-implicito.md",
+  "genero": "substack",
+  "palavras": 2313,
+  "eixos": {
+    "lexico": [
+      {
+        "traco": "Campo semântico dominante de carreira corporativa e mercado financeiro: avaliação, gestor, cargo, vaga, promoção, backoffice, corretora, rateio de custos.",
+        "frequencia": "frequente",
+        "ocorrencias": 40,
+        "evidencias": [
+          "seguindo um plano de desenvolvimento cheio de *skills* para trabalhar no *backoffice* de uma corretora",
+          "é crucial compreender como as empresas fazem os rateios de custos e quais áreas “mais contribuem” para o lucro"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Anglicismos do jargão corporativo aceitos sem tradução e marcados em itálico (skill, hard/soft skills, backoffice, advisor, team leader, dashboard, big picture).",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "Imagine uma pequena equipe de *backoffice*, cuja função **ainda** não foi automatizada por IA.",
+          "pode ajudar a montar a *big picture* pra você"
+        ],
+        "contraexemplo": "a fatia com processo estruturado de feedback caiu de 54% para 44%"
+      },
+      {
+        "traco": "Sigla ou termo de RH/acadêmico explicado na primeira ocorrência, por parêntese ou aposto.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "compiladas em um documento: o PDI (Plano de Desenvolvimento Individual)",
+          "Use a metodologia **SMART** (sigla em inglês para cinco critérios de uma meta bem escrita)",
+          "isso tem nome claro: **platô hierárquico**, o ponto em que uma nova promoção se torna pouco provável."
+        ],
+        "contraexemplo": "Segundo pesquisa da Sólides com 401 profissionais de RH e DP"
+      },
+      {
+        "traco": "Base em norma culta, com inserções pontuais de registro erudito-jocoso (vênia, linguagem matemática) e de gíria/coloquialismo (pra, parsa).",
+        "frequencia": "ocasional",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Com a devida vênia pelo infame trocadilho com a fala de Hamlet",
+          "Vai com calma, “parsa”.",
+          "Sem perda de generalidade, como diria a matemática."
+        ],
+        "contraexemplo": "O momento de avaliação idealmente deveria ser um ponto em que pudéssemos refletir sobre as entregas que realizamos"
+      },
+      {
+        "traco": "Pronome oblíquo coloquial com tratamento por você (te, próclise no início de frase), convivendo com o oblíquo culto.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Mas e você, teve um PDI que te guiou ao longo deste ano?",
+          "Me conte um pouco sobre sua experiência aqui nos comentários.",
+          "o seu líder não tem incentivo para te desenvolver"
+        ],
+        "contraexemplo": "A pessoa passa a sentir que a empresa não a apoia."
+      },
+      {
+        "traco": "Adjetivo “crucial” repetido para marcar importância.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "O prazo é outra característica crucial.",
+          "Em uma carreira em finanças, é crucial compreender"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "sintaxe": [
+      {
+        "traco": "Frase curta (até ~6 palavras) usada como ênfase, muitas vezes sozinha no parágrafo.",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "A conta é simples.",
+          "É aqui que ele vira plano.",
+          "Diante disso, o que fazer?"
+        ],
+        "contraexemplo": "Costuma ser o caso em que temos o problema de alocação gerado por termos criado alguém competente demais para o cargo"
+      },
+      {
+        "traco": "Fragmento destacado por ponto final: complemento ou adjunto separado da oração principal (abre com Que, Sem, Ou, Nem).",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "É um momento importante. Que pode potencializar o que faremos no ciclo seguinte.",
+          "Sem depender do seu chefe.",
+          "Nem para você, nem para o seu chefe."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Paralelismo anafórico em par de frases curtas (mesmo verbo inicial repetido).",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Vale para a linguagem de programação. Vale também para as expectativas sobre sua carreira.",
+          "Pode parecer estranho. Pode inclusive ser a sua situação."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Frase e parágrafo iniciados por conjunção coordenativa (E, Mas).",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "E a ausência de um pode falar muito sobre a situação.",
+          "E há a armadilha da rotina.",
+          "Mas em muitas equipes que cuidam de processos e rotinas de baixa complexidade"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Condicional anteposta à principal (Se..., ...) para estruturar diagnóstico e prescrição.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Se a sua empresa não oferece um, escreva o seu.",
+          "Se o seu líder não dá esse retorno, marque as revisões na sua agenda."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Comprimento de frase moderado com variação alta: mediana ~14 palavras, p90 ~28, alternando frases de 3-4 palavras com frases de 30+.",
+        "frequencia": "sempre",
+        "ocorrencias": 153,
+        "evidencias": [
+          "Agora, pense no coordenador.",
+          "Em cinco experimentos publicados em 2010, Jon Maner e Nicole Mead colocaram pessoas no papel de líder de um grupo."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Enumeração ternária (três verbos ou três itens) dentro da frase.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "retiveram informação valiosa, excluíram um membro muito habilidoso e impediram que alguém competente influenciasse a tarefa",
+          "Analise sua empresa, o papel da sua equipe e as perspectivas de crescimento.",
+          "(um curso, um projeto, uma mentoria)"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "pontuacao": [
+      {
+        "traco": "Parêntese é a intercalação principal: glosa, aposto, aparte irônico e fonte de estudo.",
+        "frequencia": "frequente",
+        "ocorrencias": 22,
+        "evidencias": [
+          "vira um meio (um tanto quanto revelador) de proteger o próprio cargo",
+          "Na verdade, em muitos casos, não “faz sentido” (não se ofenda).",
+          "(a revisão de Yang, Niven e Johnson, de 2019, reúne 40 anos de pesquisa)"
+        ],
+        "contraexemplo": "Era de *assignable*, ou seja, quem vai fazer."
+      },
+      {
+        "traco": "Travessão (— ou –) não aparece; o papel de intercalação fica com parêntese e vírgula.",
+        "frequencia": "nunca",
+        "ocorrencias": 0,
+        "evidencias": [
+          "Para parte dos líderes, não desenvolver as pessoas vira um meio (um tanto quanto revelador) de proteger o próprio cargo."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Dois-pontos como articulador que anuncia definição, explicitação ou pergunta final.",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "o que costuma ficar implícito: o que se espera de você e até quando.",
+          "Uma curiosidade: na versão original, publicada por George Doran em 1981",
+          "responda a este e-mail e me conte: que expectativa era essa?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Aspas curvas de distanciamento ou ironia para expressão alheia ou coloquial.",
+        "frequencia": "frequente",
+        "ocorrencias": 11,
+        "evidencias": [
+          "seja tratado “ao ritmo da música”",
+          "quais áreas “mais contribuem” para o lucro"
+        ],
+        "contraexemplo": "“aprender Python” deve virar algo como"
+      },
+      {
+        "traco": "Quebra de parágrafo logo após frase de efeito ou de transição; parágrafos de 1 a 3 frases.",
+        "frequencia": "frequente",
+        "ocorrencias": 81,
+        "evidencias": [
+          "Vamos a um exercício de reflexão.",
+          "Agora, pense no coordenador."
+        ],
+        "contraexemplo": "Em cinco experimentos publicados em 2010, Jon Maner e Nicole Mead colocaram pessoas no papel de líder de um grupo."
+      },
+      {
+        "traco": "Lista só para exemplos enumeráveis, perguntas de autodiagnóstico e passos; o argumento fica em prosa corrida.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Melhorar a capacidade de comunicação com a equipe.",
+          "Existe perspectiva de uma vaga acima da minha para os próximos 12 a 24 meses?"
+        ],
+        "contraexemplo": "A segunda situação é a da área que a empresa não pretende expandir."
+      },
+      {
+        "traco": "Ponto e vírgula raro, usado para contrapor duas metades simétricas.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "forças e fraquezas falam de você; oportunidades e ameaças falam da empresa e do mercado."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ponto de exclamação e reticências não aparecem; ênfase vem de frase curta, aspas ou negrito.",
+        "frequencia": "nunca",
+        "ocorrencias": 0,
+        "evidencias": [
+          "Vai com calma, “parsa”."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "arquitetura": [
+      {
+        "traco": "Abre com situação de calendário compartilhada com o leitor e só depois nomeia o problema.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Estamos chegando ao final do ano. Você, assim como eu, deve estar passando pelas avaliações de desempenho.",
+          "esse período pode ser o momento de ser cobrado por não ter desenvolvido uma *skill*"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ponte por figura de outro domínio (programação) entre o problema e o tema, seguida de anúncio explícito do escopo com o nome da série.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "A linguagem de programação Python possui um conjunto de princípios orientadores do design da linguagem, conhecido como *The Zen of Python*.",
+          "No Spoiler desta semana, vamos conversar sobre a importância de se ter um plano de desenvolvimento para a carreira."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Cinco subtítulos H2 (~1 a cada 460 palavras) marcam as etapas definição, diagnóstico, ação, passos e fecho; títulos com pergunta, trocadilho ou eco do título.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "## O que é (deveria ser) um PDI?",
+          "## Ter ou não ter não pode ser uma questão",
+          "## Como construir o seu PDI em 5 passos"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Sustenta o diagnóstico com taxonomia numerada em prosa (três situações), anunciada antes e retomada depois pelo número.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Existem ao menos três situações em que a ausência de um PDI pode ser um sinal de alerta.",
+          "A terceira situação acontece mesmo quando a empresa vai bem.",
+          "você está na primeira ou na segunda situação."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Exemplo hipotético (exercício mental) vem antes do conceito, que depois recebe o nome dado pela pesquisa.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Vamos a um exercício de reflexão.",
+          "isso tem nome claro: **platô hierárquico**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Argumento intuitivo primeiro, estudo que corrobora depois, e então imperativo ou síntese dirigida ao leitor.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Existem ainda dados (de Ishaq, Zakariya e Bouckenooghe, num estudo de 2026 com 233 pares de chefe e subordinado) que corroboram a tese",
+          "Não dependa do seu gestor quanto ao futuro da sua carreira. Tome sua carreira nas próprias mãos."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Bloco de dados fechado por frase-síntese curta, de tom aforístico.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Um plano sem acompanhamento vira uma planilha a mais no fim do ano.",
+          "**Ele existe no sistema, mas não serve para você.**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Virada de diagnóstico para prescrição marcada por pergunta curta no início da seção.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Diante disso, o que fazer?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Remissões internas a elementos já apresentados (lembra do...?), costurando seções.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Lembra do prazo? Sem ele, as tarefas da sua evolução perdem para as entregas que têm data marcada.",
+          "Se as respostas incomodaram, lembra do “sem depender do seu chefe” lá do começo?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fecho circular: a última seção repete o título, retoma a figura de abertura, condensa a tese em negrito e termina em CTA de produto e pergunta para resposta por e-mail.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Volto ao *Zen of Python*.",
+          "**Um PDI é uma forma de tornar explícito o que costuma ficar implícito: o que se espera de você e até quando.**",
+          "responda a este e-mail e me conte: que expectativa era essa?"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "figuras": [
+      {
+        "traco": "Figura-mestra de engenharia de software (princípio do Zen of Python) estendida ao texto todo: título, ponte da abertura e retomada no fecho.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Explícito é melhor que implícito (*Explicit is better than implicit*).",
+          "Vale para a linguagem de programação. Vale também para as expectativas sobre sua carreira.",
+          "Volto ao *Zen of Python*."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Metáfora jurídica do contrato (PDI como contrato entre pessoa e líder), retomada três vezes na mesma seção.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "o PDI acaba sendo uma espécie de contrato entre você e seu líder",
+          "nada impede que você escreva a sua parte do contrato",
+          "a parte da empresa no contrato fica explícita"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Campo de navegação e viagem (mapa, caminho, para onde ir, apontar) para falar de carreira.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "**Desenhe o mapa.**",
+          "As respostas dizem para onde o seu PDI deve apontar.",
+          "o caminho de evolução que você deve percorrer"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Alusão literária com autoironia sobre o próprio trocadilho, que também vira subtítulo.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Com a devida vênia pelo infame trocadilho com a fala de Hamlet"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Jargão de matemática deslocado para o argumento como piada.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Sem perda de generalidade, como diria a matemática."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Metáforas cotidianas curtas, não estendidas (fila, planilha, fábrica, esfriar).",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "o desenvolvimento vai para o fim da fila",
+          "só fabrica mais alguém competente demais para o cargo",
+          "faz com que o interesse do coordenador esfrie"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Personificação do “eu” do futuro como destino do plano.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "caminhamos de forma consciente e consistente para o nosso “eu” do futuro",
+          "O “eu” do futuro cabe nesta equipe?"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "postura": [
+      {
+        "traco": "Primeira pessoa do singular pontual: solidariedade com o leitor e bastidor do raciocínio ou do próprio trabalho.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "Você, assim como eu, deve estar passando pelas avaliações de desempenho.",
+          "Para simplificar o argumento, vou supor que não existe um cargo entre o sênior e o coordenador.",
+          "escrevi sobre isso no [último Spoiler]"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Nós inclusivo alternando com você.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "Sem prazo, podemos protelar as tarefas relacionadas a essa evolução",
+          "As três situações que discutimos acima entram nas oportunidades e ameaças."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Autoridade apoiada em pesquisa citada, não em credencial ou experiência declarada.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "Em cinco experimentos publicados em 2010, Jon Maner e Nicole Mead colocaram pessoas no papel de líder de um grupo.",
+          "Uma metanálise de Epton, Currie e Armitage, de 2017, indica que metas assumidas publicamente funcionam melhor."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Modalização sistemática (pode, costuma, em muitos casos) nas afirmações sobre empresas e pessoas.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "pode ser inclusive que o líder (gestor ou coordenador) tenha medo de desenvolver os liderados",
+          "Costuma ser o caso em que temos o problema de alocação"
+        ],
+        "contraexemplo": "ter ou não ter um plano para o desenvolvimento da sua carreira não pode ser uma questão."
+      },
+      {
+        "traco": "Nuança os achados de pesquisa: resultados mistos, maioria, condição que anula o efeito.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "No desempenho, os achados são mistos.",
+          "Na maioria dos casos, os líderes agiram em favor do grupo.",
+          "Curiosamente, o comportamento sumia quando o grupo competia com um rival externo."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Humor seco e ironia em aparte, geralmente em parêntese, aspas ou negrito de uma palavra.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Na verdade, em muitos casos, não “faz sentido” (não se ofenda).",
+          "cuja função **ainda** não foi automatizada por IA",
+          "Vai com calma, “parsa”."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Franqueza que confronta o leitor sem bajular.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Não adianta muito se iludir achando que, porque você fez um *dashboard* com o uso de IA, domina algo que não faria sem ela."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Crítica a chefes e empresas formulada como estrutura de incentivos, não como acusação moral: as pessoas são boas, o incentivo é que falta.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Todos são funcionários de primeira qualidade e com grande potencial, inclusive o coordenador.",
+          "Quais seriam os motivadores para que ele monte um extraordinário plano de desenvolvimento para o analista sênior?"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "leitor": [
+      {
+        "traco": "Pressupõe leitor empregado no mercado financeiro/corporativo, em ciclo de avaliação; jargão de finanças corporativas entra sem glosa.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "No rateio, uma equipe de *backoffice* costuma aparecer como centro de custo.",
+          "“automatizar a conciliação diária da carteira com Python até 30 de junho"
+        ],
+        "contraexemplo": "competências técnicas (*hard skills*) e comportamentais (*soft skills*)"
+      },
+      {
+        "traco": "Perguntas diretas ao leitor, de reflexão ou retóricas.",
+        "frequencia": "frequente",
+        "ocorrencias": 16,
+        "evidencias": [
+          "Mas e você, teve um PDI que te guiou ao longo deste ano? Ele estava alinhado aos seus objetivos?",
+          "Já possui um guia para o próximo ano?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Pergunta formulada na voz do leitor, em primeira pessoa, respondida em seguida ou usada como autodiagnóstico.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Como eu sei as expectativas da empresa ou de meu gestor?",
+          "A minha área é vista como uma área que gera receita ou aparece apenas no custo?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imperativo de segunda pessoa para guiar exercício e ação.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "Agora, pense no coordenador.",
+          "**Identifique o cenário.** Analise sua empresa, o papel da sua equipe e as perspectivas de crescimento.",
+          "Se a sua empresa não oferece um, escreva o seu."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Leitor classificado por diagnóstico condicional nas situações descritas antes, com conduta diferente para cada caso.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "o problema é o plano (genérico, sem conversa ou engolido pela rotina), você está na terceira situação.",
+          "Nesse caso, o plano aponta para onde a vaga existe: outra área da mesma empresa ou outra empresa."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Chamadas para ação em pontos distintos: comentários no meio do texto; produto próprio e resposta por e-mail no fim.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Me conte um pouco sobre sua experiência aqui nos comentários.",
+          "Faça o [Skill Check](https://skill.syntaxis.com.br/) e use o relatório como ponto de partida do seu PDI.",
+          "Para as *hard skills*, construí o [Syntaxis Skill Check](https://skill.syntaxis.com.br/), um aplicativo para profissionais do mercado financeiro"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "tecnico": [
+      {
+        "traco": "Estudo citado no corpo pelo sobrenome dos autores e pelo ano, sem nota de rodapé, bibliografia ou link.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "(Locke e Latham, num artigo de 2002)",
+          "(Mento, Steel e Karren, numa metanálise de 1987)",
+          "Uma metanálise de Epton, Currie e Armitage, de 2017, indica que metas assumidas publicamente funcionam melhor."
+        ],
+        "contraexemplo": "Nas pesquisas de engajamento que o [Gallup](https://www.gallup.com/workplace/656192/enabling-professional-growth-development.aspx) faz nos Estados Unidos"
+      },
+      {
+        "traco": "Informa tipo de estudo e tamanho da amostra ao citar.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "num estudo de 2026 com 233 pares de chefe e subordinado",
+          "Segundo pesquisa da Sólides com 401 profissionais de RH e DP"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Percentual acompanhado de comparação temporal com ano de referência explícito.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "71% das empresas já têm PDI, contra 65% em 2025.",
+          "só 31% dos funcionários concordam totalmente que existe alguém no trabalho que incentiva o seu desenvolvimento. Em janeiro de 2020, eram 36%."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Conta derivada dos dados feita em prosa, anunciada e sem notação.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "A conta é simples.",
+          "Se 71% têm PDI e só 44% têm feedback estruturado, pelo menos 27 de cada 100 empresas têm o plano sem o processo"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Dado de pesquisa seguido de figura (imagem) logo depois; nenhuma tabela.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "No mesmo período, a fatia com processo estruturado de feedback caiu de 54% para 44%."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Conceito abstrato convertido em exemplo concreto com número e prazo.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "“aprender Python” deve virar algo como “automatizar a conciliação diária da carteira com Python até 30 de junho, reduzindo o tempo de execução da tarefa”",
+          "são 15 questões por nível de senioridade e um relatório com seus pontos fortes e lacunas."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Curiosidade sobre a origem de um método, com autor e data, corrigindo a versão popular.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "na versão original, publicada por George Doran em 1981, o A não era de “atingível”. Era de *assignable*, ou seja, quem vai fazer."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "formatacao": [
+      {
+        "traco": "Negrito em conceito-chave, em rótulo imperativo e em frase-tese inteira.",
+        "frequencia": "frequente",
+        "ocorrencias": 18,
+        "evidencias": [
+          "**Seja realista.**",
+          "**Ele existe no sistema, mas não serve para você.**",
+          "**platô hierárquico**"
+        ],
+        "contraexemplo": "**chefes que se sentem ameaçados** na hierarquia **escondem conhecimento** e, com isso,"
+      },
+      {
+        "traco": "Itálico para estrangeirismo e título de obra.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "competências técnicas (*hard skills*) e comportamentais (*soft skills*)",
+          "conhecido como *The Zen of Python*"
+        ],
+        "contraexemplo": "Metas específicas acompanhadas de feedback funcionam melhor do que as mesmas metas sem feedback"
+      },
+      {
+        "traco": "Tachado como jogo gráfico com a palavra.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "O ~~(des)~~alinhamento, implícito ou inexistente, pode criar um clima de frustração."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Só subtítulos H2, curtos; nenhum H3.",
+        "frequencia": "sempre",
+        "ocorrencias": 5,
+        "evidencias": [
+          "## Ação e realismo",
+          "## Explícito é melhor que implícito"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Lista numerada com rótulo imperativo em negrito seguido de prosa longa por item (~60-100 palavras).",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "**Reconheça onde você está.** Compreenda seus pontos fortes e lacunas a partir do seu objetivo de carreira.",
+          "**Leve para o seu líder.** Mesmo que ele não tenha pedido, apresente o plano."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Blocos curtos: 81 blocos de texto, mediana ~22 palavras; o único bloco longo é a lista numerada de passos.",
+        "frequencia": "sempre",
+        "ocorrencias": 81,
+        "evidencias": [
+          "E o incentivo ao desenvolvimento também anda raro.",
+          "A pessoa passa a sentir que a empresa não a apoia."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Citação sem blockquote: a frase citada vira parágrafo isolado, com tradução e original em itálico entre parênteses.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Explícito é melhor que implícito (*Explicit is better than implicit*)."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Link inline com âncora curta (nome da fonte, do post ou do produto) e CTA em bloco de botão.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "escrevi sobre isso no [último Spoiler](https://syntaxis.substack.com/p/should-i-stay-or-should-i-go)",
+          "[[CTA: Fazer Teste Gratúito de Skills → https://skill.syntaxis.com.br/]]"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Encerra com separador e aviso legal padronizado em itálico.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "*Os textos publicados na Syntaxis expressam exclusivamente minhas opiniões pessoais"
+        ],
+        "contraexemplo": null
+      }
+    ]
+  },
+  "antipadroes_observados": [
+    {
+      "tipo": "nunca_neste_arquivo",
+      "descricao": "Travessão (— ou –): zero ocorrências.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "descricao": "Ponto de exclamação e reticências: zero ocorrências.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "descricao": "Citação em bloco, tabela, fórmula, H3, nota de rodapé e lista de referências: nenhum aparece.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "descricao": "Credencial ou tempo de experiência do autor como argumento de autoridade: não aparece.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "tique_ia_ptbr",
+      "descricao": "Negrito empilhado em um único parágrafo (cinco trechos), incluindo uma frase inteira, ênfase acima da média do restante do texto.",
+      "ocorrencias": 1,
+      "evidencias": [
+        "**chefes que se sentem ameaçados** na hierarquia **escondem conhecimento** e, com isso,",
+        "**No estudo, os subordinados mais movidos por realização reagiram tomando a carreira nas próprias mãos.**"
+      ]
+    },
+    {
+      "tipo": "tique_ia_ptbr",
+      "descricao": "Frase-anúncio curta antes do conteúdo (gancho do tipo a seguir vem a coisa), isolada em parágrafo. Fraco: também cabe como ritmo do autor.",
+      "ocorrencias": 3,
+      "evidencias": [
+        "A conta é simples.",
+        "E há a armadilha da rotina.",
+        "É aqui que ele vira plano."
+      ]
+    },
+    {
+      "tipo": "tique_ia_ptbr",
+      "descricao": "Correção em par negação + afirmação (não era X. Era Y). Fraco: aqui carrega um fato histórico.",
+      "ocorrencias": 1,
+      "evidencias": [
+        "o A não era de “atingível”. Era de *assignable*"
+      ]
+    },
+    {
+      "tipo": "tique_ia_ptbr",
+      "descricao": "Marcador de curiosidade abrindo frase (Curiosamente, Uma curiosidade:). Fraco.",
+      "ocorrencias": 2,
+      "evidencias": [
+        "Curiosamente, o comportamento sumia quando o grupo competia com um rival externo.",
+        "Uma curiosidade: na versão original"
+      ]
+    }
+  ],
+  "incerteza": "Arquivo único de época 'pipeline' (front-matter), então não dá para separar o que é escolha do autor do que entrou pelo pipeline editorial; movimentos de abertura e fecho têm n=1; não há fórmula, notação, tabela nem norma/regulação, então o eixo técnico não cobre esses itens; não há discordância com posição alheia para avaliar; contagens são aproximadas e incluem o aviso legal padronizado; 'palavras' é o palavras_md do front-matter (2313), a contagem bruta com marcação markdown dá 2334."
+}

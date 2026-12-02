@@ -1,0 +1,840 @@
+{
+  "arquivo": "estilo/corpus/publicados/a-peca-mais-simples.md",
+  "genero": "substack",
+  "palavras": 4022,
+  "eixos": {
+    "lexico": [
+      {
+        "traco": "Glosa sigla ou termo técnico entre parênteses na primeira ocorrência, com definição funcional curta (o que é ou para que serve).",
+        "frequencia": "frequente",
+        "ocorrencias": 16,
+        "evidencias": [
+          "a LTN (Letra do Tesouro Nacional, o título público prefixado sem cupom)",
+          "o Copom (o Comitê de Política Monetária, que define a meta da Selic)",
+          "cada ponto-base (um centésimo de ponto percentual)"
+        ],
+        "contraexemplo": "capta em CDB atrelado ao CDI já carrega, no balanço"
+      },
+      {
+        "traco": "Mantém anglicismos de mercado sem tradução e em itálico (bootstrapping, duration, dealers, over); usa a forma aportuguesada quando ela já circula.",
+        "frequencia": "frequente",
+        "ocorrencias": 9,
+        "evidencias": [
+          "com uma técnica de nome curioso: *bootstrapping*.",
+          "Numa LTN, a *duration* (o prazo médio dos fluxos, ponderado pelo valor presente de cada um)",
+          "com papel central dos *dealers*"
+        ],
+        "contraexemplo": "O rali de 5 de outubro tirou mais de um ponto da taxa"
+      },
+      {
+        "traco": "Campo semântico de mesa de operações recorrente: mesa, carregar/carregamento, travar, pregão, balcão, posição, prêmio.",
+        "frequencia": "frequente",
+        "ocorrencias": 25,
+        "evidencias": [
+          "Quem forma o preço da LTN é a mesa do banco e o estrangeiro",
+          "A mesa decide quanto dessa aposta manter e quanto neutralizar",
+          "Uma posição de R$ 100 mil no Prefixado 2029 ganha ou perde cerca de R$ 1.800"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Expressões idiomáticas e ditados populares no meio da explicação técnica, às vezes reaproveitados com sentido financeiro literal.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Não é um almoço grátis.",
+          "Ninguém deixa esse dinheiro na mesa por distração.",
+          "foi vendido nesse embalo"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Registro de conversa culta: norma padrão e períodos completos, com coloquialismos pontuais ('dá para', 'tem um pedaço de verdade aí').",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Tem um pedaço de verdade aí.",
+          "dá para abrir o prejuízo da abertura em duas partes",
+          "quando der para comparar os 12,40% com a Selic que de fato aconteceu"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "sintaxe": [
+      {
+        "traco": "Frase curta, muitas vezes em parágrafo próprio, como ênfase ou virada depois de frase longa carregada de dados.",
+        "frequencia": "frequente",
+        "ocorrencias": 40,
+        "evidencias": [
+          "A Selic, nesse meio-tempo, não se mexeu.",
+          "Hoje ela está em 13,75%.",
+          "A última coluna não muda."
+        ],
+        "contraexemplo": "Em 8 de outubro de 2026, o Tesouro Nacional vendeu R$ 33,28 bilhões em prefixados num único leilão, R$ 27,86 bilhões deles em LTN"
+      },
+      {
+        "traco": "Correção em duas frases: nega a leitura comum e afirma a certa na frase seguinte ('não é X. É Y.' / 'não X. Y.').",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "O que muda de um papel para outro não é o risco de crédito. É o risco de juros que você leva para casa.",
+          "A queda do preço não é o resultado da aposta. É o preço de sair dela hoje.",
+          "Quem compra LTN não aposta na queda dos juros. Aposta contra a curva."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Paralelismo binário em coordenadas curtas, com elipse do verbo no segundo membro.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "sobe quando ele corta, cai quando ele aperta",
+          "LTN e NTN-F saem às quintas-feiras; LFT e NTN-B, às terças.",
+          "O Tesouro Selic, para quem acha que vão subir."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Abre frases com adjunto de data para encadear a cronologia do caso; a oração principal vem logo depois, sem subordinação.",
+        "frequencia": "frequente",
+        "ocorrencias": 18,
+        "evidencias": [
+          "Em 13 de outubro, o Tesouro Prefixado 2029",
+          "Em 17 de novembro, o mesmo Prefixado 2029 custava R$ 746,00, a 14,98% ao ano.",
+          "No pregão seguinte, os juros futuros dispararam"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Aposto explicativo após vírgula para definir ou identificar, como alternativa ao parêntese.",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "compare com a vizinha de prateleira: a LFT, o Tesouro Selic.",
+          "o Tesouro, que deve em reais, a moeda que o próprio Estado emite",
+          "a NTN-F, o prefixado que paga 10% ao ano em duas parcelas"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Topicalização: antecipa o termo em foco, separa por vírgula e deixa o verbo para o fim.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Esta, eu vou rolar:",
+          "O preço, ela nunca garantiu."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Frase nominal, sem verbo principal, para anunciar ou fechar um bloco.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "A partir daqui, a conta.",
+          "Na tela, 3,6% a menos que em 13 de outubro."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Períodos longos reservados a inventário normativo ou numérico, encadeados por vírgula e parêntese em vez de subordinadas em cascata.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "o valor nominal é múltiplo de R$ 1.000, o rendimento é definido pelo deságio (o desconto sobre o valor de face)"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "pontuacao": [
+      {
+        "traco": "Dois-pontos como articulador principal: introduz explicação, consequência ou exemplo dentro da frase.",
+        "frequencia": "frequente",
+        "ocorrencias": 35,
+        "evidencias": [
+          "já pagava pela queda dos juros: ela estava no preço.",
+          "pouco mais de cinco anos: o leilão de 8 de outubro vendeu vencimentos de 2028, 2029 e 2032"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Frase terminada em dois-pontos para apresentar gráfico, tabela, fórmula, lista ou bloco de código.",
+        "frequencia": "frequente",
+        "ocorrencias": 11,
+        "evidencias": [
+          "Repare nas viradas e nos sustos:",
+          "O preço de uma LTN cabe numa linha:",
+          "Na planilha, com as datas e a lista de feriados da ANBIMA:"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Parêntese como intercalação padrão: glosa de termo, fonte do dado, ressalva de método ou exemplo.",
+        "frequencia": "frequente",
+        "ocorrencias": 45,
+        "evidencias": [
+          "(R$ 42,9 bilhões em 5 de outubro, segundo o Banco Central)",
+          "uma taxa líquida de 12,87% ao ano (cálculo próprio)",
+          "Um banco que empresta prefixado (consignado, veículo, cartão parcelado)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ponto e vírgula raro, só para separar membros paralelos ou itens de lista.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "um ponto percentual a mais na taxa tira 1,80% do preço; um a menos põe 1,85%."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Quebra de parágrafo a cada fato da cronologia e antes de cada virada argumentativa; parágrafo de uma frase é comum.",
+        "frequencia": "frequente",
+        "ocorrencias": 43,
+        "evidencias": [
+          "E tem o outro lado.",
+          "Por isso a fatia de prefixados é lida como um indicador de qualidade da dívida.",
+          "No mesmo período, o Tesouro Selic rendeu cerca de 1,2%."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Lista com marcador para inventário (anatomia do título, peças da fórmula, operações datadas) e numerada para categorias; o argumento fica em prosa corrida.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "- **Risco:** o de crédito é o menor do país. O de preço é todo seu.",
+          "- em 26 de outubro, cancelou o leilão da semana e recomprou 5 milhões de NTN-F de 2031 a 15,79%"
+        ],
+        "contraexemplo": "Dois cuidados. A data: a LTN só vence em quatro dias por ano"
+      }
+    ],
+    "arquitetura": [
+      {
+        "traco": "Abre retomando a promessa do texto anterior da série e justificando a mudança de rumo, antes de qualquer caso.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "No fim do último texto, prometi construir a curva de juros vértice por vértice",
+          "A série muda de rumo: a partir de hoje, um título público por vez"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Em seguida, caso real e recente do mercado narrado em cronologia datada, terminando em duas perguntas que o texto vai responder.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "O mercado acabou de dar uma aula sobre isso.",
+          "E, se a Selic ficou parada, o que derrubou o preço?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Primeira seção dá voz à crença corrente, concede o que ela tem de certo e a confronta com os dados do caso; a crença é retomada no meio e no fim.",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Uma conversa que corre o mercado, sobre a LTN e os demais prefixados, é mais ou menos esta.",
+          "Mas os fatos de outubro não se alinham muito bem com essa versão.",
+          "A versão que circula não vê isto:"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Tese em negrito, em parágrafo próprio, logo após o confronto inicial, repetida literalmente na seção de fecho.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "**Quem compra LTN não aposta na queda dos juros. Aposta contra a curva.**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Dentro das seções, enuncia regra ou fórmula primeiro e aplica logo depois a um número real datado.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Repare na conta com um número real.",
+          "Com o Prefixado 2029 a 14,98%, o empate pede uma Selic média perto de 15% ao ano até 2029."
+        ],
+        "contraexemplo": "O mercado acabou de dar uma aula sobre isso."
+      },
+      {
+        "traco": "Frases-ponte curtas marcam troca de registro ou de bloco e amarram ao que já foi visto.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Até aqui, é o que a página do Tesouro Direto conta.",
+          "Com isso, outubro se explica sem o Copom.",
+          "Cada uma usa uma parte do que vimos."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Uma subseção por agente do mercado (Tesouro, Banco Central, bancos), cada uma com o problema que aquele agente resolve com o título.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Toda LTN tem alguém do outro lado do balcão.",
+          "E o problema que ele resolve com ela não é o seu."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Seção perto do fim volta ao caso da abertura e o relê com as ferramentas apresentadas.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Com o que vimos, dá para reler o caso da abertura.",
+          "O segundo turno devolveu o ponto e cobrou mais um."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fecho em sequência: seção com o título do post recapitulando em parágrafos curtos, tese repetida, exercício, CTA de produto, gancho do próximo texto, pedido de compartilhamento, referências comentadas.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "A LTN é uma promessa de R$ 1.000 numa data, vendida com desconto.",
+          "Falta ver o que a taxa que o mercado cota para ela, a TIR, esconde sobre cada peça"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Densidade alta de subtítulos: 9 H2 e 8 H3 em ~4.000 palavras (um H2 a cada ~450 palavras); H3 desdobra usos ou agentes.",
+        "frequencia": "frequente",
+        "ocorrencias": 17,
+        "evidencias": [
+          "## Três trabalhos na carteira",
+          "### Pagar uma conta com data"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "figuras": [
+      {
+        "traco": "Abre com figura do folclore literário ligada ao nome de uma técnica (Barão de Münchhausen) e a retoma como piada recorrente no meio e na última linha do gancho final.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "é o Barão de Münchhausen saindo de um pântano puxado pelo próprio cabelo",
+          "Até lá, o barão pode esperar no pântano.",
+          "O barão segue esperando."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Usa operação do próprio mercado como metáfora da escrita (rolar a promessa como o Tesouro rola a dívida).",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Promessa é dívida. Esta, eu vou rolar: faço com ela o que o Tesouro faz com os títulos que vencem"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Aposta (domínio jogo) como figura estendida que estrutura o texto inteiro: ganhar, perder, empate, apostar contra.",
+        "frequencia": "frequente",
+        "ocorrencias": 14,
+        "evidencias": [
+          "A LTN ganha quando a Selic de verdade, dia após dia até o vencimento, fica abaixo do que a curva cobrava",
+          "É esse prêmio que paga a aposta contra a curva.",
+          "Quem compra a LTN recebe para carregar o risco de a Selic de verdade passar do que a curva cobrava"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Átomo e molécula (química) para a relação entre o título simples e os demais fluxos; retomada no fecho.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "A LTN é o átomo da curva prefixada: tudo o mais é molécula.",
+          "por isso ela é o átomo de toda a curva prefixada"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Parentesco para os títulos do Tesouro: irmãs, família, vizinha.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Nem ela, nem as irmãs.",
+          "**O** ***bootstrapping*** **volta quando a família estiver na mesa.**",
+          "a irmã de cupom"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imagens do cotidiano doméstico e de oficina para organizar conceito: caixa de ferramentas, gavetas, prateleira, fila, engrenagens.",
+        "frequencia": "frequente",
+        "ocorrencias": 9,
+        "evidencias": [
+          "você já tem a caixa de ferramentas inteira",
+          "O resto da anatomia cabe em três gavetas:",
+          "A curva é a fila de taxas prefixadas, uma por prazo"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Retoma as metáforas fixas de textos anteriores da série (régua, motor, etiqueta, réplica, arco) como nomes de conceitos já ensinados.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "como cobaia da régua, do motor, da etiqueta e da réplica",
+          "**A potência é o motor**",
+          "a mesma curvatura do arco"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Seguro (domínio de seguros) para explicar prêmio de prazo: o que se cobra pela dúvida.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "A taxa da LTN é a previsão da Selic mais o preço do seguro contra ela estar errada.",
+          "quanto se cobra pela dúvida"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "postura": [
+      {
+        "traco": "Primeira pessoa do singular rara e concentrada na abertura; depois, primeira do plural inclusiva ('vimos', 'sabemos').",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "E começo com uma boa notícia",
+          "Já sabemos que ela é um pacote de LTNs."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Trata o leitor por 'você', em conversa direta, atribuindo a ele o risco e a decisão.",
+        "frequencia": "frequente",
+        "ocorrencias": 12,
+        "evidencias": [
+          "É o risco de juros que você leva para casa.",
+          "O de preço é todo seu.",
+          "E o problema que ele resolve com ela não é o seu."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Autoridade pelo dado e pela conta, não pela credencial; marca o que é cálculo próprio e o que vem de fonte.",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Com isso, dá para abrir o prejuízo da abertura em duas partes, em cálculo próprio.",
+          "em valores brutos e cálculo próprio"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Admite incerteza por aproximação numérica ('cerca de', 'perto de') e explicitando a premissa do cálculo.",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "cerca de meio ponto veio da expectativa e dois do prêmio",
+          "Pela mesma conta dos cenários, que usa o Focus como medida da expectativa"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Discordância atenuada: concede parte à crença comum e contrasta com fatos, sem ridicularizar quem pensa diferente.",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Tem um pedaço de verdade aí.",
+          "Mas os fatos de outubro não se alinham muito bem com essa versão."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Humor seco e irônico, em frase curta, sem piada explícita.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Até lá, o barão pode esperar no pântano.",
+          "Ninguém deixa esse dinheiro na mesa por distração.",
+          "O mesmo papel, vendido caro e recomprado barato em 18 dias."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fato político relatado seco, sem adjetivo nem juízo.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Em 25 de outubro, Lula foi reeleito.",
+          "num país em que as contas públicas preocupam"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Explicita o papel de professor e o propósito didático da série.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Conversa com o espírito professoral desta série.",
+          "O mercado acabou de dar uma aula sobre isso."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "leitor": [
+      {
+        "traco": "Pressupõe a série anterior, mas re-ensina cada peça em uma frase, com link para o texto de origem.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Nenhum pedaço dessa linha é novo para quem acompanhou a série:",
+          "No texto anterior, uma NTN-F foi montada com três LTNs."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Pressupõe investidor pessoa física (Tesouro Direto, CDB, CDI sem glosa) e explica jargão de mesa e de instituição.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "(o DV01, na sigla da mesa)",
+          "capta em CDB atrelado ao CDI"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imperativos de atenção ('repare', 'pense', 'compare') para guiar a leitura de número, tabela ou gráfico.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "Agora repare na primeira linha.",
+          "Pense em R$ 100 mil para a entrada de um imóvel em janeiro de 2029.",
+          "compare com a vizinha de prateleira"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Perguntas diretas só em dois pontos: na abertura, como programa do texto, e no fim, como exercício.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "O que, exatamente, se compra quando se compra uma LTN?",
+          "E o que muda se você precisar sair antes?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Exercício final sem resposta, aplicado a um produto vizinho do tema, como teste de transferência.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Se o texto funcionou, você consegue analisar sozinho um produto vizinho.",
+          "Quanto custam, na mesma régua, R$ 1.000 de face desse CDB?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Aponta o erro prático concreto que o leitor pode cometer, com situação de pessoa física.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "O erro mais caro mistura os dois primeiros usos com o terceiro",
+          "como a reserva de emergência",
+          "Quem divide os 14,98% por 252 erra o preço."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Chamada para ação dupla: produto gratuito amarrado ao conteúdo do post e pedido de compartilhamento com destinatário descrito.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Precificar títulos de renda fixa e medir o risco de juros fazem parte de duas dimensões do",
+          "encaminhe para quem ainda compra prefixado “ só porque a Selic vai cair”."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "tecnico": [
+      {
+        "traco": "Fórmula principal em display LaTeX ($$), seguida de glosa 'em que...' para cada símbolo.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "$$ PU = \\frac{1000}{(1 + i)^{du/252}} $$",
+          "em que PU é o preço unitário, i é a taxa anual e du é o número de dias úteis até o vencimento."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Na prosa, fórmula escrita em texto simples ou por extenso, não em LaTeX inline.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "O termo 1/(1 + i)^(du/252) é o fator de desconto daquele prazo",
+          "ficar abaixo de (1 + i) elevado a du/252"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Conta completa com número real, convenção oficial de truncamento e conferência contra o preço da tela, nos dois sentidos (taxa para preço e preço para taxa).",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "A metodologia do Tesouro trunca o expoente na 14ª casa decimal e o preço na 6ª.",
+          "Com o preço de 13 de outubro, R$ 773,741961, e 553 dias úteis, ela devolve os 12,40% da abertura."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fórmulas de planilha (Excel em português) em bloco de código, prontas para copiar.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "=TRUNCAR(1000/(1+i)^TRUNCAR(du/252;14);6)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Cita norma com espécie, número e ano, às vezes com artigo.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "A emissão é autorizada pela Lei nº 10.179/2001",
+          "pela Portaria STN/MF nº 182/2024",
+          "por força do art. 34 da Lei de Responsabilidade Fiscal"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Todo dado de mercado vem com data de referência e, quando externo, fonte nomeada; expectativas de datas diferentes são distinguidas.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "Em setembro, os prefixados eram 21,14%.",
+          "o que o Focus da época esperava para a Selic",
+          "(*Relatório de Inflação* de dezembro de 2022)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Série temporal vai em gráfico e comparação em tabela, ambos como imagem; o texto anuncia antes e comenta linha a linha depois.",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Dia a dia, a taxa do Prefixado 2029 e a Selic:",
+          "a terceira linha da tabela acima",
+          "E repare na segunda: com a Selic parada em 13,75% até 2029"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Unidades explícitas e distinção entre %, ponto percentual e ponto-base; casas decimais seguem a fonte.",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "cada ponto-base (um centésimo de ponto percentual) vale R$ 0,14 por título",
+          "A alta de 2,58 pontos na taxa tirou 4,65%."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Decompõe o resultado observado em componentes (carregamento e variação de taxa; expectativa e prêmio) e mostra a composição.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Se a taxa tivesse ficado em 12,40%, o título teria andado 1,12% em direção aos R$ 1.000",
+          "Compostas (1,0112 × 0,9535), as duas dão os −3,58% da tela."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Separa bruto de líquido e lista impostos e custos que reduzem o resultado.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "O valor líquido é menor.",
+          "Saem ainda a custódia da B3, de 0,20% ao ano, e a taxa da instituição, se houver."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Referências comentadas ao fim: autor, título, edição, editora e ano, mais uma frase sobre para que cada uma serve em relação ao texto.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "O manual brasileiro de mesa: LTN, LFT e NTN com as convenções locais",
+          "A fonte das fórmulas e dos truncamentos usados aqui, título por título."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "formatacao": [
+      {
+        "traco": "Negrito em frase inteira de tese ou fato-chave, muitas vezes em parágrafo próprio.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "**A LTN é o fator de desconto vendido em lotes de R$ 1.000.**",
+          "**o maior volume em prefixados numa primeira rodada desde dezembro de 2020**",
+          "**O motivo é justo. Conversa com o espírito professoral desta série.**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Negrito em termo no momento em que ele é nomeado.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "A diferença tem nome: **prêmio de prazo**",
+          "O uso mais limpo é **casar** o título"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Itens de lista abrem com rótulo em negrito.",
+        "frequencia": "frequente",
+        "ocorrencias": 9,
+        "evidencias": [
+          "- **Liquidez:** no mercado secundário de balcão",
+          "**Colchão de liquidez.**"
+        ],
+        "contraexemplo": "- em 8 de outubro, vendeu NTN-F de 2031 a 12,61% ao ano"
+      },
+      {
+        "traco": "Itálico para estrangeirismo, título de obra e ênfase pontual de uma palavra.",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "É isso que *prefixado* quer dizer: o número foi escrito no dia da compra.",
+          "*Fixed Income Securities: Tools for Today’s Markets*"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Citação em bloco usada só para a regra de decisão central.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "> A LTN ganha da LFT se a Selic acumulada até o vencimento ficar abaixo de (1 + i) elevado a du/252."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Subtítulos curtos e nominais, muitas vezes com número e contraste; H3 com sujeito e verbo.",
+        "frequencia": "frequente",
+        "ocorrencias": 17,
+        "evidencias": [
+          "## Cinco títulos, um devedor",
+          "## Uma linha, quatro textos",
+          "### Os bancos carregam e guardam"
+        ],
+        "contraexemplo": "## Prefixado para quem acha que o juro vai cair"
+      },
+      {
+        "traco": "Blocos curtos: mediana de ~26 palavras por parágrafo e maior parágrafo de prosa com ~60; os blocos mais longos são itens de lista.",
+        "frequencia": "frequente",
+        "ocorrencias": 144,
+        "evidencias": [
+          "A LTN cobra prêmio por isso. Em troca, o Tesouro sabe hoje quanto vai pagar em 2029."
+        ],
+        "contraexemplo": "- **Tributação:** Imposto de Renda pela tabela regressiva da Lei nº 11.033/2004"
+      },
+      {
+        "traco": "Links inline para textos anteriores da série, com o título entre aspas curvas dentro de parênteses.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "(“[A Corda e o Arco](https://syntaxis.substack.com/p/a-corda-e-o-arco)”)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imagem antes da primeira linha de texto; as demais entram entre parágrafos, depois de frase terminada em dois-pontos.",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "![](img-01)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "CTA como marcador próprio em parágrafo isolado; aviso legal em itálico depois de separador.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "[[CTA: Avaliar Minhas Skills - GRÁTIS → https://skill.syntaxis.com.br/]]",
+          "* * *"
+        ],
+        "contraexemplo": null
+      }
+    ]
+  },
+  "antipadroes_observados": [
+    {
+      "tipo": "nunca_neste_arquivo",
+      "traco": "Nenhum travessão (— ou –) em ~4.000 palavras; toda intercalação é feita com vírgula ou parêntese.",
+      "ocorrencias": 0,
+      "evidencias": [
+        "As taxas ficaram perto de 12,5% ao ano, abaixo da Selic (a taxa básica de juros), que estava em 13,75%."
+      ]
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "traco": "Nenhum ponto de exclamação, reticências ou emoji no corpo do texto.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "traco": "Nenhuma tabela em markdown: dado tabular entra como imagem.",
+      "ocorrencias": 0,
+      "evidencias": [
+        "![](img-05)"
+      ]
+    },
+    {
+      "tipo": "nunca_neste_arquivo",
+      "traco": "Nenhuma pergunta retórica respondida na frase seguinte; perguntas só abrem o programa do texto ou formam o exercício final.",
+      "ocorrencias": 0,
+      "evidencias": []
+    },
+    {
+      "tipo": "possivel_tique_ia",
+      "traco": "Contraste corretivo 'não é X. É Y.' recorrente (cerca de 6 vezes, incluindo a tese repetida); construção reconhecida como tique de texto gerado em pt-BR quando frequente.",
+      "ocorrencias": 6,
+      "evidencias": [
+        "A queda do preço não é o resultado da aposta. É o preço de sair dela hoje.",
+        "a decisão não é se os juros vão cair. É se você aceita o preço que a curva cobra"
+      ]
+    },
+    {
+      "tipo": "possivel_tique_ia",
+      "traco": "Fórmula de revelação 'X tem nome:' seguida do termo em negrito.",
+      "ocorrencias": 1,
+      "evidencias": [
+        "A diferença tem nome: **prêmio de prazo**"
+      ]
+    },
+    {
+      "tipo": "possivel_tique_ia",
+      "traco": "Par simétrico de frases de efeito curtas em parágrafos isolados (staccato de transição).",
+      "ocorrencias": 2,
+      "evidencias": [
+        "Até aqui, é o que a página do Tesouro Direto conta.",
+        "A partir daqui, a conta."
+      ]
+    },
+    {
+      "tipo": "possivel_tique_ia",
+      "traco": "Tríade anafórica em subtítulo (ocorrência fraca; a enumeração corresponde ao conteúdo da seção).",
+      "ocorrencias": 1,
+      "evidencias": [
+        "## Quem vende, quem compra, quem empresta"
+      ]
+    }
+  ],
+  "incerteza": "Amostra única de um post marcado 'epoca: pipeline' no front-matter, então não dá para separar a voz do autor do que o pipeline editorial introduziu (pesa sobretudo nos possíveis tiques de IA); as cinco imagens (img-01 a img-05) são só marcadores, o que impede avaliar conteúdo, legenda e formato de gráficos e tabelas; 'aA tela' e o espaço em '“ só porque' parecem artefatos de digitação ou captura, não traço; contagens são aproximadas e as 4022 palavras excluem o front-matter; abertura, fecho e figuras da série (barão, régua/motor/etiqueta/réplica) podem ser próprios desta série e não da voz em geral."
+}

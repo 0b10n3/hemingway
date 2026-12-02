@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-16",
-  "commit_base": "a399245",
+  "gerado_em": "2026-12-02",
+  "commit_base": "e4cf735",
   "metodologia": "hash SHA-256 do arquivo original em _arquivo/; palavras conta regex [A-Za-z + acentuados] via estilo/scripts/metricas.py (pdftotext para PDF); dissertacao tem contagem dupla porque leitura visual (subagente) e extração de texto puro (pdftotext) divergem — ver nota. Desde a v2.0.0: o corpus próprio de Substack é o texto publicado, capturado do site (scripts/corpus_publicado.py); sha256 é o do JSON bruto em _arquivo/publicados/; palavras = texto visível do .md (confere com o wordcount do Substack, desvio máximo de 2%).",
   "proprias": [
     {
@@ -413,6 +413,39 @@
       "linha_editorial": null,
       "palavras": 2172,
       "extracao": "estilo/extracoes/proprias/publicados/should-i-stay-or-should-i-go.json"
+    },
+    {
+      "arquivo": "estilo/corpus/publicados/cara-eu-ganho-coroa-eu-nao-perco.md",
+      "captura": "_arquivo/publicados/2026-11-19_cara-eu-ganho-coroa-eu-nao-perco.json",
+      "sha256": "dee7cf0b5859018a9b094694e505339f31f0773b6308c5afcd7a132427398f94",
+      "genero": "substack",
+      "epoca": "pipeline",
+      "post_date": "2026-11-19",
+      "linha_editorial": "Notas de um Professor",
+      "palavras": 3357,
+      "extracao": "estilo/extracoes/proprias/publicados/cara-eu-ganho-coroa-eu-nao-perco.json"
+    },
+    {
+      "arquivo": "estilo/corpus/publicados/a-peca-mais-simples.md",
+      "captura": "_arquivo/publicados/2026-11-24_a-peca-mais-simples.json",
+      "sha256": "ff05d85dbc36c2205f363ed89a376a649a5b0715a6c55550692e4343cd88a792",
+      "genero": "substack",
+      "epoca": "pipeline",
+      "post_date": "2026-11-24",
+      "linha_editorial": "Notas de um Professor",
+      "palavras": 4064,
+      "extracao": "estilo/extracoes/proprias/publicados/a-peca-mais-simples.json"
+    },
+    {
+      "arquivo": "estilo/corpus/publicados/explicito-e-melhor-que-implicito.md",
+      "captura": "_arquivo/publicados/2026-12-02_explicito-e-melhor-que-implicito.json",
+      "sha256": "1efea32dc3357be7bcb58d7c9a991832030e9dcd6391d0119b0eb0968b67c247",
+      "genero": "substack",
+      "epoca": "pipeline",
+      "post_date": "2026-12-02",
+      "linha_editorial": "Spoiler",
+      "palavras": 2313,
+      "extracao": "estilo/extracoes/proprias/publicados/explicito-e-melhor-que-implicito.json"
     }
   ],
   "admiradas": [

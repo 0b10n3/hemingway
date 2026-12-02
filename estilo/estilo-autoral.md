@@ -1,8 +1,8 @@
 ---
-versao: 2.0.0
-atualizado_em: 2026-11-16
-commit_base: a399245
-corpus: { textos: 32, palavras_publicadas: 55400, posts: 31, periodo: "2024-09-06 a 2026-11-15 — ver estilo/corpus-manifest.json" }
+versao: 2.1.0
+atualizado_em: 2026-12-02
+commit_base: e4cf735
+corpus: { textos: 35, palavras_publicadas: 65100, posts: 34, periodo: "2024-09-06 a 2026-12-02 — ver estilo/corpus-manifest.json" }
 confianca_global: alta
 confianca_nota: "alta para forma (parágrafo, pontuação, ênfase, arquitetura), medida no texto publicado e nas edições do autor; média para léxico e postura, porque a era pipeline mistura autor e sistema e 14 dos 15 posts anteriores têm tiques de IA marcados (ver §10)"
 ---
@@ -38,10 +38,11 @@ autor" quer dizer o que ele mudou entre o `post.md` final e o site (`estilo/corp
 
 ### Forma
 
-1. **Parágrafo curto; frase curta isolada como virada.** Média de cerca de 35 palavras por
-   parágrafo e perto de 45% de parágrafos de uma frase (site: 34,3 e 43,9%). A frase curta fecha um
-   período longo e muitas vezes ocupa o parágrafo sozinha. Edição do autor: divide parágrafos em
-   16 de 16 posts (174 divisões; 115 em parágrafos do próprio rascunho).
+1. **Parágrafo curto; frase curta isolada como virada.** Média de cerca de 28 palavras por
+   parágrafo e perto de 45% de parágrafos de uma frase. No site, a mediana é 28,4 nos 11 posts de
+   11/09 a 13/11, e 27,9, 28,3 e 23,1 nos três seguintes; a média de 34,3 dos 16 posts da v2.0.0 vinha
+   puxada por agosto (v2.1.0). A frase curta fecha um período longo e muitas vezes ocupa o parágrafo
+   sozinha. Edição do autor: divide parágrafos em 17 posts (178 divisões; `estilo/preferencias-de-edicao.md`).
    Evidência: «Parece uma blindagem completa. Não é.» (a-anatomia-e-o-verdadeiro-risco-do); «Ficar
    custou caro. Sair também.» (should-i-stay-or-should-i-go); «Kojirō morreu ali, na areia.»
    (samurais-e-duelos-no-mercado-financeiro).
@@ -247,8 +248,9 @@ contraria a direção medida da regra 3; o aparte irônico do autor vai em parê
 2. **Confiar no leitor: omitir o porquê e deixar a justaposição falar** (Hemingway). Sem evidência
    na era pipeline. Gatilho: um momento de maior impacto por post ensaístico; nunca no lugar da
    regra 14.
-3. **Repetir a palavra-chave em vez de variar** (Hemingway). Presente em 3 posts. Gatilho: quando o
-   argumento reabilita um termo.
+3. **Repetir a palavra-chave em vez de variar** (Hemingway). Presente em 4 posts; no mais forte,
+   «A palavra que importa hoje já estava ali: *replicar*.» abre um fio de ~28 repetições
+   (cara-eu-ganho-coroa-eu-nao-perco). Gatilho: quando o argumento reabilita um termo.
 4. **Casos numerados que testam a tese** (Gladwell). Hoje a numeração aparece como passos ou sinais
    prescritivos (5 posts), não como casos que testam. Gatilho: post ensaístico longo com mais de uma
    fonte.
@@ -296,11 +298,18 @@ Evidência insuficiente para regra; candidatos para a próxima colheita (`/forja
   depende do post.
 - Ironia contra a indústria e o material de venda como antagonista coletivo, nunca pessoa nomeada:
   6 posts da era pipeline e 7 anteriores. Candidata forte a regra na próxima versão.
-- Citação em bloco para destacar frase do próprio autor (5 posts).
-- Imagem antes do primeiro parágrafo (5 posts).
+- Citação em bloco para destacar frase do próprio autor (7 posts; em 2026-12: nota lateral em
+  cara-eu-ganho-coroa-eu-nao-perco, regra de decisão central em a-peca-mais-simples).
+- Imagem antes do primeiro parágrafo (6 posts; a-peca-mais-simples em 2026-12).
 - Figura anunciada por frase com dois-pontos ("Lado a lado com os produtos dos textos anteriores:"),
-  sem legenda (6 posts, só nas vozes técnica e explicativa). O placeholder com legenda e alt-text é
+  sem legenda (7 posts, só nas vozes técnica e explicativa; a-peca-mais-simples em 2026-12). O placeholder com legenda e alt-text é
   regra do pipeline (`.claude/agents/prompts-visuais.md`), não da voz.
+- Item de lista (passo, critério) que abre com rótulo em negrito, frase-título ou imperativo
+  («**Seja realista.**», explicito-e-melhor-que-implicito; os passos de a-peca-mais-simples e
+  cara-eu-ganho-coroa-eu-nao-perco): 3 de 3 posts de nov–dez/2026. Ver se a regra 4 o descreve.
+- Fórmula de revelação «X tem nome:» seguida do termo («A diferença tem nome: **prêmio de prazo**»):
+  5 posts, e está nos rascunhos do autor (23/11, 02/12). Os extratores a marcam como possível tique
+  de IA; é do autor, não "corrigir".
 - LinkedIn: nenhuma amostra. Todo traço "de Substack" pode ser, na verdade, "de não-LinkedIn".
 
 ## 9. Checklist de aderência
@@ -309,7 +318,7 @@ Usado no modo `auditar` de `/forja-de-voz`. Os itens marcados (m) são mecânico
 script (`scripts/checar_post.py`, onda 2 do épico).
 
 1. A voz foi escolhida (§4) e o texto não mistura as três?
-2. (m) Parágrafo médio perto de 35 palavras, sem parágrafo acima de ~90? (regra 1)
+2. (m) Parágrafo médio perto de 28 palavras, sem parágrafo acima de ~90? (regra 1)
 3. (m) Travessão abaixo de ~3 por mil palavras e nenhum em título ou subtítulo? (regra 3)
 4. Negrito, quando houver, só em frase-tese, termo-chave e nome/obra (sem cota); itálico em
    estrangeirismo; aspas curvas com função? (regra 4)
@@ -337,5 +346,7 @@ script (`scripts/checar_post.py`, onda 2 do épico).
   lista. Sem recorte, só o-simples-funciona e o-portfolio-da-ivy-league; etf-o-que-e e tesouro-selic
   ficam fora da base; os demais entram sem a Conclusão e sem os trechos marcados
   (`pesquisa/epico-revisao-editorial/dados/d1-agregacao-pre-pipeline.md` §E).
+- **v2.1.0 (2026-12-02).** Mais 3 posts colhidos (18/11, 23/11, 02/12): 34 posts, extrações em
+  `estilo/extracoes/proprias/publicados/`. Mudou o alvo do parágrafo (regra 1); o resto entrou em §5 e §8.
 - **Medidas.** `estilo/scripts/metricas.py`, `estilo/scripts/estratos.py`; extrações qualitativas em
   `estilo/extracoes/proprias/publicados/`, agregadas em `pesquisa/epico-revisao-editorial/dados/`.

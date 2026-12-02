@@ -1,0 +1,799 @@
+{
+  "arquivo": "estilo/corpus/publicados/cara-eu-ganho-coroa-eu-nao-perco.md",
+  "genero": "substack",
+  "palavras": 3357,
+  "eixos": {
+    "lexico": [
+      {
+        "traco": "Glossa termo técnico, sigla ou estrangeirismo na primeira ocorrência, em parêntese colado ao termo, inclusive siglas básicas (Selic, CDB, IPCA).",
+        "frequencia": "sempre",
+        "ocorrencias": 25,
+        "evidencias": [
+          "o preço de uma LTN (Letra do Tesouro Nacional, o título público prefixado sem cupom)",
+          "com a Selic (a taxa básica de juros) em 13,75%",
+          "Suponha um *dealer* (a instituição que faz preço de compra e de venda)"
+        ],
+        "contraexemplo": "encaminhe para quem chama de arbitragem qualquer *long-short*."
+      },
+      {
+        "traco": "Aceita anglicismo quando é jargão de mesa (dealer, spread, trading, spot, bootstrapping, STRIPS), sempre em itálico e glossado; para conceito geral usa a forma portuguesa (ganha-ganha, ponto-base, carteira replicante).",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "É o *bootstrapping* (a construção da curva zero-cupom a partir dos títulos com cupom)",
+          "É o ganha-ganha mais puro que existe",
+          "cerca de 2 pontos-base (um ponto-base é um centésimo de ponto percentual)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Anuncia cedo uma palavra-chave e a repete como fio do texto inteiro (réplica/replicar, ~28 vezes).",
+        "frequencia": "frequente",
+        "ocorrencias": 28,
+        "evidencias": [
+          "A palavra que importa hoje já estava ali: ***replicar***.",
+          "Preço não é opinião. É o custo da réplica.",
+          "Se a réplica existe, o preço está decidido, concorde você ou não."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Campo semântico do mercado brasileiro de renda fixa: instrumentos e instituições locais (Tesouro, LTN, NTN-F, B3, ANBIMA, Copom, PETR3/PETR4) como matéria dos exemplos.",
+        "frequencia": "frequente",
+        "ocorrencias": 50,
+        "evidencias": [
+          "o próprio Tesouro, que leiloa LTN e NTN-F toda semana",
+          "Pense numa operação clássica da bolsa brasileira.",
+          "O resultado é a fórmula que o manual de opções da B3 usa"
+        ],
+        "contraexemplo": "o fundo americano que precisou ser socorrido em 1998"
+      },
+      {
+        "traco": "Insiste em vocabulário de identidade e precisão (exatamente, mesmo/mesma) para marcar quando duas coisas são de fato iguais.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "com exatamente os mesmos fluxos, nas mesmas datas e do mesmo devedor",
+          "Mesmo devedor, mesmo valor, mesma data.",
+          "exatamente 100.000 vezes a diferença de preço"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Qualificador 'de verdade' para separar o conceito prático da versão de livro.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Arbitragem de verdade costuma ser assim: pequena, rápida e disputada.",
+          "a arbitragem de livro não exige capital nem corre risco",
+          "### Os limites da arbitragem de verdade"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Registro médio-formal com coloquialismos pontuais de mesa e de cotidiano (no bolso, embolsa, esperta, doer).",
+        "frequencia": "ocasional",
+        "ocorrencias": 5,
+        "evidencias": [
+          "R$ 4,89 no bolso hoje, sem nenhuma obrigação líquida depois.",
+          "alguém compra uma, vende a outra e embolsa a diferença.",
+          "A marcação a mercado pode doer no meio do caminho"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "sintaxe": [
+      {
+        "traco": "Frase curta isolada, muitas vezes como parágrafo próprio, para ênfase, virada ou veredito.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "Sobra a igualdade.",
+          "Nesse ponto, o ganha-ganha muda de dono.",
+          "A TIR sai do preço, e não o contrário."
+        ],
+        "contraexemplo": "Depois que as mesas fecham a diferença, quem compra uma NTN-F, quem marca uma carteira a mercado (atualiza o valor dela pelo preço do dia)"
+      },
+      {
+        "traco": "Pares paralelos ou antitéticos em frases curtas de mesma estrutura.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "Quem compra o barato empurra o preço dele para cima. Quem vende o caro empurra o preço dele para baixo.",
+          "Não se prova, se assume.",
+          "a arbitragem vive de identidade, a correlação vive de estatística."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Enumeração ternária, frequentemente com anáfora e elipse do verbo.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "Mesmo devedor, mesmo valor, mesma data.",
+          "Arbitragem de verdade costuma ser assim: pequena, rápida e disputada.",
+          "a série de convenções fechou: a régua, o motor e a etiqueta."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Período condicional 'Se X, Y' como articulador do raciocínio.",
+        "frequencia": "frequente",
+        "ocorrencias": 12,
+        "evidencias": [
+          "Se a réplica existe, o preço está decidido, concorde você ou não.",
+          "Se o princípio vale, o preço de R$ 870,00 não sobrevive.",
+          "Se uma das duas estiver mais barata que a outra, a moeda da aposta acabou de aparecer."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Adjunto adverbial anteposto à oração principal, separado por vírgula, ancorando o contexto antes da afirmação.",
+        "frequencia": "frequente",
+        "ocorrencias": 15,
+        "evidencias": [
+          "No mercado, essa aposta tem nome.",
+          "Separado dos cupons, o principal da NTN-F 2029 e a LTN 2029 são a mesma promessa.",
+          "Da Lei do Preço Único sai, primeiro, a soma."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Frase nominal, sem verbo, como transição ou anúncio do que vem.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Agora, um caso concreto.",
+          "Antes de chamar qualquer coisa de arbitragem, três perguntas:"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "pontuacao": [
+      {
+        "traco": "Dois-pontos como articulador principal: definição, revelação, consequência ou veredito.",
+        "frequencia": "frequente",
+        "ocorrencias": 35,
+        "evidencias": [
+          "É o ganha-ganha mais puro que existe, e tem um detalhe: é ganha-ganha de uma pessoa só.",
+          "Princípio, aqui, no sentido do matemático: axioma.",
+          "Por ora, basta a fronteira: a arbitragem vive de identidade, a correlação vive de estatística."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Parêntese para glossa e aparte técnico curto dentro da frase.",
+        "frequencia": "frequente",
+        "ocorrencias": 30,
+        "evidencias": [
+          "vende a LTN a descoberto (vende o título que não tem, tomado emprestado, e o devolve no fim)",
+          "a curva é positivamente inclinada (as taxas longas acima das curtas)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Nenhum travessão na prosa: aposto vai entre vírgulas, em parêntese ou depois de dois-pontos.",
+        "frequencia": "nunca",
+        "ocorrencias": 0,
+        "evidencias": [
+          "O valor presente, a soma dos fluxos descontados, é **uma convenção de cálculo**",
+          "(também chamado de **operação de valor relativo**)"
+        ],
+        "contraexemplo": "p. 35–55 (1997)"
+      },
+      {
+        "traco": "Vírgula antes de 'e' quando a coordenada muda de sujeito ou acrescenta consequência.",
+        "frequencia": "frequente",
+        "ocorrencias": 8,
+        "evidencias": [
+          "a operação fecha a diferença, e a aposta desaparece.",
+          "*Trading* de correlação merece um texto próprio, e vai ganhar um.",
+          "quem as vê opera, e a operação as apaga."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ponto e vírgula raríssimo, só para opor duas orações simétricas.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "a arbitragem de livro não exige capital nem corre risco; a de verdade quase sempre exige capital e corre risco."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Quebra de parágrafo a cada passo do raciocínio; perguntas-guia ficam cada uma em parágrafo próprio.",
+        "frequencia": "frequente",
+        "ocorrencias": 9,
+        "evidencias": [
+          "O que obriga duas promessas idênticas a custarem o mesmo?",
+          "E o que mais se tira daí, além dessa igualdade?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Lista numerada só para itens discretos, anunciada por numeral e dois-pontos na frase anterior; o argumento fica em prosa corrida.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Ela aparece de duas formas:",
+          "Numa réplica como a do exemplo, montada com títulos de verdade, três atritos aparecem:",
+          "Antes de chamar qualquer coisa de arbitragem, três perguntas:"
+        ],
+        "contraexemplo": "- Bruce Tuckman e Angel Serrat, *Fixed Income Securities: Tools for Today’s Markets*"
+      },
+      {
+        "traco": "Aspas curvas tipográficas para títulos de textos e capítulos citados.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Contei essa história em [“Quando os Modelos se Rebelam”]",
+          "cap. 1, “Prices, Discount Factors, and Arbitrage”"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "arquitetura": [
+      {
+        "traco": "Abre retomando o texto anterior da série e tira dele a palavra-chave do texto novo.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "deixei uma fórmula de planilha para replicar o preço de uma LTN",
+          "A palavra que importa hoje já estava ali: ***replicar***."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Cena hipotética ou caso familiar vem antes do nome técnico; o conceito entra como o nome da cena.",
+        "frequencia": "frequente",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Comece por uma aposta. Uma moeda é lançada.",
+          "No mercado, essa aposta tem nome. É a **arbitragem**.",
+          "Isso é ***trading*** **de correlação** (também chamado de **operação de valor relativo**)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "A introdução termina num caso concreto brasileiro seguido de perguntas-guia que o corpo responde.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Agora, um caso concreto.",
+          "O que obriga duas promessas idênticas a custarem o mesmo?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Corrige a versão corrente do conceito antes de enunciar a tese, e volta a ela mais tarde para desmontar a segunda metade.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "As duas costuman errar pelo mesmo motivo: tratam o preço como opinião.",
+          "Volte à segunda metade da versão que circula"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Tese condensada em bordão curto, em negrito no meio do texto e repetido no fecho.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "**Preço não é opinião. É o custo da réplica.**",
+          "Essa frase basta para tirar a fórmula de valor presente, o preço justo de uma NTN-F"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Sustenta alternando definição formal, prova ilustrada com conta e generalização em fórmula; mostra de onde a fórmula veio.",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "A demonstração é por absurdo, e a promessa da abertura serve de exemplo.",
+          "Repare de onde a fórmula veio. Ela não começou como matemática de valor presente."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Frases-ponte que resumem o que foi feito e projetam o próximo passo entre seções.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Até aqui, temos as primeiras páginaa de qualquer livro de renda fixa.",
+          "Daqui em diante, o texto fica na renda fixa, onde a réplica é estática"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Dedica seção a delimitar o conceito contra o vizinho com que é confundido e outra aos limites práticos.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "## Nem toda convergência é arbitragem",
+          "### Os limites da arbitragem de verdade"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Digressão sinalizada como fora do escopo, com retorno explícito ou promessa de texto próprio.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "O caso mais famoso de réplica não é de renda fixa.",
+          "*Trading* de correlação merece um texto próprio, e vai ganhar um."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Penúltima seção converte o conceito em decisão prática (fórmula de planilha e checklist).",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Sabendo de onde vem o preço, você decide diferente em dois momentos."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fecho em camadas: retoma a imagem e o bordão da abertura, propõe exercício, anuncia o próximo texto, pede encaminhamento e lista leituras.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "A aposta da abertura existe. Cara, eu ganho. Coroa, eu não perco. Mas dura só o tempo de alguém notar.",
+          "No próximo texto, a conta vai ao contrário."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Subtítulos como asserção ou imagem, não como rótulo: 8 H2 e 6 H3 em ~3.350 palavras.",
+        "frequencia": "frequente",
+        "ocorrencias": 14,
+        "evidencias": [
+          "## A taxa não manda no preço",
+          "### A ideia da prova cabe numa LTN",
+          "## A moeda que ninguém lança duas vezes"
+        ],
+        "contraexemplo": "## Para continuar aprendendo"
+      }
+    ],
+    "figuras": [
+      {
+        "traco": "Figura-mestra da aposta na moeda (jogo, cotidiano), estendida do título ao fecho e reaproveitada em subtítulos.",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "Se der cara, você ganha. Se der coroa, você não perde nada.",
+          "### A moeda aparece",
+          "## A moeda que ninguém lança duas vezes"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ganha-ganha de um contra ganha-ganha de todos (negociação cotidiana) para levar de arbitragem a equilíbrio; retomado na última frase da seção final.",
+        "frequencia": "frequente",
+        "ocorrencias": 7,
+        "evidencias": [
+          "é ganha-ganha de uma pessoa só.",
+          "Esse é o ganha-ganha coletivo, e o nome técnico dele é equilíbrio.",
+          "O ganha-ganha de um vira o de todos."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Título público como promessa (cotidiano, contrato).",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "o principal da NTN-F 2029 e a LTN 2029 são a mesma promessa.",
+          "O que fica é um mercado em que duas promessas iguais custam o mesmo"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Montagem com peças (pacote, peças, pilha) para fluxos decompostos.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "O preço de um pacote é a soma do preço das peças.",
+          "Qualquer fluxo prefixado do mesmo devedor é uma pilha dessas peças."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Metáforas pontuais de comida, comércio e ferramenta, não estendidas.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "O almoço do arbitrador saiu do prato de quem cotou errado.",
+          "É a Lei do Preço Único aplicada a uma prateleira inteira.",
+          "a régua, o motor e a etiqueta"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "postura": [
+      {
+        "traco": "Trata o leitor por 'você'; evita 'nós' institucional.",
+        "frequencia": "frequente",
+        "ocorrencias": 10,
+        "evidencias": [
+          "Sabendo de onde vem o preço, você decide diferente em dois momentos.",
+          "concorde você ou não"
+        ],
+        "contraexemplo": "usamos LTNs e NTN-Fs para construir a curva, vértice por vértice."
+      },
+      {
+        "traco": "Primeira pessoa do singular só para remeter à própria série de textos.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "deixei uma fórmula de planilha",
+          "Contei essa história em"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Autoridade implícita: afirma sem rodeio e calibra generalização empírica com 'costuma', 'em geral', 'quase sempre'.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Arbitragem de verdade costuma ser assim: pequena, rápida e disputada.",
+          "Por isso os desvios que aparecem nas telas não são, em geral, dinheiro esquecido."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Declara simplificações, premissas e o caráter ilustrativo dos números.",
+        "frequencia": "frequente",
+        "ocorrencias": 5,
+        "evidencias": [
+          "Para simplificar a conta, troque 2029 por um ano (252 dias úteis)",
+          "As taxas são ilustrativas, na ordem de grandeza da curva prefixada de novembro de 2026",
+          "As contas daqui em diante são cálculo próprio"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Discorda da ideia corrente sem nomear quem a defende; enquadra como erro ou confusão comum.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "As duas costuman errar pelo mesmo motivo",
+          "O caso mais caro dessa confusão já passou por aqui.",
+          "Comparar a TIR da NTN-F com a taxa da LTN do mesmo vencimento é o erro do *dealer* do exemplo."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Humor seco, de constatação, sem piada explícita.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Ninguém recusaria.",
+          "O almoço do arbitrador saiu do prato de quem cotou errado.",
+          "PETR3 e PETR4 falham aqui."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Não demoniza o que não é o conceito: reconhece valor na alternativa e pede só o tratamento certo do risco.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Pode até ser uma boa operação, mas tem risco, e precisa ser tratada como tal."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "leitor": [
+      {
+        "traco": "Pressupõe leitor que conhece o básico de investimento mas não a teoria nem o jargão: explica até o sentido de palavras comuns usadas tecnicamente.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Princípio, aqui, no sentido do matemático: axioma. Não se prova, se assume.",
+          "(valor nominal atualizado pelo IPCA, o índice oficial de inflação)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imperativos de condução que põem o leitor para fazer o passo (comece, suponha, repare, pense, volte, pegue).",
+        "frequencia": "frequente",
+        "ocorrencias": 12,
+        "evidencias": [
+          "Repare de onde a fórmula veio.",
+          "Pense numa operação clássica da bolsa brasileira.",
+          "Pegue uma NTN-F hipotética, a um ano e meio do vencimento"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Pergunta-guia que a seção seguinte responde, às vezes abrindo a seção.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "Que problema esse princípio resolve, e para quem?",
+          "E o que mais se tira daí, além dessa igualdade?"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Entrega um critério testável em forma de pergunta ou checklist.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "O critério cabe numa pergunta: se a diferença de preço dobrar amanhã, você perde dinheiro no vencimento?",
+          "**O devedor é o mesmo?**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Ferramenta pronta para reproduzir (fórmula de planilha com células indicadas).",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Na planilha, com os fluxos em B2:B4, as taxas *spot* em C2:C4 e os dias úteis em D2:D4:"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Exercício de transferência no fecho, com perguntas abertas sobre outro título.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Se o texto funcionou, você consegue montar sozinho a réplica de outro título do Tesouro."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Remete a textos anteriores, com link, em vez de reexplicar.",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "Contei essa história em [“Quando os Modelos se Rebelam”]",
+          "O resultado é a fórmula que o manual de opções da B3 usa, a do texto anterior."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Chamada para ação dupla: produto ligado ao tema, antes do fecho, e pedido de encaminhamento condicionado ao proveito do leitor.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Precificar por fluxo de caixa é parte de duas dimensões do [Syntaxis Skill Check]",
+          "Se este texto ajudou você a separar arbitragem de aposta, encaminhe para quem chama de arbitragem qualquer *long-short*."
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "tecnico": [
+      {
+        "traco": "Fórmula principal em display LaTeX, seguida de glosa das variáveis em português ('em que ...').",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "$$ P = \\sum_{t} CF_t \\cdot DF(t), \\qquad DF(t) = \\frac{1}{(1 + r_t)^{du_t/252}} $$",
+          "em que CFₜ é o fluxo pago na data *t*, duₜ é o número de dias úteis até ela"
+        ],
+        "contraexemplo": "então P(C) = P(A) + P(B)."
+      },
+      {
+        "traco": "Relação simples ou conta de uma linha fica inline, em texto puro, sem LaTeX.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "Se a carteira C paga exatamente o que A e B pagam juntos, então P(C) = P(A) + P(B).",
+          "A LTN de um ano vale 1.000 ÷ 1,143, ou R$ 874,89."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Tabelas numéricas montadas como array LaTeX em display, com unidade no cabeçalho de cada coluna; nenhuma tabela em markdown.",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "\\textbf{Data} & \\textbf{Compra Principal (R\\$)} & \\textbf{Venda da LTN (R\\$)} & \\textbf{Líquido (R\\$)}"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Notação numérica brasileira: vírgula decimal, ponto de milhar, 'R$' com espaço, '% ao ano', base de 252 dias úteis.",
+        "frequencia": "sempre",
+        "ocorrencias": 60,
+        "evidencias": [
+          "R$ 4,89 no bolso hoje",
+          "negociadas a 14,00%, 14,30% e 14,55% ao ano.",
+          "DF(t) = \\frac{1}{(1 + r_t)^{du_t/252}}"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Precisão alta (até 6 casas) nas fórmulas e tabelas, arredondada a centavos na prosa; explica o resíduo de arredondamento até fechar a conta.",
+        "frequencia": "frequente",
+        "ocorrencias": 4,
+        "evidencias": [
+          "C = 1.000 \\times \\left[(1{,}10)^{1/2} - 1\\right] = 48{,}808848",
+          "Os fluxos são R$ 48,81, R$ 48,81 e R$ 1.048,81",
+          "O arredondamento dos lotes deixa a mesa devendo R$ 115,18 a mais do que recebe em cada data"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Dado de mercado datado, ancorado em fonte institucional e rotulado como ilustrativo.",
+        "frequencia": "frequente",
+        "ocorrencias": 3,
+        "evidencias": [
+          "com a Selic (a taxa básica de juros) em 13,75%, mantida pelo Copom na reunião de 4 de novembro.",
+          "perto da curva prefixada de novembro de 2026"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Nomeia a metodologia oficial (Tesouro, B3, ANBIMA com versão) e separa dela o cálculo próprio.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "sem os arredondamentos e truncamentos da metodologia do Tesouro, que paga R$ 48,80 a quem tem um título.",
+          "(versão de agosto de 2021)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Cita literatura com autor, ano e veículo no corpo; nas referências, edição, capítulo ou páginas e uma frase sobre o que a obra acrescenta.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "Andrei Shleifer e Robert Vishny, num artigo de 1997 no *Journal of Finance*, resumiram o problema",
+          "**Em 1973, Fischer Black e Myron Scholes, e no mesmo ano Robert Merton**",
+          "A versão de mesa deste texto: fatores de desconto, carteira replicante e Lei do Preço Único"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Traduz o resultado em escala relativa (pontos-base) para dar proporção.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "São R$ 20 mil numa operação de R$ 94 milhões, cerca de 2 pontos-base",
+          "A réplica tem quatro pontas, e 2 pontos-base somem rápido."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Fórmula de planilha em bloco de código, com funções em português.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "=SOMARPRODUTO(B2:B4/(1+C2:C4)^(D2:D4/252))"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Imagem inserida logo depois da tabela ou da conta que ela ilustra, sem legenda no texto.",
+        "frequencia": "ocasional",
+        "ocorrencias": 3,
+        "evidencias": [
+          "![](img-02)",
+          "![](img-03)"
+        ],
+        "contraexemplo": null
+      }
+    ],
+    "formatacao": [
+      {
+        "traco": "Negrito em tese, definição e termo-conceito na primeira aparição.",
+        "frequencia": "frequente",
+        "ocorrencias": 24,
+        "evidencias": [
+          "**Preço não é opinião. É o custo da réplica.**",
+          "É a **arbitragem**.",
+          "A primeira é a **Lei do Preço Único**"
+        ],
+        "contraexemplo": "Preço não é opinião. É o custo da réplica."
+      },
+      {
+        "traco": "Negrito em frase inteira quando ela é a definição ou a conclusão da seção.",
+        "frequencia": "ocasional",
+        "ocorrencias": 4,
+        "evidencias": [
+          "**Se der cara, você ganha. Se der coroa, você não perde nada. E não paga para entrar.**",
+          "**Fica um mercado em que ninguém consegue explorar ninguém sem correr risco.**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Itálico para estrangeirismo, título de obra ou periódico e variável matemática.",
+        "frequencia": "frequente",
+        "ocorrencias": 20,
+        "evidencias": [
+          "num artigo de 1997 no *Journal of Finance*",
+          "a taxa zero-cupom do vértice *t* (cada prazo da curva)",
+          "Suponha um *dealer*"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Negrito e itálico combinados para a palavra-chave ou o termo estrangeiro em destaque.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "***replicar***",
+          "Isso é ***trading*** **de correlação**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Citação em bloco usada como nota lateral do próprio autor, não para citar terceiro.",
+        "frequencia": "ocasional",
+        "ocorrencias": 2,
+        "evidencias": [
+          "> Merton e Scholes receberam o Nobel de Economia de 1997.",
+          "> O valor presente, a soma dos fluxos descontados, é **uma convenção de cálculo**"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Parágrafos curtos, de 1 a 3 frases, muitos de uma linha; o bloco longo fica para item de lista.",
+        "frequencia": "frequente",
+        "ocorrencias": 90,
+        "evidencias": [
+          "Sobra a igualdade.",
+          "Agora, um caso concreto."
+        ],
+        "contraexemplo": "Sem o título, a mesa recorre ao DI futuro (o contrato da B3 sobre a taxa DI, a dos empréstimos de um dia entre bancos)"
+      },
+      {
+        "traco": "Item de lista abre com frase-título em negrito.",
+        "frequencia": "ocasional",
+        "ocorrencias": 6,
+        "evidencias": [
+          "1. **Vender o que não tem custa.**",
+          "2. **O devedor é o mesmo?**"
+        ],
+        "contraexemplo": "1. Você recebe dinheiro hoje e não deve nada depois."
+      },
+      {
+        "traco": "Título é o bordão da figura; subtítulo enuncia a tese.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "Cara, eu ganho. Coroa, eu não perco.",
+          "Preço não é opinião: é o custo de montar o mesmo fluxo."
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Links inline em markdown sobre o próprio texto da frase, para posts anteriores, produto e fonte; nunca URL crua no corpo.",
+        "frequencia": "frequente",
+        "ocorrencias": 6,
+        "evidencias": [
+          "No fim do [último texto](https://syntaxis.substack.com/p/frequencia-de-capitalizacao)",
+          "Um [CDB (Certificado de Depósito Bancário)](https://syntaxis.substack.com/p/o-papel-do-cdb-na-transformacao-de)"
+        ],
+        "contraexemplo": null
+      },
+      {
+        "traco": "Encerramento fixo: seção 'Para continuar aprendendo' em marcadores, separador e aviso legal em itálico.",
+        "frequencia": "ocasional",
+        "ocorrencias": 1,
+        "evidencias": [
+          "## Para continuar aprendendo",
+          "*Os textos publicados na Syntaxis expressam exclusivamente minhas opiniões pessoais"
+        ],
+        "contraexemplo": null
+      }
+    ]
+  },
+  "antipadroes_observados": [
+    "(a) Nenhum travessão na prosa, nenhuma exclamação, nenhum emoji (a única meia-risca está no intervalo de páginas 'p. 35–55').",
+    "(a) Nenhuma lista com marcadores no corpo argumentativo: as três listas são numeradas e anunciadas; marcadores só na seção de referências.",
+    "(a) Nenhuma tabela em markdown: as três tabelas são arrays LaTeX em display.",
+    "(a) Nenhuma abertura do tipo 'neste texto vamos': abre retomando o texto anterior e com uma cena ('Comece por uma aposta.').",
+    "(a) Nenhum termo técnico sem glossa, com a única exceção de '*long-short*' na chamada final.",
+    "(a) Não nomeia quem defende a versão errada que corrige ('a versão que circula').",
+    "(b) Contraste 'não é X. É Y.' em pelo menos quatro lugares: 'Preço não é opinião. É o custo da réplica.' (2x, como bordão); 'não são, em geral, dinheiro esquecido. São o preço desses atritos.'; 'Ela não começou como matemática de valor presente. Começou com uma aposta que não sobrevive.'",
+    "(b) Tríades enumerativas recorrentes, padrão comum em texto gerado: 'pequena, rápida e disputada'; 'a régua, o motor e a etiqueta'; 'Mesmo devedor, mesmo valor, mesma data.'",
+    "(b) Fechos de parágrafo aforísticos curtos em série: 'Sobra a igualdade.'; 'O ganha-ganha de um vira o de todos.'; 'A TIR sai do preço, e não o contrário.'"
+  ],
+  "incerteza": "O front matter marca epoca: pipeline, ou seja, o texto passou pelo pipeline hemingway antes de publicar; este arquivo sozinho não separa o que é do autor do que é do pipeline (vale em especial para os tiques de (b)). As três imagens (img-01 a img-03) são só marcadores, sem conteúdo nem legenda: nada se conclui sobre gráfico × diagrama. Há resíduos de edição que sugerem trecho cortado: 'As duas costuman' (erro de digitação, e a 'versão que circula' retomada depois nunca é apresentada antes), 'primeiras páginaa' e 'que ela divulga' sem antecedente (provavelmente a ANBIMA). Arquivo único, da linha conceitual: as frequências não se generalizam para outras linhas editoriais. A contagem de palavras é a do campo palavras_md do próprio arquivo."
+}
