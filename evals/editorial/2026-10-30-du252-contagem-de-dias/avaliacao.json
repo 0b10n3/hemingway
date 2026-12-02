@@ -1,0 +1,22 @@
+{
+ "slug": "2026-10-30-du252-contagem-de-dias",
+ "contaminado_pela_fase_d": true,
+ "antigo": {
+  "similaridade": 0.973,
+  "ops_estilo": 50,
+  "ops_estilo_por_mil": 18.3,
+  "distancia_forma_do_site": 2.57,
+  "travessao_construcao_por_mil": 0.4,
+  "bloqueantes": 1,
+  "avisos": 5
+ },
+ "novo": {
+  "similaridade": 0.775,
+  "ops_estilo": 160,
+  "ops_estilo_por_mil": 71.3,
+  "distancia_forma_do_site": 5.66,
+  "travessao_construcao_por_mil": 0.0,
+  "bloqueantes": 0,
+  "avisos": 1
+ }
+}
