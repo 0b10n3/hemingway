@@ -1,0 +1,86 @@
+{
+  "versao_esquema": "1.0",
+  "post": {
+    "slug": "2026-12-02-explicito-e-melhor-que-implicito",
+    "linha": "spoiler",
+    "titulo": "Explícito é melhor que implícito",
+    "data_publicacao": "2026-12-02",
+    "url": "https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito"
+  },
+  "pecas": [
+    {
+      "id": "note-d0",
+      "tipo": "note",
+      "canais": [
+        "substack-notes"
+      ],
+      "offset_dias": 0,
+      "data": "2026-12-02",
+      "arquivos": [
+        "distribuicao/textos.md"
+      ],
+      "producao_manual": [
+        "publicar a Note no Substack"
+      ],
+      "apetite_min": 5,
+      "situacao": "pronto",
+      "retorno": "responder comentários no dia"
+    },
+    {
+      "id": "post-linkedin-d2",
+      "tipo": "post-linkedin",
+      "canais": [
+        "linkedin"
+      ],
+      "offset_dias": 2,
+      "data": "2026-12-04",
+      "arquivos": [
+        "distribuicao/textos.md"
+      ],
+      "producao_manual": [
+        "publicar no perfil pessoal do LinkedIn"
+      ],
+      "apetite_min": 10,
+      "situacao": "pronto",
+      "retorno": "responder comentários no dia"
+    },
+    {
+      "id": "note-d2",
+      "tipo": "note",
+      "canais": [
+        "substack-notes"
+      ],
+      "offset_dias": 2,
+      "data": "2026-12-04",
+      "arquivos": [
+        "distribuicao/textos.md"
+      ],
+      "producao_manual": [
+        "publicar a Note no Substack"
+      ],
+      "apetite_min": 5,
+      "situacao": "pronto",
+      "retorno": "responder comentários no dia"
+    },
+    {
+      "id": "carrossel-d6",
+      "tipo": "carrossel",
+      "canais": [
+        "linkedin",
+        "instagram"
+      ],
+      "offset_dias": 6,
+      "data": "2026-12-08",
+      "arquivos": [
+        "distribuicao/textos.md"
+      ],
+      "producao_manual": [
+        "gerar o carrossel",
+        "publicar o PDF no LinkedIn e as imagens no Instagram"
+      ],
+      "apetite_min": 20,
+      "situacao": "aguarda-producao",
+      "retorno": "responder comentários no dia"
+    }
+  ]
+}
