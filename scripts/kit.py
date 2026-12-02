@@ -25,6 +25,7 @@ ESQUEMA = RAIZ / ".claude/skills/distribuicao/referencias/kit.schema.json"
 DIAS = ["segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"]
 CURTO = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 MARCADOR = "{{URL_POST}}"
+MAPA = RAIZ / "estilo/corpus/mapa-publicados.json"
 URL_ESTIMADA = 80  # ponytail: {{URL_POST}} conta como 80 caracteres (URL de post do Substack tem ~60)
 URL = re.compile(r"https?://[^\s)>\]]+|\{\{URL_POST\}\}")
 BLOCO = re.compile(r"^## ([A-Z]\d+) · ([a-z0-9-]+) · ([a-z0-9-]+)[ \t]*$", re.M)
@@ -39,6 +40,16 @@ def ler_config():
 def _pasta(slug):
     p = Path(slug)
     return p if p.is_dir() else RAIZ / "posts" / slug
+
+
+def publicado_em(slug):
+    """Data em que o post saiu no site, pelo mapa da colheita (None se ainda não saiu)."""
+    try:
+        mapa = json.loads(MAPA.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    datas = [m["post_date"] for m in mapa if m.get("slug_repo") == slug and m.get("post_date")]
+    return dt.date.fromisoformat(datas[0]) if datas else None
 
 
 def proximo_dia(cfg, linha, hoje):
@@ -111,8 +122,9 @@ def numeros(texto):
     return {_canon(n) for n in NUMERO.findall(URL.sub(" ", texto))}
 
 
-def checar(kit, md, cfg, fontes, catalogo, url_post=None):
-    """Lista de erros (vazia = kit válido). fontes = numeros() do post + FEAR.md + GREED.md."""
+def checar(kit, md, cfg, fontes, catalogo, url_post=None, no_site=None):
+    """Lista de erros (vazia = kit válido). fontes = numeros() do post + FEAR.md + GREED.md.
+    no_site = data em que o post saiu no site: publicação fora do dia da linha passa se for ela."""
     try:
         jsonschema.validate(kit, json.loads(ESQUEMA.read_text(encoding="utf-8")))
     except jsonschema.ValidationError as e:
@@ -121,7 +133,7 @@ def checar(kit, md, cfg, fontes, catalogo, url_post=None):
     linha = kit["post"]["linha"]
     pub = dt.date.fromisoformat(kit["post"]["data_publicacao"])
     dia = cfg["linhas"][linha]["dia_publicacao"]
-    if DIAS[pub.weekday()] != dia:
+    if DIAS[pub.weekday()] != dia and pub != no_site:
         erros.append(f"data_publicacao {pub} cai numa {DIAS[pub.weekday()]}; {linha} publica na {dia}")
 
     previstas = {p["id"]: p for p in cfg["pecas"][linha]}
@@ -241,7 +253,7 @@ def montar(slug, data=None, substituir=False):
     if not (dist / "textos.md").exists():
         (dist / "textos.md").write_text(esqueleto(kit, cfg), encoding="utf-8")
     print(f"{dist / 'kit.json'}: {linha}, publicação em {_dia(pub.isoformat())}/{pub.year}, {len(kit['pecas'])} peças")
-    if DIAS[pub.weekday()] != cfg["linhas"][linha]["dia_publicacao"]:
+    if DIAS[pub.weekday()] != cfg["linhas"][linha]["dia_publicacao"] and pub != publicado_em(pasta.name):
         print(f"atenção: {pub} não é {cfg['linhas'][linha]['dia_publicacao']}; o validador vai reprovar", file=sys.stderr)
     return 0
 
@@ -254,7 +266,7 @@ def validar(slug):
     except (OSError, json.JSONDecodeError) as e:
         sys.exit(f"kit.json ilegível: {e}. Rode antes: python3 scripts/kit.py montar {pasta.name}")
     md = (dist / "textos.md").read_text(encoding="utf-8") if (dist / "textos.md").exists() else ""
-    erros = checar(kit, md, cfg, _fontes(pasta, cfg), _catalogo(), kit["post"]["url"])
+    erros = checar(kit, md, cfg, _fontes(pasta, cfg), _catalogo(), kit["post"]["url"], publicado_em(pasta.name))
     (dist / "kit.md").write_text(renderizar(kit, md, cfg, erros), encoding="utf-8")
     print("\n".join(erros) if erros else "kit válido", file=sys.stderr if erros else sys.stdout)
     return 1 if erros else 0

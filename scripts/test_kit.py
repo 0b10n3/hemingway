@@ -113,6 +113,11 @@ class Checar(unittest.TestCase):
     def test_dia_de_publicacao_errado(self):
         self.assertReprova("cai numa segunda", k=kit(data=dt.date(2026, 11, 30)))
 
+    def test_dia_errado_mas_publicado_no_site_passa(self):
+        k = kit("Spoiler", dt.date(2026, 12, 2))
+        self.assertTrue(any("cai numa quarta" in x for x in K.checar(k, md(SPOILER), CFG, FONTES, CATALOGO)))
+        self.assertEqual(K.checar(k, md(SPOILER), CFG, FONTES, CATALOGO, no_site=dt.date(2026, 12, 2)), [])
+
     def test_data_antecipada(self):
         k = kit()
         k["pecas"][1]["data"] = k["post"]["data_publicacao"]
