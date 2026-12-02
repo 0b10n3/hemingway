@@ -44,5 +44,11 @@
       "B2",
       "B3"
     ]
+  },
+  "distribuicao": {
+    "data_publicacao": "2026-12-02",
+    "iteracoes": 0,
+    "ids_ajustados": [],
+    "aprovado": true
   }
 }
