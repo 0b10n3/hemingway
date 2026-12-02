@@ -29,7 +29,8 @@ Regras e números: `config/esteira.yaml`. Referência dos subagentes: skill `dis
 1. `python3 scripts/gerar_catalogo.py`, depois `python3 scripts/kit.py montar <slug> [data]`.
    Sem data, o script usa o próximo dia de publicação da linha a partir de hoje (terça para *Notas
    de um Professor*, sexta para *Spoiler*). Diga ao autor, numa linha, a data que entrou: o campo
-   `data` do post é a data do rascunho, não a da publicação.
+   `data` do post é a data do rascunho, não a da publicação. Post que já saiu fora do dia da linha:
+   passe a data real; o validador a aceita porque ela está em `estilo/corpus/mapa-publicados.json`.
 2. Dispare o `redator-distribuicao` com o slug. Ele preenche `distribuicao/textos.md`.
 3. `python3 scripts/kit.py validar <slug>`. Se reprovar, mande os erros ao mesmo subagente e peça
    uma nova versão **uma vez**. Se reprovar de novo, siga: o `kit.md` sai marcado "KIT INVÁLIDO",
