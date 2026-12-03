@@ -1,5 +1,5 @@
 ---
-versao: 2.1.0
+versao: 2.2.0
 atualizado_em: 2026-12-02
 commit_base: e4cf735
 corpus: { textos: 35, palavras_publicadas: 65100, posts: 34, periodo: "2024-09-06 a 2026-12-02 — ver estilo/corpus-manifest.json" }
@@ -66,8 +66,11 @@ autor" quer dizer o que ele mudou entre o `post.md` final e o site (`estilo/corp
      próprio ou obra na primeira menção. Sem cota: a média no site é 4 por mil palavras, mas varia
      de zero (frequencia-de-capitalizacao) a ~8 por mil (coqueiros-e-cacaueiros). Nunca negrito
      espalhado em todo substantivo. Presente em 27 dos 31 posts do site.
-   - **Itálico** em estrangeirismo, variável e título de obra (16 de 16). Ênfase de palavra única
-     em itálico, rara.
+   - **Itálico** em estrangeirismo e título de obra. Ênfase de palavra única em itálico, rara.
+     Variável na prosa: o autor usa os dois (itálico em a-anatomia-e-o-verdadeiro-risco-do,
+     renda-fixa-condicoes-variaveis e cara-eu-ganho-coroa-eu-nao-perco; sem formatação em
+     a-corda-e-o-arco, frequencia-de-capitalizacao e a-peca-mais-simples, os mais recentes). A
+     revisão não acrescenta nem tira: fica como o rascunho trouxe.
    - **Aspas curvas.** Simples para termo mencionado ou tomado com distância; duplas para citação,
      fala e expressão de mercado entre aspas. Nunca aspas retas no texto final.
    Edição do autor: acrescenta 128 negritos e 60 itálicos e corta 93 aspas simples de ênfase.
@@ -321,7 +324,7 @@ script (`scripts/checar_post.py`, onda 2 do épico).
 2. (m) Parágrafo médio perto de 28 palavras, sem parágrafo acima de ~90? (regra 1)
 3. (m) Travessão abaixo de ~3 por mil palavras e nenhum em título ou subtítulo? (regra 3)
 4. Negrito, quando houver, só em frase-tese, termo-chave e nome/obra (sem cota); itálico em
-   estrangeirismo; aspas curvas com função? (regra 4)
+   estrangeirismo e obra, e variável como o rascunho trouxe; aspas curvas com função? (regra 4)
 5. (m) H2 como frase-tese, sem rótulo de movimento? (regra 5)
 6. (m) Nenhuma exclamação no corpo? (regra 6)
 7. Abre em cena ou caso, e fecha voltando a ele? (regras 7 e 10)
@@ -348,5 +351,7 @@ script (`scripts/checar_post.py`, onda 2 do épico).
   (`pesquisa/epico-revisao-editorial/dados/d1-agregacao-pre-pipeline.md` §E).
 - **v2.1.0 (2026-12-02).** Mais 3 posts colhidos (18/11, 23/11, 02/12): 34 posts, extrações em
   `estilo/extracoes/proprias/publicados/`. Mudou o alvo do parágrafo (regra 1); o resto entrou em §5 e §8.
+- **v2.2.0 (2026-12-02).** Regra 4: variável na prosa fica como o rascunho trouxe, sem itálico
+  acrescentado ou tirado (retrospectiva da Fase E).
 - **Medidas.** `estilo/scripts/metricas.py`, `estilo/scripts/estratos.py`; extrações qualitativas em
   `estilo/extracoes/proprias/publicados/`, agregadas em `pesquisa/epico-revisao-editorial/dados/`.
