@@ -1,5 +1,19 @@
 # Changelog — guia de voz Syntaxis
 
+## v2.2.0 — 2026-12-02
+
+Mudança pontual, saída da retrospectiva da Fase E (`pesquisa/epico-revisao-editorial/03-avaliacao.md` §5).
+**Minor**: uma regra alterada, nenhuma revogada.
+
+| v2.1.0 | v2.2.0 | Evidência |
+|---|---|---|
+| Regra 4: itálico em estrangeirismo, variável e título de obra (16 de 16) | Itálico em estrangeirismo e título de obra; variável na prosa fica como o rascunho trouxe (a revisão não acrescenta nem tira) | itálico em variável em 3 posts publicados (28/09 *y*, *t*; 15/10; 18/11 *t*), sem formatação em 3, os mais recentes (02/11 «C é o capital»; 09/11 «m», «j/m»; 23/11 «i é a taxa»). Na retrospectiva, a etapa 6 aplicou o itálico como `norma` e levou o itálico a 19,5 e 12,0 por mil (site: 1,8 e 4,4) |
+
+**Junto com a mudança:** checklist da §9 (item 4), versão em `voz.fingerprint.json` (o `traco` já dizia
+«itálico em estrangeirismo e obra») e `.claude/agents/revisor-gramatical.md`.
+
+**Aprovado por:** autor, em 2026-12-02.
+
 ## v2.1.0 — 2026-12-02
 
 Revisão periódica pelo modo `atualizar` da forja, depois do terceiro post colhido desde a v2.0.0.

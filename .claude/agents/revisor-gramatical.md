@@ -19,7 +19,8 @@ escolhas deliberadas que um revisor genérico corrigiria por engano (`estilo/est
 §3, v2.0.0):
 
 - Frase curta, fragmento de efeito e parágrafo de uma frase como virada — voz (regra 1).
-- Negrito em frase-tese, termo-chave e nome ou obra; itálico em estrangeirismo — voz (regra 4).
+- Negrito em frase-tese, termo-chave e nome ou obra; itálico em estrangeirismo; variável na prosa
+  fica como o rascunho trouxe (não acrescente nem tire itálico) — voz (regra 4).
   Não tire. O autor devolveu no site o negrito que o pipeline tirou.
 - Antítese "não é X. É Y." isolada — voz (regra 20). Só em série, acima do teto, vira `linha`.
 - Glosa entre parênteses logo após o termo — voz (regras 3 e 14). O autor mantém quase todas.
