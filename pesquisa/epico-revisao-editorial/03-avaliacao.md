@@ -104,12 +104,59 @@ da captura em `_arquivo/publicados/`; bloqueantes de `scripts/checar_post.py <sl
 - **Ressalvas.** No post de 23/11, o autor editou o `post.md` no próprio gate, o que puxa p→s para
   cima. A sobrevivência das etapas 9 e 10 não foi
   medida por post (`diagnostico_edicoes.py atribuicao` agrega todos os posts). O teto da antítese
-  (regra 20) e o checklist enxuto da consolidação não foram isolados item a item. A retrospectiva (seção
-  5) segue pendente.
+  (regra 20) e o checklist enxuto da consolidação não foram isolados item a item. A mecânica da retrospectiva
+  está na seção 5.
 
 ## 5. Resultados — retrospectiva
 
-Pendente: depende da sessão nova (seção 3.B).
+Rodada em 2026-12-02, branch `eval/fase-e`, pipeline de `main` na data (guia v2.1.0 e regra
+«prosa nova é do autor»). Regra fixa e desvios: `evals/editorial/SIMULACAO.md`. Saídas:
+`evals/editorial/<slug>/` (`post.md`, `processo/`, `avaliacao.json`). «Antigo» é o `post.md` que
+serviu de base à publicação; «novo» é o da reexecução; os dois medidos contra o site.
+
+| Post | Similaridade → site (antigo / novo) | Edições de estilo por mil | Distância de forma | Construção «— não/a/o» por mil | Bloqueantes | Avisos |
+|---|---|---|---|---|---|---|
+| 30/10 du252 (Notas) | 0,973 / 0,775 | 18,3 / 71,3 | 2,57 / 5,66 | 0,4 / 0,0 | 1 / 0 | 5 / 1 |
+| 02/11 barriga (Notas) | 0,988 / 0,526 | 6,2 / 54,2 | 0,49 / 4,06 | 0,79 / 0,48 | 1 / 0 | 9 / 3 |
+| 09/11 frequência (Notas) | 0,992 / 0,833 | 8,3 / 64,4 | 0,59 / 7,02 | 0,7 / 0,85 | 1 / 0 | 4 / 1 |
+| 13/11 should-i-stay (Spoiler) | 0,972 / 0,744 | 19,4 / 71,2 | 2,11 / 1,06 | 0,0 / 0,0 | 0 / 0 | 6 / 1 |
+
+Bloqueantes do novo excluem os placeholders `graf-/diag-` sem spec, porque a etapa 8 não rodou.
+
+**Leitura.**
+
+- **A similaridade não compara pipelines.** O `post.md` antigo já tinha as decisões reais do autor
+  (itens da crítica aceitos, trechos que ele escreveu, edições no gate). O novo tem a regra fixa,
+  que recusa todo item da etapa 5 e corta cada marcador, e é exatamente o que a seção 1 previa: a
+  retrospectiva testa a mecânica, não a edição. Em barriga, a queda maior vem dos 4 erros da
+  etapa 7 e dos 3 cortes de `[VERIFICAR]` no gate.
+- **Parágrafo: funcionou nos 4.** Média de 34–43 palavras no antigo para 27–31 no novo, contra 28–34
+  no site. A fatia de parágrafos de uma frase subiu nos 4 (de 17–35% para 24–31%), na direção do
+  site (28–45%).
+- **Marcadores e checador: funcionaram nos 4.** Zero bloqueante (antigo: 1 em 3 posts) e menos
+  avisos em todos. Os avisos que sobram são falsos positivos (exclamação por `!` em URL ou no
+  fatorial `3!`), uma antítese e alt-text longo.
+- **Travessão de construção:** caiu ou ficou em zero em 3; subiu em frequência (0,7 → 0,85).
+- **Ênfase: regrediu, e explica quase toda a distância de forma.**
+  - Itálico em variável na prosa (*j*, *m*, *e*), aplicado pela etapa 6 como `norma` (regra 4 do
+    guia): 19,5 por mil em frequência e 12,0 em barriga, contra 1,8 e 4,4 no site. O autor
+    escreve a variável sem itálico na prosa publicada («a frequência de capitalização, m»). **A
+    parte «variável» da regra 4 contradiz o publicado nesses dois posts:** é item para a forja,
+    com confirmação do autor.
+  - Negrito em du252 (22,7 por mil, contra 4,2 no site): vem do próprio rascunho (49 negritos),
+    que a etapa 6 preservou como «os negritos do autor». O pipeline antigo tirava todos (0,0). Nenhum
+    dos dois acerta: o autor mantém parte.
+- **Spoiler (should-i-stay):** a distância de forma caiu à metade (2,11 → 1,06), com a média de
+  parágrafo saindo de 43,1 para 31,3.
+
+**Achados de processo** (detalhe em `SIMULACAO.md`): vazamento residual por `preferencias-de-edicao.md`
+e `exemplos-pareados.md`; pesquisa reaproveitada dos posts anteriores da série; fato posterior à data
+do post; colisão de scratchpad entre agentes paralelos; falsos positivos do checador.
+
+**Encerrada em 2026-12-02 por decisão do autor**, sem o juiz pareado cego (3.B.5), o autoviés da
+crítica e o teste cego (3.B.6): a prospectiva já decidiu (seção 4), e a retrospectiva fica como
+teste de mecânica. Sem o autoviés medido, o modelo da crítica e do juiz não muda (seção 6).
+Decorrência: a parte «variável» da regra 4 vai para a forja (decisão do autor, 2026-12-02).
 
 ## 6. Critério de decisão
 

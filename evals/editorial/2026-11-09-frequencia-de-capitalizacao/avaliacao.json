@@ -1,0 +1,22 @@
+{
+ "slug": "2026-11-09-frequencia-de-capitalizacao",
+ "contaminado_pela_fase_d": true,
+ "antigo": {
+  "similaridade": 0.992,
+  "ops_estilo": 26,
+  "ops_estilo_por_mil": 8.3,
+  "distancia_forma_do_site": 0.59,
+  "travessao_construcao_por_mil": 0.7,
+  "bloqueantes": 1,
+  "avisos": 4
+ },
+ "novo": {
+  "similaridade": 0.833,
+  "ops_estilo": 169,
+  "ops_estilo_por_mil": 64.4,
+  "distancia_forma_do_site": 7.02,
+  "travessao_construcao_por_mil": 0.85,
+  "bloqueantes": 0,
+  "avisos": 1
+ }
+}

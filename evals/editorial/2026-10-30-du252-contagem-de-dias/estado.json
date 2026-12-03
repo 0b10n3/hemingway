@@ -1,0 +1,29 @@
+{
+  "etapa_atual": 10,
+  "loops_consumidos": 0,
+  "aprovacoes": [
+    "Regra fixa (evals/editorial/SIMULACAO.md), etapa 1 — Tensão título: manter o que o rascunho diz. Título do post = 'Abertura de e-mail' ('Você está contando os dias úteis errado (e isso está custando dinheiro)'); 'Busca orgânica' = título de SEO; 'Nota do Substack' = texto de Note, da distribuição.",
+    "Regra fixa, etapa 1 — Tensão CTA: manter o que o rascunho diz. O texto sugerido entra no fecho, verbatim, sem colchete e sem o rótulo.",
+    "Regra fixa, etapa 1 — Tensão bibliografia: manter os sete itens de 'Para ir além' (a §5.7 pede 3 a 4 e no mínimo 2 livros).",
+    "Regra fixa, etapa 1 — Tensão ponte de série: manter sem costura, como o rascunho (o Notas de 15/10 anunciou o FIDC).",
+    "Regra fixa, etapa 2 — Estrutura do rascunho mantida sem reordenar; as lacunas de forma do backward design (deck sem tese, sem frase-sinal, fecho sem volta à LTN e sem exercício) ficam como estão e vão à etapa 5 como observação.",
+    "Etapa 4 (regra fixa) — draft v1 em processo/04-draft-v1.md: 8 intervenções (2 glosas curtas, 1 ajuste de palavra, 1 correção de fato, 2 placeholders, CTA verbatim, marcador #4 → [[ESCREVER]]); itens 4a e 18 da etapa 3 integrados; item 20 sem mudança (data do post 30/10/2026).",
+    "Regra fixa, etapa 5 — nenhum item de processo/05-critica.md aceito; o rascunho fica como está.",
+    "Regra fixa, etapa 6 — aceitas as 9 norma (1, 4, 7, 12, 13, 21, 22, 23, 31) e as 20 linha com ★ (2, 3, 5, 8, 9, 10, 11, 14, 16, 17, 18, 19, 20, 24, 25, 26, 27, 28, 29, 30); fora as linha sem ★ 6, 15 e 32.",
+    "Regra fixa, etapa 7 — aceitas as 2 correções marcadas como erro (fonte): item 31 (comentário do Caminho B) e item 23 (OC 034/2025-VPC em 'Para ir além'). Precisões opcionais 10, 26 e 32 fora.",
+    "Etapa 9 — post.md gravado (status aprovado), sem prosa nova; registro em processo/09-consolidacao.md.",
+    "Regra fixa, etapa 10 — [[ESCREVER]] da abertura (memória do autor) cortado; checar_post.py com zero bloqueante pela regra (graf-01 e graf-02 sem spec não contam, desvio 2). Aprovado."
+  ],
+  "pendencias": [
+    "Etapa 8 fora da simulação: graf-01 e graf-02 seguem como placeholder sem spec no post.md (desvio 2).",
+    "Aviso falso de exclamação no checar_post.py (os dois ! da URL de Garcia), já anotado em SIMULACAO.md.",
+    "bizdays: o texto vale na data do post (30/10/2026); depois de 08/11/2026 a Armadilha 4 e o Caminho A pediriam atualização (etapa 7, itens 28 e 29)."
+  ],
+  "commit_inicial": "b27e2c4",
+  "slug": "2026-10-30-du252-contagem-de-dias-eval",
+  "linha_editorial": "Notas de um Professor",
+  "voz": "ensaística em registro técnico",
+  "titulo": "Você está contando os dias úteis errado (e isso está custando dinheiro)",
+  "modo": "avaliação — Fase E retrospectiva, sem autor; regra fixa em evals/editorial/SIMULACAO.md; sem branch e sem commit",
+  "status": "aprovado"
+}

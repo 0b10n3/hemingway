@@ -1,0 +1,22 @@
+{
+ "slug": "2026-11-02-a-barriga-da-curva",
+ "contaminado_pela_fase_d": true,
+ "antigo": {
+  "similaridade": 0.988,
+  "ops_estilo": 17,
+  "ops_estilo_por_mil": 6.2,
+  "distancia_forma_do_site": 0.49,
+  "travessao_construcao_por_mil": 0.79,
+  "bloqueantes": 1,
+  "avisos": 9
+ },
+ "novo": {
+  "similaridade": 0.526,
+  "ops_estilo": 124,
+  "ops_estilo_por_mil": 54.2,
+  "distancia_forma_do_site": 4.06,
+  "travessao_construcao_por_mil": 0.48,
+  "bloqueantes": 0,
+  "avisos": 3
+ }
+}

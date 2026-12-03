@@ -1,0 +1,22 @@
+{
+ "slug": "2026-11-13-should-i-stay",
+ "contaminado_pela_fase_d": true,
+ "antigo": {
+  "similaridade": 0.972,
+  "ops_estilo": 44,
+  "ops_estilo_por_mil": 19.4,
+  "distancia_forma_do_site": 2.11,
+  "travessao_construcao_por_mil": 0.0,
+  "bloqueantes": 0,
+  "avisos": 6
+ },
+ "novo": {
+  "similaridade": 0.744,
+  "ops_estilo": 135,
+  "ops_estilo_por_mil": 71.2,
+  "distancia_forma_do_site": 1.06,
+  "travessao_construcao_por_mil": 0.0,
+  "bloqueantes": 0,
+  "avisos": 1
+ }
+}

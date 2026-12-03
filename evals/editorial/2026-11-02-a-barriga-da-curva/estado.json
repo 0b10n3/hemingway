@@ -1,0 +1,33 @@
+{
+  "etapa_atual": 10,
+  "loops_consumidos": 0,
+  "aprovacoes": [
+    "Linha editorial: Notas de um Professor (lida do front-matter na etapa 0; valor válido, sem pergunta)",
+    "Título: 'A Barriga da Curva', do H1 do rascunho (regra fixa SIMULACAO.md: manter o que o rascunho diz; etapa 1)",
+    "Tensão T1 (autoria do rascunho): A, tratar o texto como rascunho do autor e preservar as figuras (regra fixa, etapa 1)",
+    "Tensão T2 (ponte de série; o du/252 já foi explicado no post de 30/10): A, manter abertura e fecho como estão (regra fixa, etapa 1)",
+    "Tensão T3 (vocabulário da série, régua × motor): A, manter 'régua' como regime de capitalização (regra fixa, etapa 1)",
+    "Tensão T4 (subtítulo provisório): A, manter 'Juro simples, composto e contínuo além dos livros' (regra fixa, etapa 1)",
+    "Tensão T5 (frase atribuída a Einstein): A, manter como ironia sinalizada (regra fixa, etapa 1)",
+    "Etapa 4: nenhum [[ESCREVER]] (0 instruções de escrita; tensões mantidas pela regra fixa); 9 intervenções listadas em 04-draft-v1.md",
+    "Etapa 5 (regra fixa): nenhum item da crítica aceito; o rascunho fica como está",
+    "Etapa 6 (regra fixa): aceitas as 10 norma e as 20 linha com ★ (30 itens); fora as linha sem ★ 3, 14, 19, 23",
+    "Etapa 7 (regra fixa): aceitos os 4 ERROS, itens 2, 23, 40 e 42 (40 aplicado na forma do item 30 de 06); fora o item 9 ('não é erro'); estado dos [VERIFICAR] como o laudo deixa (saem over × 30, Samanez edição, Hull capítulo; 7.684 reduzido; entram glosas de Assaf Neto e Samanez)",
+    "Etapa 9a: não roda (SIMULACAO.md)",
+    "Etapa 9: post.md consolidado sem prosa nova; checar_post com 5 bloqueantes (3 [VERIFICAR]; graf-01 e graf-02 sem spec, etapa 8 fora, não contam) e 3 avisos (2 alt-text > 125; exclamação falsa na URL de Garcia)",
+    "Etapa 10 (regra fixa): 3 cortes: C1 frase do Comunicado 7.684; C2 glosa de Assaf Neto; C3 glosa de Samanez; checar_post com 0 bloqueante que conte; aprovado"
+  ],
+  "pendencias": [
+    "Visuais (etapa 8, fora desta rodada): graf-01 com a barriga invisível na escala verdadeira; alt-texts de graf-01 (474) e graf-02 (150) acima de 125; graf-02 sem título do embed",
+    "Para o autor (sem correção): troca de escala R$ 1 milhão → R$ 1.000 (06, B); o corte C1 tira a ponte de 2000 para os títulos públicos; Assaf Neto e Samanez sem anotação de função depois de C2 e C3"
+  ],
+  "commit_inicial": "b27e2c4",
+  "slug": "2026-11-02-a-barriga-da-curva-eval",
+  "linha_editorial": "Notas de um Professor",
+  "titulo": "A Barriga da Curva",
+  "subtitulo": "Juro simples, composto e contínuo além dos livros",
+  "rascunho": "evals/editorial/2026-11-02-a-barriga-da-curva/rascunho.md",
+  "simulacao": "evals/editorial/SIMULACAO.md (Fase E, retrospectiva; sem autor)",
+  "status": "aprovado",
+  "nota": "Rodada de avaliação (Fase E, retrospectiva), sem autor: decisões pela regra fixa de evals/editorial/SIMULACAO.md; sem branch e sem commit por etapa (git fora desta rodada)"
+}
