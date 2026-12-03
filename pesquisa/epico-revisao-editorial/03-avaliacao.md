@@ -153,7 +153,10 @@ Bloqueantes do novo excluem os placeholders `graf-/diag-` sem spec, porque a eta
 e `exemplos-pareados.md`; pesquisa reaproveitada dos posts anteriores da série; fato posterior à data
 do post; colisão de scratchpad entre agentes paralelos; falsos positivos do checador.
 
-**Pendente:** juiz pareado cego (3.B.5), autoviés da crítica e teste cego com o autor (3.B.6).
+**Encerrada em 2026-12-02 por decisão do autor**, sem o juiz pareado cego (3.B.5), o autoviés da
+crítica e o teste cego (3.B.6): a prospectiva já decidiu (seção 4), e a retrospectiva fica como
+teste de mecânica. Sem o autoviés medido, o modelo da crítica e do juiz não muda (seção 6).
+Decorrência: a parte «variável» da regra 4 vai para a forja (decisão do autor, 2026-12-02).
 
 ## 6. Critério de decisão
 
