@@ -202,6 +202,8 @@
       "resumo": "Clima ruim não decide sozinho se você fica ou sai do emprego: o critério é se o seu capital de carreira ainda cresce. Três sinais para ficar, três para ir e uma regra de estado e data para escrever antes do próximo mês ruim.",
       "url": "https://syntaxis.substack.com/p/should-i-stay-or-should-i-go",
       "situacao": "disponível",
+      "cluster": "carreira",
+      "pilar": false,
       "citavel": true
     },
     {
@@ -235,6 +237,8 @@
       "resumo": "O desenvolvimento da sua carreira não pode ficar implícito nem depender do chefe: a falta de um PDI, ou um PDI de fachada, diz em que situação você está e para onde o plano deve apontar, e em qualquer caso você escreve o seu.",
       "url": "https://syntaxis.substack.com/p/explicito-e-melhor-que-implicito",
       "situacao": "disponível",
+      "cluster": "carreira",
+      "pilar": false,
       "citavel": true
     },
     {
@@ -680,7 +684,9 @@
         "post:2026-08-17-o-mundo-invertido-das-carreiras-em-financas",
         "post:2026-09-11-partes-dificeis-de-uma-carreira-em-financas",
         "post:2026-09-24-borboletas-caos-e-carreira",
-        "post:2026-10-27-samurais-e-duelos"
+        "post:2026-10-27-samurais-e-duelos",
+        "post:2026-11-13-should-i-stay",
+        "post:2026-12-02-explicito-e-melhor-que-implicito"
       ]
     },
     {

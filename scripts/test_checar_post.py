@@ -36,6 +36,10 @@ class Bloqueantes(unittest.TestCase):
         bloq, _ = checar(CURTO + "\n\nUm dado [VERIFICAR: fonte]. Um link [LINK: post] e [PREENCHER: memória].")
         self.assertEqual(len(bloq), 3)
 
+    def test_marcadores_de_rascunho_e_colchete_escapado(self):
+        bloq, _ = checar(CURTO + "\n\n[IMAGEM: orelhão] e [CTA: assine] e [NOTA DO AUTOR: x]\n\n&#91;TODO GRÁFICO: linhas\\]")
+        self.assertEqual(len(bloq), 4)
+
     def test_roteiro_para_o_autor_bloqueia(self):
         bloq, _ = checar(CURTO + "\n\n[[ESCREVER: ponte para a situação 3, ~40 palavras]]")
         self.assertEqual(len(bloq), 1)
@@ -82,6 +86,10 @@ class Avisos(unittest.TestCase):
         _, aviso = checar(CURTO + "\n\n## Fechamento: sem rede\n\nQue texto!")
         self.assertTrue(any("rótulo de movimento" in a for a in aviso))
         self.assertTrue(any("exclamação" in a for a in aviso))
+
+    def test_exclamacao_em_url_e_fatorial_nao_conta(self):
+        _, aviso = checar(CURTO + "\n\nVeja [o post](https://x.com/#!/a) e https://y.com/!b, com 3! ordens.")
+        self.assertFalse(any("exclamação" in a for a in aviso))
 
     def test_antitese_acima_do_teto_na_secao(self):
         um = AVISO_LEGAL + "\n\n## Seção\n\nIsso não é sorte. É método."
