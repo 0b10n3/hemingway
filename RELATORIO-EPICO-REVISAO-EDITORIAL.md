@@ -62,7 +62,7 @@ Onda 3: `3309ec2`, `b24750c`. Onda 4: `c2e5386`, `8c5aa15`, `4d111a0`, `13bc49b`
 
 ## Pendências
 
-**No site (correção manual do autor no Substack):**
+**No site (correção manual do autor no Substack):** feitas pelo autor (confirmado em 2026-12-08).
 - dois `[VERIFICAR]` publicados: *A Corda e o Arco* (taxa over) e *Frequência de Capitalização*
   (ano da edição de Maor);
 - um `[LINK: …]` publicado: *O Mundo Invertido dos Investimentos*;

@@ -4,7 +4,8 @@
   python3 scripts/checar_post.py <slug | caminho/post.md | caminho/publicado.md>
 
 BLOQUEANTE (o gate da etapa 10 não aprova; a colheita aponta no site):
-  - marcador do processo no texto: [VERIFICAR, [FAIXA, [PREENCHER, [LINK, [TODO, [[ESCREVER;
+  - marcador do processo no texto: [VERIFICAR, [FAIXA, [PREENCHER, [LINK, [TODO, [IMAGEM, [CTA,
+    [NOTA DO AUTOR, [[ESCREVER (também com o colchete escapado &#91; da exportação);
   - jargão do pipeline no texto ("na etapa de pesquisa", "post-substack"...);
   - placeholder órfão entre post.md e graficos.md/diagramas.md/infograficos.md (só post.md);
   - frontmatter mínimo ausente (só post.md).
@@ -12,7 +13,7 @@ AVISO (vai para a revisão e para o gate, não bloqueia):
   - parágrafo médio ou parágrafo isolado acima do limite; parágrafo sem palavra (deslize de edição);
   - travessão acima do limite por mil palavras, ou em título/subtítulo;
   - H2 com rótulo de movimento ("Fechamento:", "Conclusão");
-  - exclamação no corpo (aspas retas não: o Substack converte ao colar);
+  - exclamação no corpo, fora de URL e de fatorial (aspas retas não: o Substack converte ao colar);
   - mais de uma antítese "não é X. É Y." na mesma seção;
   - bloco graf-NN sem rangemode="tozero" e sem exceção escrita;
   - aviso legal ausente (texto em docs/AVISO_LEGAL.md; só post.md);
@@ -33,7 +34,7 @@ import diff_edicoes as D  # noqa: E402
 RAIZ = D.RAIZ
 METAS = json.loads((RAIZ / "estilo" / "voz.fingerprint.json").read_text())["metas_publicado"]
 PALAVRA = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
-MARCADOR = re.compile(r"(?<!\[)\[(VERIFICAR|FAIXA|PREENCHER|LINK|TODO)\b[^\]\n]{0,120}|\[\[ESCREVER\b[^\]\n]{0,120}")
+MARCADOR = re.compile(r"(?<!\[)\[(VERIFICAR|FAIXA|PREENCHER|LINK|TODO|IMAGEM|CTA|NOTA DO AUTOR)\b[^\]\n]{0,120}|\[\[ESCREVER\b[^\]\n]{0,120}")
 JARGAO = re.compile(r"\bna etapa (?:de |da |\d)|\betapa de (?:pesquisa|verifica\w*|revis\w*|consolida\w*)|"
                     r"\bpost-substack\b|\bprocesso/0\d|\bgate humano\b", re.I)
 ROTULO_H2 = re.compile(r"^(fechamento|abertura|gancho|movimento \d+|conclus[ãa]o)\b\s*[:—–-]?", re.I)
@@ -59,7 +60,7 @@ def checar(caminho):
     eh_post = caminho.name == "post.md"
     bloq, aviso = [], []
 
-    sem_codigo = re.sub(r"```.*?```|\$\$.*?\$\$", " ", corpo, flags=re.S)
+    sem_codigo = re.sub(r"```.*?```|\$\$.*?\$\$", " ", corpo, flags=re.S).replace("&#91;", "[")
     for m in MARCADOR.finditer(sem_codigo):
         bloq.append(f"marcador do processo no texto: {m.group(0)[:80]}")
     for m in JARGAO.finditer(sem_codigo):
@@ -120,7 +121,7 @@ def checar(caminho):
         if t and ROTULO_H2.match(t.strip()):
             aviso.append(f"H2 com rótulo de movimento: «{t[:70]}» (regra 5)")
 
-    exclamacoes = re.sub(r"!\[", "", prosa).count("!")
+    exclamacoes = re.sub(r"!\[|\]\([^)]*\)|https?://\S+|\d!", "", prosa).count("!")
     if exclamacoes:
         aviso.append(f"exclamação no corpo: {exclamacoes} (regra 6)")
 
