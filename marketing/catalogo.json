@@ -242,6 +242,17 @@
       "citavel": true
     },
     {
+      "id": "post:2026-12-08-ficha-cartao-celular",
+      "tipo": "post",
+      "titulo": "Ficha, cartão, celular",
+      "data": "2026-12-08",
+      "linha_editorial": "Spoiler",
+      "resumo": null,
+      "url": null,
+      "situacao": "não publicado",
+      "citavel": false
+    },
+    {
       "id": "legado:conectando-dinheiro-e-sonhos",
       "tipo": "post",
       "titulo": "Conectando dinheiro e sonhos",
