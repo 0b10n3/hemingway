@@ -5,12 +5,10 @@ slug: 2026-12-08-ficha-cartao-celular
 data: 2026-12-08
 linha_editorial: Spoiler
 tags: [Spoiler, Carreira, Mercado Financeiro, Inteligência Artificial]
-status: em-revisao
+status: aprovado
 ---
 
 Você já viu um orelhão?
-
-[IMAGEM: orelhão]
 
 Essa pergunta pode acabar entregando minha idade, mas vamos em frente.
 
@@ -84,7 +82,7 @@ Eu talvez pudesse escrever “desenvolver erudição” ou “tornar-se um *expe
 
 O grande ponto aqui é: você tem conhecimento suficiente para avaliar as construções feitas por ferramentas de IA e decidir quando elas estão prontas para ir para ‘produção’? Você se sente confortável em defender, numa reunião com seu gestor, as escolhas que a IA fez na implementação de um cálculo?
 
-Estude os fundamentos da sua área e entregue ainda mais valor com o uso de IA.
+Estude [os fundamentos da sua área](https://syntaxis.substack.com/p/o-dificil-sobre-as-dificuldades-em) e entregue ainda mais valor com o uso de IA.
 
 Um exemplo que me pegou esses dias. É comum chegar para a IA e pedir: “Seguindo as melhores práticas, faça uma automação em Python que…”. Quais são as melhores práticas para uma automação em Python? Existe consenso? Existe um caminho só? Faça a mesma pergunta duas vezes e é bem possível que você receba duas arquiteturas muito diferentes.
 
@@ -94,7 +92,7 @@ Andrej Karpathy, cofundador da OpenAI e ex-diretor de IA da Tesla, anda citando 
 
 O CFA Institute descreve o mesmo movimento no trabalho do analista de investimentos. Em vez de fazer as contas, ele passa a avaliar o resultado, examinando o modelo e as premissas por trás dele.
 
-Em renda fixa, por exemplo, isso significa saber por que uma convenção de dias úteis muda o preço de um título, montar uma curva na mão ao menos uma vez e entender o que um teste de estresse está, de fato, estressando.
+Em renda fixa, por exemplo, isso significa saber por que [uma convenção de dias úteis](https://syntaxis.substack.com/p/voce-esta-contando-os-dias-errado) muda o preço de um título, montar uma curva na mão ao menos uma vez e entender o que um teste de estresse está, de fato, estressando.
 
 Do lado da programação, significa ler código que você não escreveu, versionar com Git, escrever um teste e saber como um projeto bem desenhado se organiza.
 
@@ -110,7 +108,7 @@ O texto traz ainda um alerta preocupante.
 
 O trabalho rotineiro do júnior, que era justamente onde o julgamento se treinava, é o que a IA está enxugando ou absorvendo.
 
-Se essa escola some, quem quer aprender a decidir vai ter que buscar o treino de propósito.
+Se essa escola some, quem quer aprender a decidir vai ter que [buscar o treino de propósito](https://syntaxis.substack.com/p/coqueiros-e-cacaueiros).
 
 No Brasil, o relatório de tendências do GPTW para 2026 manteve a resolução de problemas complexos como a habilidade mais valorizada.
 

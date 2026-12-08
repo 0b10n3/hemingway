@@ -1,6 +1,6 @@
 {
   "etapa_atual": 10,
-  "loops_consumidos": 1,
+  "loops_consumidos": 2,
   "aprovacoes": [
     "Linha editorial: Spoiler (declarada pelo autor em 2026-12-08, antes da etapa 1; rascunho sem front-matter)",
     "Crítica 1 (alta) e 5a bloqueante: 'virando o mínimo' é aposta para 2027 (autor, 2026-12-08); resposta registrada no laudo da 5a",
@@ -10,14 +10,38 @@
     "Demais itens médios da crítica (2–7, 9) e atenção da 5a: só cortes e ajustes de palavra; o que pede trecho novo fica como está (autor)",
     "Etapa 6: aplicar as 9 norma e as 19 linha com ★, inclusive aspas simples (itens 1 e 18); as 13 sem ★ ficam fora (autor, 2026-12-08)",
     "Etapa 6, premissa: 'Esta é a minha aposta para 2027' (norma do item 13; item 14 fora) (autor)",
-    "Etapa 7: aplicar C1 opção A (relatório PwC de 2026: 62% ante 57%), C2 e C6 (decorrentes), C3 (vibe coding), C4 (GPTW Tendências 2026, sem recorte do setor; sai o [VERIFICAR]); C5 recusada: o nome da escola fica como o autor escreveu (autor)"
+    "Etapa 7: aplicar C1 opção A (relatório PwC de 2026: 62% ante 57%), C2 e C6 (decorrentes), C3 (vibe coding), C4 (GPTW Tendências 2026, sem recorte do setor; sai o [VERIFICAR]); C5 recusada: o nome da escola fica como o autor escreveu (autor)",
+    "Tensão T1 (foto do orelhão): A — o autor põe a foto no Substack, de licença livre e com crédito, depois da primeira linha; o marcador sai do post.md (autor, 2026-12-08)",
+    "Gate — marketing: aceitos C1, C2, R1, R2, R3, B1, B2, B3; recusado C3 (autor). Uma rodada de aplicação: 1 loop",
+    "Gate humano (etapa 10): APROVADO pelo autor em 2026-12-08. Publicação e merge são ações do autor."
   ],
   "pendencias": [
-    "T1 (foto do orelhão): A ou B no gate"
+    "Tarefas no Substack: foto do orelhão (T1); botões C1 (compartilhar, fim da abertura) e C2 (comentar, depois do convite final); backlinks B1 (coqueiros), B2 (explícito), B3 (partes-difíceis)",
+    "Conferir no PDF da PwC 2025 a nota 'may reflect the scarcity' (verificação não reconferiu por bloqueio de acesso); ver se a edição de 2026 repete",
+    "X1: strategy/AUDIENCES.md §3.2 e GREED.md dizem 56% para a PwC; o post usa 57% (revisado pela PwC) e 62% (2026)",
+    "X2: na distribuição, a frase sobre aprender a programar não vai sem a ressalva",
+    "Itens vistos e mantidos: crítica 2, 3, 5 (escopo), 8, 10; 5a atenção (escassez × complementaridade, VBA legado, governança de produção, causalidade dos 56/62%)"
   ],
   "commit_inicial": "7a8ba28",
   "slug": "2026-12-08-ficha-cartao-celular",
   "linha_editorial": "Spoiler",
   "titulo": "Ficha, cartão, celular",
-  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a, mesma premissa)"
+  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a, mesma premissa)",
+  "status": "aprovado",
+  "subtitulo": "Calculadora financeira, Excel, Python, IA: o valor das skills muda junto com a tecnologia. Minhas apostas para 2027.",
+  "marketing": {
+    "aceitos": [
+      "C1",
+      "C2",
+      "R1",
+      "R2",
+      "R3",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "recusados": [
+      "C3"
+    ]
+  }
 }
