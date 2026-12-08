@@ -1,5 +1,5 @@
 {
-  "etapa_atual": 5,
+  "etapa_atual": 7,
   "loops_consumidos": 1,
   "aprovacoes": [
     "Linha editorial: Spoiler (declarada pelo autor em 2026-12-08, antes da etapa 1; rascunho sem front-matter)",
@@ -7,7 +7,10 @@
     "Trecho da premissa: o pipeline redige a partir do texto do autor ('A IA é uma skill altamente demandada… Transformando inclusive a forma como interagimos com outras skills e seu valor.') — pedido explícito do autor, exceção registrada a 'Prosa nova é do autor'",
     "GPTW: sai 'à frente do conhecimento técnico puro'; ranking fica só com fonte primária (autor)",
     "Preço no mercado paralelo: valor cortado (autor)",
-    "Demais itens médios da crítica (2–7, 9) e atenção da 5a: só cortes e ajustes de palavra; o que pede trecho novo fica como está (autor)"
+    "Demais itens médios da crítica (2–7, 9) e atenção da 5a: só cortes e ajustes de palavra; o que pede trecho novo fica como está (autor)",
+    "Etapa 6: aplicar as 9 norma e as 19 linha com ★, inclusive aspas simples (itens 1 e 18); as 13 sem ★ ficam fora (autor, 2026-12-08)",
+    "Etapa 6, premissa: 'Esta é a minha aposta para 2027' (norma do item 13; item 14 fora) (autor)",
+    "Etapa 7: aplicar C1 opção A (relatório PwC de 2026: 62% ante 57%), C2 e C6 (decorrentes), C3 (vibe coding), C4 (GPTW Tendências 2026, sem recorte do setor; sai o [VERIFICAR]); C5 recusada: o nome da escola fica como o autor escreveu (autor)"
   ],
   "pendencias": [
     "T1 (foto do orelhão): A ou B no gate"
