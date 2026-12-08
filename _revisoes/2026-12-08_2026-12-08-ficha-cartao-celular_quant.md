@@ -47,3 +47,17 @@ Laudo do agente `revisor-quant`. O próprio agente gravou este arquivo, a pedido
 _Nota para a etapa 7. Citado de memória pelo revisor, a conferir: Tinbergen e Goldin e Katz (corrida entre educação e tecnologia); Autor, Levy e Murnane e Deming (literatura de tarefas); Res. CMN 4.557/2017 e regras de cibersegurança do BC; LGPD art. 20; VBA legado em instituições brasileiras; câmbio real/dólar de 1994 a 1998; acessos móveis acima da população; crédito de varejo aprovado por modelo; METR (2025)._
 
 _As contas são cálculo determinístico do revisor sobre os números da 03-pesquisa, não dado._
+
+## Resposta do autor (2026-12-08)
+
+- **Bloqueante (premissa "virando o mínimo"):** é **aposta**, não fato observado. Texto do autor, para o
+  pipeline redigir a partir dele: "A IA é uma skill altamente demandada. Entrega prêmio de salário. Mas,
+  assim como no exemplo dos telefones, já está em processo de se tornar commodity. Transformando
+  inclusive a forma como interagimos com outras skills e seu valor." O trecho admite o prêmio de hoje
+  (25% → 56%), apoia a aposta na escassez (nota da própria PwC) e põe o fecho no condicional da aposta.
+  **Fechado.**
+- **GPTW (nitpick, e `[VERIFICAR]`):** sai "à frente do conhecimento técnico puro"; o ranking fica só se a
+  fonte primária aparecer (o `[VERIFICAR]` da fonte segue).
+- **Preço no mercado paralelo (nitpick):** o valor sai do texto.
+- **Itens de atenção:** só os cortes e ajustes de palavra entram (ver `04-draft-v2.md`, notas); o que
+  pede trecho novo fica como está e segue visível no gate.

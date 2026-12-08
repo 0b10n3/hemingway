@@ -73,3 +73,12 @@ que a fonte cobre, e o título diz isso. Dado sem fonte não entra (vira `[VERIF
 - **Reordenação de argumento:** nenhuma. A sequência já entrega o arco completo.
 - **As notas de edição entre parênteses na seção Fontes** (marcadores 5 a 7) saem do texto na
   consolidação; o conteúdo delas vai para as etapas 3 e 7.
+
+## Retorno pós-etapa 5 (2026-12-08)
+
+Crítica 1 (alta) e o bloqueante da 5a apontaram a mesma premissa: "usar a IA está virando o mínimo"
+afirmado contra o dado do próprio texto (PwC, 25% → 56%). **Decisão do autor: é aposta.** A estrutura
+não muda de ordem. Muda a função da concessão em "3 skills para investir em 2027": ela passa a
+conceder o argumento do outro lado (a IA paga prêmio hoje, e ele subiu) e a apoiar a aposta no
+mecanismo da escassez, o mesmo da linha telefônica. O fecho fica no condicional da aposta. O trecho
+é redigido pelo pipeline a partir do texto do autor, a pedido dele (`04-draft-v2.md`, nota 1).

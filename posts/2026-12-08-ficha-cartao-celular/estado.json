@@ -1,8 +1,13 @@
 {
-  "etapa_atual": 4,
-  "loops_consumidos": 0,
+  "etapa_atual": 5,
+  "loops_consumidos": 1,
   "aprovacoes": [
-    "Linha editorial: Spoiler (declarada pelo autor em 2026-12-08, antes da etapa 1; rascunho sem front-matter)"
+    "Linha editorial: Spoiler (declarada pelo autor em 2026-12-08, antes da etapa 1; rascunho sem front-matter)",
+    "Crítica 1 (alta) e 5a bloqueante: 'virando o mínimo' é aposta para 2027 (autor, 2026-12-08); resposta registrada no laudo da 5a",
+    "Trecho da premissa: o pipeline redige a partir do texto do autor ('A IA é uma skill altamente demandada… Transformando inclusive a forma como interagimos com outras skills e seu valor.') — pedido explícito do autor, exceção registrada a 'Prosa nova é do autor'",
+    "GPTW: sai 'à frente do conhecimento técnico puro'; ranking fica só com fonte primária (autor)",
+    "Preço no mercado paralelo: valor cortado (autor)",
+    "Demais itens médios da crítica (2–7, 9) e atenção da 5a: só cortes e ajustes de palavra; o que pede trecho novo fica como está (autor)"
   ],
   "pendencias": [
     "T1 (foto do orelhão): A ou B no gate"
@@ -10,5 +15,6 @@
   "commit_inicial": "7a8ba28",
   "slug": "2026-12-08-ficha-cartao-celular",
   "linha_editorial": "Spoiler",
-  "titulo": "Ficha, cartão, celular"
+  "titulo": "Ficha, cartão, celular",
+  "ponto_retorno": "etapa 2 (pós-etapa 5: crítica 1 alta e bloqueante da 5a, mesma premissa)"
 }
