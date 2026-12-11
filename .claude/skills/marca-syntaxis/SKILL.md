@@ -51,7 +51,8 @@ novo.
   relevante para composição de imagem.
 - **Fonte no Plotly:** `font.family` com `typography.fontFamily.body` (Inter) no texto e
   `typography.fontFamily.data` (IBM Plex Mono) em números e eixos. O `kaleido` usa as fontes
-  instaladas no sistema: confira o SVG/PNG exportado — fonte ausente cai em fallback sem erro.
+  instaladas no sistema (Jakarta e Plex Mono em `~/.local/share/fonts/syntaxis`, Inter no
+  sistema): fonte ausente cai em fallback sem erro — `pdffonts` no PDF exportado confere.
 
 - **Gráfico (DESIGN.md §10):** a paleta é monocromática — nenhum par de tokens serve de paleta
   categórica. A forma é **ênfase**: a série que é o ponto em `color.grove.500`, contexto em
