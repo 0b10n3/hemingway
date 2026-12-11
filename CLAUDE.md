@@ -72,10 +72,10 @@ existia antes deste refactor. `_pesquisa/` (com underscore) é saída nova do §
 registro de Deep Research pontual sobre um tema de metodologia editorial (backward design,
 prática de verificação), disparado via `agy` quando necessário.
 
-**Nota de 31/08/2026 (atualizada em 04/09/2026 — sincronização com a v3.0):** este repo não
+**Nota de 31/08/2026 (atualizada em 11/12/2026 — sincronização com a v5.0):** este repo não
 mantém mais cópia própria de design tokens. A pasta `marca/` (que tinha `tokens.json` do
-sistema "O Sinal no Escuro" v2.1) foi removida — `../../brand/DESIGN.md` (hoje v3.0,
-reconstruído do zero na rodada 3) é o sucessor declarado desse sistema e passa a ser a fonte
+sistema "O Sinal no Escuro" v2.1) foi removida — `../../brand/DESIGN.md` (hoje v5.0,
+tokens v4.0.0) é o sucessor declarado desse sistema e passa a ser a fonte
 única de identidade visual para todo o ecossistema Syntaxis, não só para este repo. Nenhum
 gráfico ou ilustração já publicado foi regenerado — a correção vale só daqui para frente
 (ver `.claude/skills/marca-syntaxis/SKILL.md`).
