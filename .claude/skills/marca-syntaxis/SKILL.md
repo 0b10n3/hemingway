@@ -1,9 +1,9 @@
 ---
 name: marca-syntaxis
-description: Identidade visual e design tokens do Syntaxis (DESIGN.md v4.1, tokens v3.1.0 — Forest/Grove/Lime, cantos retos, nenhuma sombra). Use sempre que for gerar prompt de imagem, código de gráfico Plotly, ou qualquer decisão de cor/tipografia/proporção para os visuais de um post.
+description: Identidade visual e design tokens do Syntaxis (DESIGN.md v5.0, tokens v4.0.0 — Forest/Grove/Lime, Plus Jakarta Sans / Inter / Plex Mono, raio por papel, sombra só em app e site, patterns Arranjo e Sinal). Use sempre que for gerar prompt de imagem, código de gráfico Plotly, ou qualquer decisão de cor/tipografia/proporção para os visuais de um post.
 ---
 
-**Nota de 31/08/2026 (atualizada em 31/10/2026 — sincronização com a v4.1, rodada 5 da marca):** este
+**Nota de 31/08/2026 (atualizada em 11/12/2026 — sincronização com a v5.0 da marca):** este
 repositório não mantém cópia própria de tokens. A fonte é `../../../../../brand/DESIGN.md`
 (regras e racional) + `../../../../../brand/tokens/syntaxis.tokens.json` (valores exatos,
 formato DTCG). **Não recrie identidade visual**: leia os dois arquivos, não repita cores
@@ -20,18 +20,21 @@ novo.
   cinza de texto permitido), mist (hairlines), mint, deepForest (banda escura).
 - `color.theme.light` / `color.theme.dark` — mapeamento semântico já resolvido (background,
   foreground, primary, accent etc.) — prefira usar esses aliases a montar a cor na mão.
-- `typography.fontFamily` — display: Montserrat; body: Source Sans 3; data: IBM Plex Mono.
-- `radius` — sistema de **cantos retos**: `none` (0px, padrão), `sm` (2px, máximo permitido
-  em chips), `full` (exclusivo para avatar/símbolo circular do logo). Nunca use radius
-  intermediário (8–16px) — isso é anti-padrão explícito em `brand/DESIGN.md` §4.5.
-  Cada valor tem `$value` (o que usar) e, quando aplicável, `$description` (quando/por quê).
-- `pattern.mesh` / `pattern.reticula` — padrões geométricos da camada de sistema (ver
-  `brand/DESIGN.md` §6; a v4.1 acrescenta a família `grafo`, §6.7). `nodeBranch` saiu nos
-  tokens v3.0.0. `growthLine`, que antes era um terceiro pattern, foi
-  reclassificado na v3.0 como **marca de dado**, não pattern — usado só em conquista real
-  (certificados, badges), nunca decoração ambiente. `pattern.reticula` é exclusivo da camada
-  de sistema: a retícula usada em ilustração/colagem (`illustration.*`, §7 do `DESIGN.md`) é
-  construída peça a peça, não derivada deste token — separação estrita entre as duas camadas.
+- `typography.fontFamily` — **tela e social** (gráfico de post incluído): display Plus Jakarta
+  Sans; body Inter; data IBM Plex Mono (números, rótulos de eixo, eyebrow). O trio antigo
+  (Montserrat / Source Sans 3) vive em `typography.fontFamily.print.*` e só vale no LaTeX
+  (`brand/DESIGN.md` §4.2). As duas famílias nunca se misturam na mesma peça.
+- `radius` — escala arredondada por papel (`brand/DESIGN.md` §4.3): `pill` em botão, tag e
+  cápsula; `xl` (20 px) em card; `sm`/`md` em controle; `none` em divisor e célula de tabela.
+  O símbolo nunca ganha raio nem moldura. Cada valor tem `$value` (o que usar) e, quando
+  aplicável, `$description` (quando/por quê).
+- `elevation` — sombra existe, mas **só em app e site**. Gráfico, peça social, ilustração e
+  LaTeX não têm sombra.
+- `pattern.arranjo` / `pattern.sinal` — os dois patterns da marca (`brand/DESIGN.md` §6): um
+  por bloco, na borda, nunca atrás de texto, desenhados pelos componentes de `brand/sistema`
+  (nunca à mão). **Não entram em gráfico.** `pattern.mesh` está depreciado (não use);
+  `pattern.reticula.fine` é textura auxiliar de interface de dado, não pattern. `growthLine` é
+  **marca de dado**, não pattern — só em conquista real (certificados, badges).
 - `illustration.*` — tokens da camada de ilustração/collage de `brand/`. **Nota de
   2026-09-09:** este repo não gera mais capa/ilustração (ver `.claude/agents/prompts-visuais.md`), então
   esta skill não consome mais `illustration.*` — o token continua existindo em `brand/` para o
@@ -43,14 +46,17 @@ novo.
   `../../../../../brand/tokens/syntaxis.tokens.json` (ex.: lendo o JSON em runtime, ou copiando
   os valores `$value` exatos com comentário apontando a origem) — nunca hardcode um hex que
   não esteja no arquivo.
-- **Qualquer decisão de proporção/grid:** `spacing.*` (grid de 8px) e `radius.*` de
+- **Qualquer decisão de proporção/grid:** `spacing.*` (em rem; 1rem = 16 px) e `radius.*` de
   `syntaxis.tokens.json` são os valores canônicos para espaçamento e raio de borda, quando
-  relevante para composição de imagem. Cantos retos, não arredondados.
+  relevante para composição de imagem.
+- **Fonte no Plotly:** `font.family` com `typography.fontFamily.body` (Inter) no texto e
+  `typography.fontFamily.data` (IBM Plex Mono) em números e eixos. O `kaleido` usa as fontes
+  instaladas no sistema: confira o SVG/PNG exportado — fonte ausente cai em fallback sem erro.
 
 - **Gráfico (DESIGN.md §10):** a paleta é monocromática — nenhum par de tokens serve de paleta
   categórica. A forma é **ênfase**: a série que é o ponto em `color.grove.500`, contexto em
   `color.neutral.slate`, sobre Chalk; duas séries de peso igual viram dois gráficos ou rótulo
-  direto. Nenhuma sombra (o grupo `shadow` saiu nos tokens v3.0.0).
+  direto. Nenhuma sombra no gráfico (`elevation.*` é só de app e site).
 
 ## Regra de ouro
 
